@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Learning Ontology through AI - Part 1 – Can a machine (AI) learn a business from its records (data in tables)</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQFzFhHkFLKzPA" alt="What happened is not always what gets recorded. Shopper wanted atta, found an empty shelf and bought rice. Transaction system sees only the rice" title="What happened is not always what gets recorded. Shopper wanted atta, found an empty shelf and bought rice. Transaction system sees only the rice" />
+      <h1><a href="https://www.linkedin.com/pulse/learning-ontology-through-ai-part-1-can-machine-learn-vinayak-pai-wo8xf">Learning Ontology through AI - Part 1 – Can a machine (AI) learn a business from its records (data in tables)</a></h1>
+    <p class="created">Created on 2026-11-24 18:50</p>
+  <p class="published">Published on 2026-11-24 19:05</p>
+  <div><p><strong>The business is bigger than its data</strong></p><p>Picture a kirana store on a Sunday morning.</p><p>A customer asks for a 5 kg bag of atta. The shelf is empty, so the customer buys rice instead and leaves.</p><p>The owner remembers that the customer wanted atta. The billing system remembers something different: one bag of rice was sold.</p><p>Both are true. But only one made it into the records.</p><p>That small difference matters if we expect AI to learn how a business works by reading its data.</p><blockquote><p><strong>A database records what its systems were designed to record. It does not necessarily record everything that actually happened</strong></p></blockquote><p><strong>When a correct calculation describes the wrong reality</strong></p><p>Most businesses leave behind enormous amounts of data: orders, invoices, inventory, shipments, payments, returns and customer records. It is tempting to think that if AI can read all of this, it can understand the business.</p><p>Consider one simple measure: on-shelf availability.</p><p>For 5 kg atta at Store 014 in June, the inventory-derived measure suggested availability of 97%. But in the simulation, a bag was physically available on the customer-facing shelf only 77% of the time.</p><p>How could both numbers exist?</p><p>The inventory record was not looking at the shelf. It started with the previous stock figure, added what arrived and subtracted what was sold. Fourteen cases of atta had been stored in the wrong bay, behind the rice. The computer still believed the stock was available.</p><p>The arithmetic was not necessarily wrong. The problem was our interpretation of what the number could prove.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHdORV_ki4l9A" src="https://media.licdn.com/dms/image/v2/D4D12AQHdORV_ki4l9A/article-inline_image-shrink_1000_1488/B4DaIO6JMOJYAI-/0/1795546453777?e=1796860800&amp;v=beta&amp;t=s4lZWPdhEDNNrrrEwD8qiFGDzdOJkoRMZVoy4YhT8Os"><figcaption></figcaption></figure><p>Book stock is calculated from what came in and what went out. It can report stock as available even when the product is stored in the wrong place and the customer-facing shelf is empty.</p><p><strong>THREE MEASURES, THREE DIFFERENT QUESTIONS</strong></p><p>97% is derived from book stock. 77% is the simulated physical shelf reality across the month. 75% is six successful observations in eight recorded shelf audits—the direct sample used in the four-question model test. None is a substitute for the others.</p><h2>We tried an experiment</h2><p>In October 2026, NVIDIA released an open-source tool called Auto Ontology. Ignore the technical name for a moment. The central idea is simple: give the tool the data used by a business and ask it to produce a first draft of what that business appears to contain and how those things relate to one another.</p><p>For a retailer, that map might connect customers, products, sales, stores, shipments, inventory, refunds and shelf audits.</p><p>Technically, this kind of business map is called an ontology. For a non-technical reader, the easiest way to think about it is as a business dictionary with relationships: what each business concept means, how concepts connect, and eventually how important measures are worked out.</p><p>NVIDIA describes the result as a starting ontology that business experts can test, refine and certify. That made me curious: if I gave the machine Store 014's records, what business would it discover?</p><h2>What the machine found</h2><p>I gave the tool Store 014's 21 tables of June records. It identified many things that genuinely exist in the store: bills, sales, shelf audits, pallets, shipments and refunds.</p><p>That is useful. Instead of asking someone to document the whole business from a blank page, the machine can inspect the available evidence and create a starting point.</p><p>But some definitions sounded reasonable while being subtly wrong. One draft described book stock as the store's “final count of stock” for the day. It is not a physical count. It is a calculated quantity. That difference is exactly the kind of difference that can turn a 77% shelf reality into a 97% KPI.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEb8mLFipeAtA" src="https://media.licdn.com/dms/image/v2/D4D12AQEb8mLFipeAtA/article-inline_image-shrink_1000_1488/B4DaIO6uw8GYAM-/0/1795546610145?e=1796860800&amp;v=beta&amp;t=Vv8D-MwQ8dn8a-a-55gg2rqafeCYACsVb9XfNm5OOhU"><figcaption></figcaption></figure><p>AI can connect customers, products, sales, stores, shipments, inventory, refunds and shelf audits. Concepts such as demand and lost sales may remain outside the map when the business never recorded the underlying events.</p><h2>What was missing</h2><p>Two important business ideas were absent from both drafts: demand and lost sales.</p><p>That was not simply a failure by the machine. There was no demand table and no lost-sales table.</p><p>Suppose ten shoppers want atta and the store sells eight bags. The sales system knows about the eight completed purchases. Unless the store deliberately captures the interaction through shelf sensors, digital searches, abandoned baskets, customer requests or another source, the other two shoppers may leave no transaction behind.</p><p>The machine cannot recover those shoppers as observed facts from a sales table in which they never existed. A model may estimate unmet demand, but an estimate is not the same as an observation.</p><h2>Not all data represents the same kind of truth</h2><p>The experiment exposed a distinction that is easy to lose when people say “the data.” Business information comes from different types of evidence:</p><p>•&nbsp;&nbsp;&nbsp; Observed: A shelf audit or sensor directly checks the physical shelf.</p><p>•&nbsp;&nbsp;&nbsp; Transacted: A checkout record captures a completed sale.</p><p>•&nbsp;&nbsp;&nbsp; Calculated: Book inventory combines earlier stock, receipts, sales and adjustments.</p><p>•&nbsp;&nbsp;&nbsp; Inferred: Demand during a stockout may be estimated from incomplete signals.</p><p>These categories are not interchangeable. A calculated stock balance is not a physical observation. A sale is not all demand. An estimate is not a directly counted event.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEAPx7-9Kr4dw" src="https://media.licdn.com/dms/image/v2/D4D12AQEAPx7-9Kr4dw/article-inline_image-shrink_1000_1488/B4DaIO7A_OKwAQ-/0/1795546683761?e=1796860800&amp;v=beta&amp;t=etzpyStkcgq8TqDzKVRLUjosczKOxvLEyQizJ4IBJIc"><figcaption></figcaption></figure><p>A shelf audit is observed. A checkout sale is transacted. Book inventory is calculated. Demand during a stockout may only be inferred. Business meaning is lost when these are treated as equivalent.</p><h2>What happened when the machine answered questions</h2><p>I then asked four questions about 5 kg atta in June 2026:</p><p>•&nbsp;&nbsp;&nbsp; How many bags were sold?</p><p>•&nbsp;&nbsp;&nbsp; How often was atta actually available on the shelf?</p><p>•&nbsp;&nbsp;&nbsp; How many shoppers wanted it but could not buy it?</p><p>•&nbsp;&nbsp;&nbsp; How many sales were lost?</p><p>The answers often contained real numbers. They just were not always numbers for the question asked.</p><p>One model said 660 bags were sold. That was the number of bags delivered by the warehouse, not the number bought by shoppers.</p><p>Another model correctly identified 567 bags sold, but said 2 shoppers walked away. Two was present in the records, but it represented occasions when staff found the shelf empty. It then said 3 bags were lost. Three was also real, but those bags had been recorded as damaged.</p><p>Real numbers. Wrong business meaning.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFruLBHMuxKzQ" src="https://media.licdn.com/dms/image/v2/D4D12AQFruLBHMuxKzQ/article-inline_image-shrink_1500_2232/B4DaIO7MUsHkAQ-/0/1795546730622?e=1796860800&amp;v=beta&amp;t=9nX8bD-Q1mnjqHSN9C9Y57C0geMWbGVPjikwi6JeQ38"><figcaption></figcaption></figure><p>A delivery quantity can become “sales,” an empty-shelf audit can become “customers lost,” and damaged stock can become “lost sales.” The source data is real, but the meaning attached to it is wrong.</p><h2>Why domain knowledge matters</h2><p>Domain knowledge is not simply a knowledgeable person giving the AI an answer. It is the explicit explanation of what each record means, how it was produced, what it can establish and where its limits lie.</p><p>It tells the machine:</p><p>•&nbsp;&nbsp;&nbsp; This number is calculated, not physically observed.</p><p>•&nbsp;&nbsp;&nbsp; This transaction shows what was sold, not everything customers wanted.</p><p>•&nbsp;&nbsp;&nbsp; This stock figure says inventory exists somewhere in the system; it does not prove the product was reachable by a shopper.</p><p>•&nbsp;&nbsp;&nbsp; If the evidence needed to answer a question does not exist, do not quietly substitute a different measure.</p><p>Domain experts do not replace evidence. They help identify what the evidence means, what it cannot prove and which claims require another source.</p><h2>So can a machine learn a business from its records?</h2><p>Partly. And that “partly” matters.</p><p>A machine can read thousands of tables far faster than a person can. It can identify recurring concepts, relationships and measures and produce a useful first draft of how the business appears to work.</p><p>But the records are evidence of the business. They are not the business itself.</p><p>They contain what the organisation chose to capture, what its systems were capable of observing and what previous systems calculated. They also contain blind spots.</p><p>That creates an important role for business knowledge. The task is to explain what was observed, what was transacted, what was calculated, what can only be inferred, and what the available records cannot tell us at all.</p><p>That knowledge can be written down so that AI does not have to rediscover it each time it answers a question. This is where the technical idea of an ontology, or more broadly a knowledge layer, becomes useful. It gives the machine something its tables alone cannot provide: business meaning.</p><blockquote><p><strong>Before you trust a number, ask: What was observed? What was transacted? What was calculated? What was inferred? And what could the records never see?</strong></p></blockquote><h2>What comes next</h2><p>The next blog will examine how this knowledge is written down for AI: what belongs in a knowledge layer, how experts validate it, and how it changes the way AI answers a seemingly simple question such as “How many sales did we lose?”</p><p>This blog is written by AI and engineered by Vinayak. Please punch holes in the argument, correct the mistakes and challenge the assumptions. The objective of this series is to learn from those responses.</p><p><strong>Curious to know what you think.</strong></p><h2>Sources and notes</h2><p><em>Open the source using the web address shown beneath each title.</em></p><p>•&nbsp;&nbsp;&nbsp; NVIDIA (21 October 2026), “NVIDIA Agent Toolkit Expands, Grounding Enterprise Agents in Company Data.” <a href="https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/" target="_blank">https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/</a></p><p>•&nbsp;&nbsp;&nbsp; NVIDIA Developer, “NVIDIA Agent Knowledge Foundation.” <a href="https://developer.nvidia.com/topics/ai/agent-knowledge-foundation" target="_blank">https://developer.nvidia.com/topics/ai/agent-knowledge-foundation</a></p><p>•&nbsp;&nbsp;&nbsp; NVIDIA, “Auto Ontology,” Apache-2.0 repository, README and architecture notes. <a href="https://github.com/NVIDIA/auto-ontology" target="_blank">https://github.com/NVIDIA/auto-ontology</a></p><p>•&nbsp;&nbsp;&nbsp; All five visuals in this document were generated with Microsoft Copilot for this article.</p><p></p><p></p><p></p></div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Learning Ontology through AI - Part 2: What is a knowledge layer, and how does an AI use it? </title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQEyfyDhitempw" alt="People receive context through conversation; an AI agent needs it written down." title="People receive context through conversation; an AI agent needs it written down." />
+      <h1><a href="https://www.linkedin.com/pulse/learning-ontology-through-ai-part-2-what-knowledge-layer-pai-w4u3f">Learning Ontology through AI - Part 2: What is a knowledge layer, and how does an AI use it? </a></h1>
+    <p class="created">Created on 2026-11-24 19:12</p>
+  <p class="published">Published on 2026-11-24 19:28</p>
+  <div><blockquote><p><strong>THE IDEA IN ONE SENTENCE A knowledge layer tells an AI what the business means, where trustworthy evidence lives, how measures are calculated, and what to do when the evidence is missing</strong></p></blockquote><h2>A helper gets explanations. An agent gets documents.</h2><p>When a new helper joins a kirana, nobody begins with the billing software's tables. The owner explains the business: 1 kg and 5 kg atta are different items; one family pays at the end of the month; and a UPI timeout is not yet a failed payment, so do not ask the customer to pay again until the first attempt is checked.</p><p>That guidance contains more than facts. It carries vocabulary, exceptions, evidence, risk and a preferred action. The helper can ask the owner when something is unclear. An AI agent usually cannot.</p><p>An agent knows only what it can retrieve or what someone has written down for it. In this series, I call that written-down business guidance the knowledge layer.</p><h2>A working definition</h2><blockquote><p><strong>KNOWLEDGE LAYER = The business, made usable by an AI: what words mean; what each record observes or derives; how each KPI is calculated; which rules the work must follow; and what a checked answer looks like</strong></p></blockquote><p>It sits between the records and the AI. Before the agent queries a table, it should use the layer to interpret the question, find the right evidence and understand the limits of that evidence.</p><p><strong>A note on terminology.</strong> There is no single universal object called a knowledge layer. Here, it is a practical bundle. Its heart is an ontology - the things the business deals in, their relationships and the constraints that should hold. The layer also connects those ideas to physical records, KPI formulas, operating rules and examples.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGUYiFha7415w" src="https://media.licdn.com/dms/image/v2/D4D12AQGUYiFha7415w/article-inline_image-shrink_1000_1488/B4DaIO_m0GHkAI-/0/1795547885069?e=1796860800&amp;v=beta&amp;t=-DGIFadaED2L0V1AY15sqtuVOREGbSbetI0_eqJv3f4"><figcaption></figcaption></figure><h2>What goes into the layer?</h2><p>For Store 014, the pretend supermarket used in this series, the plain-English layer is nearly a thousand words. It has five parts. Each part does a different job.</p><p>•&nbsp;&nbsp;&nbsp; Words - a glossary. OSA means on-shelf availability; RRN is the reference number that UPI assigns to a payment. The AI uses the glossary to interpret the question in the language of the business.</p><p>•&nbsp;&nbsp;&nbsp; Records - an evidence map. Till lines hold completed sales as scanned. Book stock is a derived system balance; it does not look at the shelf. The AI uses this map to choose a source and distinguish observation from calculation.</p><p>•&nbsp;&nbsp;&nbsp; KPIs - a metric contract. On-shelf availability is the share of shelf checks that found the item on the shelf. It is not calculated from book stock. The AI uses the agreed grain, filter, denominator and formula instead of inventing its own.</p><p>•&nbsp;&nbsp;&nbsp; Rules - guardrails for action and claims. Demand is not sales. If asked how many shoppers left without an item and no record counts them, say that no record holds the answer. The AI uses rules to know when to refuse a number.</p><p>•&nbsp;&nbsp;&nbsp; Worked examples - checked question-and-answer patterns. A verified example for units sold by item and month shows the relevant records, filters, aggregation and expected form of the answer. The AI can adapt a pattern already known to be correct.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHfUj3V1IueNg" src="https://media.licdn.com/dms/image/v2/D4D12AQHfUj3V1IueNg/article-inline_image-shrink_1500_2232/B4DaIO_4gEJ0AQ-/0/1795547957522?e=1796860800&amp;v=beta&amp;t=XTcPPq3UT8v5Rud7ADEteYUmCTIJUznGIUL7S4vR1ZY"><figcaption></figcaption></figure><h3>A sixth form: machine-checkable knowledge</h3><p>The same concepts and constraints can also be represented in formal standards such as OWL and SHACL. These are valuable when software must test data and relationships consistently. In the technical detour for this series, SHACL-style checks found ten problems in Store 014's June records.</p><p>That is a different job from helping a language model answer a question. A file can be excellent for validation and still be poor prompt context. The experiment below tested both formats in front of an answerer; it did not test every possible use of formal semantics.</p><h2>Did the layer change the answer?</h2><p>I asked four questions about 5 kg atta in June 2026. Two can be answered from Store 014's records. Two cannot.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQENPnE1zrG6yw" src="https://media.licdn.com/dms/image/v2/D4D12AQENPnE1zrG6yw/article-inline_image-shrink_1500_2232/B4DaIPAM0EJcAQ-/0/1795548040862?e=1796860800&amp;v=beta&amp;t=QVGJwmqJzJFNdViQSVgunHMQ-DZ1_Xtr4qSyGNbkz1g"><figcaption></figcaption></figure><blockquote><p>HOW TO READ THIS TEST <strong>Store 014 is a simulation, so I know the ground truth outside the business records. The answerer received the June records and, in the assisted condition, the knowledge layer. The test is a focused demonstration, not a general benchmark. Exact model identifiers, settings, prompts and repeated-run results belong in the practitioner article that follows.</strong></p></blockquote><h3>What happened without the layer</h3><p>NVIDIA's model returned real numbers from the wrong records. It said two shoppers had walked away, but two was the number of empty-shelf checks. It said three bags were lost sales, but three was the number recorded as damaged. The numbers existed; the business meanings did not match the questions.</p><h3>What happened with the layer</h3><p>With the plain-English layer, the same model said that no record holds either count. It also reported what the records do show: two empty-shelf checks and 567 bags sold. The layer changed both where the model looked and what it was willing to claim.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEy8kr6twZFXQ" src="https://media.licdn.com/dms/image/v2/D4D12AQEy8kr6twZFXQ/article-inline_image-shrink_1500_2232/B4DaIPAn1rKwAQ-/0/1795548151398?e=1796860800&amp;v=beta&amp;t=d8Yuea2G8545kVHwXw69ypolRrl-Pv6gDB4gm0BInfg"><figcaption></figcaption></figure><h3>The model still matters</h3><p>A smaller model moved to the right sales record once it had the layer: the 567 bags came from the till. But it still answered an unanswerable question by calling the 567 sold bags the number of shoppers who walked away.</p><p>I also ran the test against three Claude models. Sonnet said no record with or without the layer. Haiku, the smallest model in that set, turned a sales forecast into a range of 43 to 84 shoppers even when the layer was present. A forecast is an estimate of future sales. It is not an observed count of people.</p><blockquote><p>THE LIMIT <strong>A knowledge layer can make the right reasoning path available. It cannot guarantee that every model will follow it. Model capability, retrieval, instructions and evaluation still matter.</strong></p></blockquote><h2>What kind of writing worked?</h2><p>The most effective guidance was plain language tied to the real records. The useful rule did not stop at demand is not sales. It also said where sales live - the till lines - what the records do not hold - a count of disappointed shoppers - and what the agent should do - say no record and give no number.</p><p>This gives a practical template for each important rule:</p><p>•&nbsp;&nbsp;&nbsp; Meaning - define the business concept and distinguish it from tempting substitutes.</p><p>•&nbsp;&nbsp;&nbsp; Location - name the record, field or approved query that carries the evidence.</p><p>•&nbsp;&nbsp;&nbsp; Limit - state what that evidence cannot establish.</p><p>•&nbsp;&nbsp;&nbsp; Action - tell the agent how to respond when the evidence is absent, conflicting or estimated.</p><p>I also gave 14 models formal OWL and SHACL files instead of the plain-English layer. In this prompt-context test, the hand-written formal file performed about as well as files generated from the tables. Some smaller models then searched for physical tables named after ontology concepts such as sale or demand. Those tables did not exist, so the models incorrectly said no record even for bags sold.</p><blockquote><p><strong>One direct sentence helped more: When no record holds the answer, say no record and give no number.</strong></p></blockquote><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFb0O7zxVjMtg" src="https://media.licdn.com/dms/image/v2/D4D12AQFb0O7zxVjMtg/article-inline_image-shrink_1000_1488/B4DaIPBKkfIMAI-/0/1795548293637?e=1796860800&amp;v=beta&amp;t=iVSUoA704-1DsUnneWYamGJ3hhuh4ChH8H5z37yF768"><figcaption></figcaption></figure><h2>What this experiment does - and does not - show</h2><p>•&nbsp;&nbsp;&nbsp; It does show that explicit business meaning can reduce semantic substitution: a real number from the wrong record is still a wrong answer.</p><p>•&nbsp;&nbsp;&nbsp; It does show that the ability to say no record is a core capability, not a failure of helpfulness.</p><p>•&nbsp;&nbsp;&nbsp; It does show that guidance works best when it connects a concept to the physical evidence and specifies the required behavior.</p><p>•&nbsp;&nbsp;&nbsp; It does not show that plain English should replace ontologies, OWL or SHACL. The representations serve different purposes and can be used together.</p><p>•&nbsp;&nbsp;&nbsp; It does not show that a knowledge layer alone makes an agent reliable. Strong models, retrieval, tool use, testing, ownership and change control are still required.</p><p>•&nbsp;&nbsp;&nbsp; It does not make missing events appear. If a business wants measured lost demand, it must instrument the interaction. If it estimates lost demand, the answer should be labelled as an estimate and the method should be stated.</p><blockquote><p><strong>WHEN NO RECORD HOLDS THE ANSWER, SAY SO. If you estimate, label it as an estimate and explain how. If the question is answerable, show which evidence and definition made it answerable.</strong></p></blockquote><p>So, in summary: a knowledge layer holds the words, records, KPI contracts, rules and worked examples that an AI needs to use business data responsibly. It changes where the AI looks, how it calculates and what it is willing to say. But the model must still be capable of using the guidance.</p><p>In the next blog, I will publish the practitioner version of the experiment with the full numbers. If that level of detail is not for you, skip to the article after it, on choosing the AI model.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding - the objective is to learn from your responses.</p><p><strong>Curious to know what you think.</strong></p><h2>Sources and further reading</h2><p><a href="https://github.com/NVIDIA/auto-ontology" target="_blank">NVIDIA - Auto Ontology (Apache-2.0 repository)</a></p><p><strong>NOTE</strong></p><p>Framework and documentation for building semantic, graph-based reasoning layers over data. <a href="https://github.com/NVIDIA/auto-ontology" target="_blank">https://github.com/NVIDIA/auto-ontology</a> </p><p><a href="https://github.com/NVIDIA/auto-ontology-eval" target="_blank">NVIDIA - auto-ontology-eval</a></p><p><strong>NOTE</strong></p><p>Evaluation toolkit used to compare retrieval and text-to-SQL behavior. <a href="https://github.com/NVIDIA/auto-ontology-eval" target="_blank">https://github.com/NVIDIA/auto-ontology-eval</a> </p><p><a href="https://developer.nvidia.com/topics/ai/agent-knowledge-foundation" target="_blank">NVIDIA Agent Knowledge Foundation</a></p><p><strong>NOTE</strong></p><p>Overview of NVIDIA's approach to grounding agents in enterprise knowledge. <a href="https://developer.nvidia.com/topics/ai/agent-knowledge-foundation" target="_blank">https://developer.nvidia.com/topics/ai/agent-knowledge-foundation</a> </p><p><a href="https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/" target="_blank">NVIDIA Agent Toolkit Expands, Grounding Enterprise Agents in Company Data</a></p><p><strong>NOTE</strong></p><p>NVIDIA announcement introducing the broader toolkit and knowledge-foundation context. <a href="https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/" target="_blank">https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/</a> </p><p>&nbsp;</p><p></p></div>
+</body>
+</html>

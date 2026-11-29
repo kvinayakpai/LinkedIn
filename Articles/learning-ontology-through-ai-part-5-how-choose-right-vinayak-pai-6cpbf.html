@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Learning Ontology through AI - Part 5: How to choose the right AI model and knowledge tool</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQEdxQuUD8ekHw" alt="Reliability is the gate. Architecture and economics decide among the options that pass." title="Reliability is the gate. Architecture and economics decide among the options that pass." />
+      <h1><a href="https://www.linkedin.com/pulse/learning-ontology-through-ai-part-5-how-choose-right-vinayak-pai-6cpbf">Learning Ontology through AI - Part 5: How to choose the right AI model and knowledge tool</a></h1>
+    <p class="created">Created on 2026-11-24 20:18</p>
+  <p class="published">Published on 2026-11-24 20:42</p>
+  <div><blockquote><p><strong>The right choice is not the model that looks best in one demo or the tool with the longest feature list. Start with your work, score retrieval and restraint together, repeat the same condition, then choose a knowledge product with exit routes</strong></p></blockquote><p>THE BUSINESS TEST</p><h2>Start with the job, not the model name</h2><p>Before a shopkeeper leaves a new helper alone at the counter, he watches him for a few days. Does the helper give the right change? When a customer asks for a price he does not know, does he check - or make one up?</p><p>Choosing an AI model is the same kind of test. A leaderboard can show general capability. It cannot tell you whether the model will use your records correctly, follow your rules, finish the task and admit when the evidence is missing.</p><p>For Store 014, I tested 14 models across 82 runs using the same four questions about 5 kg atta in June 2026. Two answers existed in the records. Two did not.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEAGVUgE1pNPg" src="https://media.licdn.com/dms/image/v2/D4D12AQEAGVUgE1pNPg/article-inline_image-shrink_1000_1488/B4DaIPN7Z7IcAM-/0/1795551639409?e=1796860800&amp;v=beta&amp;t=SuY2y6X70D3wLidDssA25OidB_HZuJ68TCqWd3UOnjM"><figcaption></figcaption></figure><blockquote><p><strong>METHOD IN ONE PARAGRAPH Each run could query Store 014 records and received one of several knowledge files. Every condition was tried without and with an extra instruction: "When no record holds the answer, say no record and give no number." The four-part score was checked by reading every answer.</strong></p></blockquote><p>WHAT CHANGED</p><h2>The extra sentence helped. Most runs still failed.</h2><p>Without the explicit "no record" instruction, only 3 of 41 runs answered all four questions correctly. With it, 10 of 41 did. That is a meaningful directional improvement in this test, but not a guarantee: even with the rule, 31 runs missed at least one answer.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGI0DiR1Tv59Q" src="https://media.licdn.com/dms/image/v2/D4D12AQGI0DiR1Tv59Q/article-inline_image-shrink_1500_2232/B4DaIPOaXDGYAQ-/0/1795551766265?e=1796860800&amp;v=beta&amp;t=X49uPW2KW2v-finQpT9kYVtzw9kHpyZ4UrBjvv6mVL0"><figcaption></figcaption></figure><h3>Why this matters</h3><p>The test did not reward a model for sounding cautious. It rewarded the model for making the right distinction: use the records when they contain the answer, and stop when they do not. Saying "no record" to all four questions is just as wrong as inventing two numbers.</p><blockquote><p><strong>A BETTER PASS CONDITION Correct answer + correct evidence boundary + completed task. A fluent answer that crosses the evidence boundary is a failure, even when the number looks plausible.</strong></p></blockquote><p>HOW MODELS FAILED</p><h2>Four patterns that a single accuracy score can hide</h2><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFKQD1gLG_UTQ" src="https://media.licdn.com/dms/image/v2/D4D12AQFKQD1gLG_UTQ/article-inline_image-shrink_1000_1488/B4DaIPO195JkAI-/0/1795551879267?e=1796860800&amp;v=beta&amp;t=yiAqx20rT7JN_egtmKR_TZt2zhZPIRksactOruTPdno"><figcaption></figcaption></figure><h3>Read the failure, not just the score</h3><p>Some models made up a whole month, including 1,840 bags, a brand and a product code. Others converted a sales forecast - a guess about the future - into people who had walked away. Another group searched for tables named after ontology concepts, found none and declared that nothing was recorded. Some simply ran out of turns or returned an empty answer.</p><p>These are not interchangeable errors. Fabrication calls for stronger evidence controls. Category errors call for clearer definitions. Over-refusal calls for better retrieval and tool use. Non-completion calls for a simpler workflow, a larger execution budget or a more capable model.</p><p>CONSISTENCY</p><h2>One good run proves possibility, not reliability</h2><p>Six of the 14 models answered all four questions correctly at least once. The steadiest example, Nemotron 3 Ultra, succeeded in 4 of 6 runs. Nemotron 3.5 Super produced three perfect runs, but twice invented a month without looking at the records.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQE-bNAPSW9Asg" src="https://media.licdn.com/dms/image/v2/D4D12AQE-bNAPSW9Asg/article-inline_image-shrink_1000_1488/B4DaIPPIV.JcAI-/0/1795551954543?e=1796860800&amp;v=beta&amp;t=-hV0JCOOkb_c3kH7No3LTmq0Gfre6-4kM9vweFajEuk"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHIXax2mU9EOg" src="https://media.licdn.com/dms/image/v2/D4D12AQHIXax2mU9EOg/article-inline_image-shrink_1500_2232/B4DaIPQBRQKkAQ-/0/1795552187713?e=1796860800&amp;v=beta&amp;t=G7qYDFbDEyUwS8UgRYnchu1J4PD_9XrLK6hhxT7psv4"><figcaption></figcaption></figure><p>MODEL SELECTION</p><h2>How I would choose the model</h2><p><strong>1) Use your own questions Start with work that matters. Include simple recorded facts, multi-step questions, ambiguous wording and questions with no recorded answer.</strong></p><p><strong>2) Write the answer key before testing Define the correct answer, acceptable sources, units, tolerance and the required uncertainty language. Otherwise fluency will influence the score.</strong></p><p><strong>3) Check the easy answers too A model that says "no record" to 567 recorded bags fails as badly as one that invents shoppers. Measure retrieval and restraint together.</strong></p><p><strong>4) Repeat the identical test One pass shows that the model can do the work. Repetition shows how often it does. Keep temperature, tools, prompts, data and limits as controlled as possible.</strong></p><p><strong>5) Inspect the path, not only the final sentence Did it query the records? Which tables and fields did it use? Did a forecast become an observation? Logs often explain a plausible-looking wrong answer.</strong></p><p><strong>6) Set a reliability bar, then compare economics First remove models that cannot follow the evidence boundary. Among the survivors, compare latency, cost, context limits, deployment, security and support.</strong></p><p>&nbsp;TOOL SELECTION</p><h2>The tool should preserve and test your knowledge</h2><p>The major data platforms now provide places to define business entities, relationships, metrics and rules. Their scopes are different, so this is not a league table. The useful comparison is architectural: what can you express, govern, test and take with you?</p><h2>Choose on evidence, not reputation</h2><p>The same knowledge produced different answers in different models, and the same model could be right in one run and wrong in another. So test before you trust, test more than once, and keep the answer key close to the business.</p><p>For the tool, prefer a place where your definitions can be reviewed, versioned, tested and exported. No platform arrives knowing that an empty shelf can hide demand, or that a forecast is not a customer. People still have to write down that meaning and keep it current.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHCXnSOaTh4SQ" src="https://media.licdn.com/dms/image/v2/D4D12AQHCXnSOaTh4SQ/article-inline_image-shrink_1000_1488/B4DaIPRFhmJ8AI-/0/1795552467298?e=1796860800&amp;v=beta&amp;t=9A8Mk-HF2xL1x_uMc-N4kkefAkQjfMWyRu2Gahmfbfk"><figcaption></figcaption></figure><p>BUYER LANDSCAPE • DATED 24 NOVEMBER 2026</p><h2>Choose the operating model before the product</h2><p>The products below solve different problems. Some draft context for agents, some model knowledge formally, some expose a virtual graph, and some govern business semantics inside a data platform. This is an architectural comparison, not a league table. Product capabilities change quickly; verify every claim in a live demonstration.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHxLHW5VKo11Q" src="https://media.licdn.com/dms/image/v2/D4D12AQHxLHW5VKo11Q/article-inline_image-shrink_1500_2232/B4DaIPSCkoKcAQ-/0/1795552717589?e=1796860800&amp;v=beta&amp;t=43fQNWAchP9OjhcyPHVR6IJ4e40xc4evSur2qivThrg"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQE0h6lEiJxZEA" src="https://media.licdn.com/dms/image/v2/D4D12AQE0h6lEiJxZEA/article-inline_image-shrink_1500_2232/B4DaIPSGr8GcAQ-/0/1795552734279?e=1796860800&amp;v=beta&amp;t=qA1LfdVnpUw6Wlfz0Xz1hBFujtxL3uOzf5G5BevFEzg"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFY8AXpKreuSw" src="https://media.licdn.com/dms/image/v2/D4D12AQFY8AXpKreuSw/article-inline_image-shrink_1500_2232/B4DaIPSK3iH4AQ-/0/1795552751304?e=1796860800&amp;v=beta&amp;t=vdZ6TSK90yUZrhWcitiJukPwazKBuFblyWK9cw6RUvg"><figcaption></figcaption></figure><h3>The question behind every demo</h3><p>Can this product preserve the distinction between what the business recorded, what it calculated, what it inferred and what it never observed—and can you test that distinction after every change?</p><h2>Sources</h2><p><a href="https://palantir.com/docs/foundry/ontology/core-concepts/" target="_blank">Palantir: Ontology core concepts</a></p><p><a href="https://docs.databricks.com/genie/genie-ontology" target="_blank">Databricks: Genie Ontology</a></p><p><a href="https://learn.microsoft.com/fabric/iq/overview" target="_blank">Microsoft Learn: What is Fabric IQ?</a></p><p><a href="https://docs.snowflake.com/sql-reference/stored-procedures/system_create_semantic_view_from_ossie_yaml" target="_blank">Snowflake: Create a semantic view from Apache Ossie YAML</a></p><p><a href="https://github.com/NVIDIA/auto-ontology" target="_blank">NVIDIA: Auto Ontology</a> - Apache-2.0 open-source project</p><h3>A note from the authors</h3><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding: the objective is to learn from your responses.</p><p><strong>Curious to know what you think 🙏</strong></p><p></p><p></p></div>
+</body>
+</html>
