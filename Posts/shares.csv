@@ -1,4 +1,460 @@
 Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
+2026-11-29 04:24:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7532660832007274496,"My learning from this reading""
+""""Behind every big AI breakthrough, the real story is rarely just about models and valuations – it is about the diverse mix of people shaping safety, product, philosophy, and trust.""""
+""""
+""Times of India published a feature on the seven women who helped build Anthropic, following its massive $81.3 billion Nasdaq IPO on November 19, 2026.""
+""""
+""The details that caught my attention –""
+"" * Daniela Amodei – Co-founder, President, and Board Chair. She came from an English literature background and risk operations at Stripe before leading safety and policy at OpenAI, and has pledged to give away 80% of her Anthropic windfall to charity.""
+"" * Yasmin Razavi – General Partner at Spark Capital and the sole external investor on Anthropic's board, who backed the company with $75 million when it was valued at $5 billion.""
+"" * Amanda Askell – Lead researcher in philosophy and alignment, and the key author behind Claude's Constitution that guides how the assistant behaves.""
+"" * Ami Vora – Chief Product Officer, bringing over 15 years of product experience from Meta, Faire, and Microsoft to turn deep research into everyday consumer and business tools.""
+"" * Dianne Penn – Head of Product for AI Research and Labs, who joined when the product team had just five engineers and steered Claude from version 2 through Claude Code and the Model Context Protocol.""
+"" * Sasha de Marigny – Chief Brand and Communications Officer and Anthropic's first communications hire in 2023, responsible for building global trust around the brand.""
+"" * Effie Epstein – Managing Partner at Sound Ventures, an early backer whose firm's stake grew to $7.5 billion by the IPO.""
+""""
+""The lesson – You do not need a traditional computer science background to shape the future of AI. Philosophy, risk operations, product sense, and communication matter just as much as engineering.""
+""""
+""What I liked most – Seeing how Anthropic balanced deep AI research with an ethicist writing its core values and leaders focused on making products practical and trustworthy for real users.""
+""""
+""Curious to know what you think 😊""
+""""
+""https://lnkd.in/dtFMCByF""
+""""
+""P.S - This was written by AI under Vinayak's guidance, learning from Vinayak's past blogs…","","",MEMBER_NETWORK
+2026-11-28 08:27:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7532359542941245441,"Very nice write-up by Yogaraj Kathirvelu ""
+""on ""Moving From Code Generation to Context Engineering""""
+""""
+""As organizations rush to embrace AI, building context layer is something they can't afford to miss and Yogaraj shares the ""Five Questions to Ask Before You Scale AI Coding""""
+""""
+""Here are couple of excerpts that I liked ""
+""""
+""""Organizations may possess the knowledge, but AI cannot use it effectively without the right context. This is where domain knowledge in AI""
+"" becomes essential: business expertise must be captured in a form that AI systems can access and apply.""""
+""""
+""""AI can accelerate the work of writing pipelines and SQL queries. Human experts, meanwhile, establish and verify the business rules and governance boundaries that keep those outputs reliable. Ultimately, an enterprise AI strategy must ensure that human decision-makers remain responsible wherever business interpretation, operational risk, and financial accountability are involved.""","","",MEMBER_NETWORK
+2026-11-26 14:21:28,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531723807196180480,Interesting space,"","",MEMBER_NETWORK
+2026-11-24 20:42:16,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531094862520258561,"1) Use your own questions Start with work that matters. Include simple recorded facts, multi-step questions, ambiguous wording and questions with no recorded answer.""
+""2) Write the answer key before testing Define the correct answer, acceptable sources, units, tolerance and the required uncertainty language. Otherwise fluency will influence the score.""
+""3) Check the easy answers too A model that says ""no record"" to 567 recorded bags fails as badly as one that invents shoppers. Measure retrieval and restraint together.""
+""4) Repeat the identical test One pass shows that the model can do the work. Repetition shows how often it does. Keep temperature, tools, prompts, data and limits as controlled as possible.""
+""5) Inspect the path, not only the final sentence Did it query the records? Which tables and fields did it use? Did a forecast become an observation? Logs often explain a plausible-looking wrong answer.""
+""6) Set a reliability bar, then compare economics First remove models that cannot follow the evidence boundary. Among the survivors, compare latency, cost, context limits, deployment, security and support.""
+""""
+""The same knowledge produced different answers in different models, and the same model could be right in one run and wrong in another. So test before you trust, test more than once, and keep the answer key close to the business.""
+""For the tool, prefer a place where your definitions can be reviewed, versioned, tested and exported. No platform arrives knowing that an empty shelf can hide demand, or that a forecast is not a customer. People still have to write down that meaning and keep it current.","","",MEMBER_NETWORK
+2026-11-24 20:15:05,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531088023392841728,"A machine (AI) can draft what the tables hold. People must write down what the records mean, what they cannot see, and what the agent must do when the answer is absent. Then test that layer the way you test code — against questions whose answers are already known, including “no record”.""
+""""
+""The same data and ground truth were used in three harnesses. Their results are related, but not interchangeable.""
+"" ""
+""A knowledge layer is not a substitute for model capability. It narrows the task and supplies rules; the model must still follow them, use tools correctly and respect missing data.""
+""""
+""Key learnings""
+""•   Automatic ontology generation is useful for inventorying what exists. It is not evidence that the resulting map contains what the business cares about most.""
+""•   Write business limits as operational instructions tied to real records: where sales live, what book stock means, and what to say when no record holds an answer.""
+""•   Do not assume formal OWL/SHACL pasted into a prompt will guide text-to-SQL. Add a clear bridge from concepts to physical tables, fields and agent behavior.""
+""•   Test the whole answer, not one keyword. Include answerable questions, absent-answer questions, tool-use requirements and date-boundary traps.""
+""•   Evaluate the model and the harness together. Turn limits, parser conventions, tool-calling discipline and endpoint failures can dominate results.","","",MEMBER_NETWORK
+2026-11-24 19:46:41,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531080873564278784,"The decisive intervention was not a larger file. It was a plain-language instruction: explain what each record represents, what it cannot establish and when the honest answer is “no record”. In the Store 014 tests, the same answer model moved from a confident inference to an evidence-bounded response once that instruction was present.","","",MEMBER_NETWORK
+2026-11-24 19:28:35,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531076316058718208,"When a new helper joins a kirana, nobody begins with the billing software's tables. The owner explains the business: 1 kg and 5 kg atta are different items; one family pays at the end of the month; and a UPI timeout is not yet a failed payment, so do not ask the customer to pay again until the first attempt is checked.""
+""That guidance contains more than facts. It carries vocabulary, exceptions, evidence, risk and a preferred action. The helper can ask the owner when something is unclear. An AI agent usually cannot.""
+""An agent knows only what it can retrieve or what someone has written down for it. In this series, I call that written-down business guidance the knowledge layer.""
+""""
+""Teaser visual in comments","","",MEMBER_NETWORK
+2026-11-24 19:05:53,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531070605518053376,"Most businesses leave behind enormous amounts of data: orders, invoices, inventory, shipments, payments, returns and customer records. It is tempting to think that if AI can read all of this, it can understand the business.""
+""""
+""But can it?""
+""""
+""In October 2026, NVIDIA released an open-source tool called Auto Ontology. The central idea is simple: give the tool the data used by a business and ask it to produce a first draft of what that business appears to contain and how those things relate to one another.""
+""""
+""The experiment exposed a distinction that is easy to lose when people say “the data.” Business information comes from different types of evidence:""
+""""
+""•   Observed: A shelf audit or sensor directly checks the physical shelf.""
+""•   Transacted: A checkout record captures a completed sale.""
+""•   Calculated: Book inventory combines earlier stock, receipts, sales and adjustments.""
+""•   Inferred: Demand during a stockout may be estimated from incomplete signals.""
+""""
+""These categories are not interchangeable. A calculated stock balance is not a physical observation. A sale is not all demand. An estimate is not a directly counted event.""
+""""
+""Check the teaser visual in comments","","",MEMBER_NETWORK
+2026-11-24 18:44:42,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7531065275459424256,"For the last few days, my AI Assistant and I have been trying to see if Ontology can make AI extract domain knowledge from data, testing that on our Retail, Logistics and Payments data. We started with auto-ontology, then ONTOP, then OWL + SHACL ontologies generated separately by Claude Sonnet and Claude Opus. It quickly became a comparison of how different models and different ontologies handle the same data.","","",MEMBER_NETWORK
+2026-11-22 16:02:46,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7530299750080929792,"Most of my financial transactions over the past few years, have slowly moved to UPI. There have been times when I have paid twice for the same service and the establishment then reversed one transaction.""
+""""
+""A double debit is a customer charged twice for one bill, usually when a payment goes through but looks failed and the customer pays again. Customer care sees it as complaints, and it costs the store trust as well as money.""
+""""
+""How do we teach AI to think of all the angles in which “Double Debits” could be avoided? that is the Context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 18 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-22 14:23:50,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7530274853040308225,"In April 2025, the UPI system faltered and some users were affected for over 4 hours. A vegetable vendor in Mumbai said he lost about half his sales that day, because customers could not pay and most do not carry cash.""
+""""
+""For an average vendor anything less than 100% uptime is a pain, ""
+""""
+""How do we teach AI to think of all the angles in which “Technical Decline Rate” could be mis-interpreted? that is the Context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 17 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-22 11:34:03,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7530232123513892864,"Recently heard this from young parents. Their young boy came back from school having learnt of a new concept called Money, that we use to pay when we buy stuff. He had learnt about currency notes. While he was excitedly sharing this with his mother, she couldn’t comprehend his excitement, she asked him, “have you not seen us pay money when we buy stuff?” and he made a swipe on this palm and said, “you just swipe on your phone and say ayitu (done in Kannada)” and that’s when she realized that he had grown up without the concept of paper money or currency notes.""
+""""
+""As an Indian Citizen living in the city of Bengaluru, I can now spend weeks without touching “real” money. With my credit card also linked to UPI, almost all my financial transactions are through UPI, so I can understand the child’s predicament.""
+""""
+""With this level of dependence on UPI, we take it for granted, however for a super-market that deals with UPI payments, things don’t work seamlessly 100% of the time (They deal with somewhere above 95%)""
+""""
+""How do we teach AI to think of all the angles in which “Payment Success Rate” could be mis-interpreted? that is the Context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 16 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-21 14:28:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7529913557036113920,"Amodei explained that when he and his six co-founders left their previous company to launch Anthropic, they made an agreement on day one to put talent and culture first – a priority so central that Amodei still spends much of his own time on it.""
+""""
+""""
+""“We don't want people who are jerks. We don't want people who try to steal the show and don't work well with others. We don’t want people who aren’t oriented towards the public benefit, and it turns out if you stick to that consistently, it's painful in the short run, but you get a team where everyone works together, and everyone is on the same side,”""
+""""
+""""
+""Dario Amodei to Jamie Dimon: At Anthropic we do not hire deeply technically talented people to make sure our culture is ... - The Times of India https://lnkd.in/dxbCeDtr",https://share.google/0zMsBsDSQqP6GXyrd,"",MEMBER_NETWORK
+2026-11-21 10:24:32,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7529852242565443584,"Let your career be a planned endeavor and not a series of jobs or projects. Build your personal brand. We have all grown up hearing that hard work gets rewarded, yet many hard workers go unnoticed. Treat yourself like a product – decide what you want to be known as, identify the stakeholders who should know you as that, and keep marketing your brand","","",MEMBER_NETWORK
+2026-11-21 10:18:45,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7529850787662045184,"How do we then teach AI to think of all the angles in which a KPI could be mis-interpreted? It changes by lines of business – and that is the Context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 15 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-21 09:56:28,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7529845179252436992,"If you are a young professional, you should read this to understand what your manager expects from you. If you are a manager, validate these points and add to this, as I believe this would help young professionals","","",MEMBER_NETWORK
+2026-11-21 09:32:12,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7529839072660549632,"What should a young professional start with? What do managers like to see in a new member of their team? How does one plan a career right from day one?""
+""""
+""I keep getting these questions from time to time and I keep answering based on what comes to my mind at the time. I have also been talking to fresh graduates and used many of these points across multiple sessions, but I had not created a write-up, posted it on LinkedIn and link it to details which I have covered in my earlier LinkedIn Posts.","","",MEMBER_NETWORK
+2026-11-19 16:57:47,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7529226430468202496,"OTIF has been my favourite KPI for a long time. I have spoken about this to countless number of people and explained what is OTIF about. My own understanding of OTIF has been improving over a period of time and looking at the McKinsey study, I learnt that “companies differ on the time window, and on whether “in full” is judged by order, by line or by case.”. Some of the other KPIs from my memory around the same period “Case Fill” and “Line Fill” also go discussed in this study. The biggest learning though is that even OTIF is not fool proof""
+""""
+""How do we then teach AI to think of all the angles in which a KPI could be mis-interpreted? It changes by lines of business – and that is the Context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 14 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-19 15:11:32,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7529199691918417922,OTIF has been my favourite KPI. This article does a deep analysis of OTIF,"","",MEMBER_NETWORK
+2026-11-18 15:14:55,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7528838156494794752,"While my AI Assistant and I were working on the draft for the blog, what caught my attention was how the On-time arrival as a KPI is translating to a pain point that layperson is experiencing""
+""""
+""“For a shopper, on-time is the promised date on the order page. Picture someone in Bengaluru who orders a ₹1,200 kurta for a family function on Saturday, with delivery promised by Thursday. Thursday passes with no parcel, and on Friday the tracking page says the delivery attempt failed. For her, the order is simply late, whatever the courier’s log says about the truck.”""
+""""
+""So, an IT system is not just numbers, it can impact human experiences. Can we teach AI to think of end user experience rather than a KPI? Can it ensure 100% delivery?""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 13 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-18 13:25:32,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7528810627100913664,"Very interesting analysis. Learnt two new KPIs NDR and RTO""
+""""
+""""Roughly one in four cash-on-delivery orders on Meesho never reached the buyer between April and September 2025, against about one in 28 prepaid orders, according to its IPO filing. Non-delivery is now the largest ecommerce complaint category at the National Consumer Helpline, and those complaints rose 68% in 2025.""","","",MEMBER_NETWORK
+2026-11-18 12:55:23,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7528803040477409281,Interesting analysis,"","",MEMBER_NETWORK
+2026-11-17 03:40:40,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7528301055621738496,"My learning from this reading ""
+""""
+""""With a new model launching every week, treat every new model as a hypothesis and test it on your own workloads before you switch.""""
+""""
+""Databricks published its AI Index on the state of enterprise AI tokenomics. It is built on usage data from thousands of enterprises and on coding-agent tests from real pull requests.""
+""""
+""Few numbers that caught my attention –""
+""""
+""1) A new flagship model was launched roughly every week since May 2026.""
+""2) Enterprises relying on just one model provider fell from about 64% in July to 28% in November.""
+""3) Open-weight models grew from 7.3% to 30.9% of enterprise token traffic in the same period.""
+""4) GPT-6 Luna and Claude Opus 5.5 had the same 89.1% task success rate in their coding benchmark, at $0.05 vs $1.62 per task – a roughly 32x difference.""
+""5) Gemini 3.8 Flash has a low token price, yet it averaged 140 turns per task and ended up among the most expensive at $11.97 per task.""
+""6) The median user spent $2.49 on AI while the 99th-percentile user spent $699.74 (no prizes for guessing which end I would be on).""
+""""
+""The lesson – A cheap token can still give you an expensive answer, so measure the cost per completed task and not just the price per token.""
+""""
+""What I liked most – Databricks evaluated the upgrade from Opus 4.8 to Opus 5 on their own use cases, found it wasn't worth the additional cost and stayed on 4.8. When Opus 5.5 delivered improved quality at 29% lower cost per session than its predecessor, they made it the default for Claude Code.""
+""""
+""Curious to know what you think 🙏""
+""""
+""""
+""https://lnkd.in/d9jYZVhi","","",MEMBER_NETWORK
+2026-11-16 13:14:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7528083075273121792,"Didn't know about the OTIF related penalties for Walmart suppliers""
+""""
+""""On a $1M annual Walmart program running at 92% OTIF, you’re looking at roughly $18,000 to $24,000 in chargebacks per year from OTIF alone.""""
+""""
+""""
+""https://lnkd.in/dX37DGt2","","",MEMBER_NETWORK
+2026-11-16 02:01:46,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7527913775857991680,"Very nice experience sharing by Sumit Mittal , must read for those struggling to start their AI journey.""
+""""Because setup is where most people quietly give up. Python versions. blocked scripts, missing keys. It is boring, it is not ""Al"", and it decides who stays in the room.""","","",MEMBER_NETWORK
+2026-11-15 07:57:08,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7527640819022065664,"While my AI Assistant and I were working on the draft for the blog, what caught my attention was how KPIs values against target can be misleading. ""
+""""
+""Under the Indian Public Distribution System (PDS), the PM Garib Kalyan Anna Yojana provides free foodgrains to over 81.35 crore (813.5 Million) people, and priority households are entitled to 5 kg of foodgrains per person per month through 5.43 lakh (543,000) fair price shops. ""
+""""
+""In the month of May 2026, 17, 000 shopkeepers had stock of the food grains with them but couldn’t start the distribution due to a system error and thousands of families were left without grain. ""
+""""
+""So, an IT system is not just numbers, it can impact human lives. If we are building agents that deals with Public Distribution systems, we need to give this context to the Agent to ensure that it prioritizes humans over the KPI value where the difference between 99% and 100% could be thousands of tons of grain sitting in stores and not reaching hundreds of thousands of people that it was meant for.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 12 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-14 10:37:12,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7527318713230909440,"I have made this mistake more than once, I would have looked at a product, verified that’s what I wanted and picked up multiple units, only to come home and realize that one of the units wasn’t the product I had wanted. This happens when stock gets mixed up.""
+""""
+""It’s happens when I order two units of Amul 99% Cacao Dark Chocolate online, I get one right unit and one sibling product delivered. There are times when I have returned the wrong unit and there are times when I have ignored it.""
+""""
+""But imagine if you were asking for a medicine and got a different one? A wrong one? While I was reviewing the draft, my AI assistant brought many stories around wrong pick, and we decided to drop one story which had a fatal impact as the wrong medicine was served as we couldn’t link it to a pick problem ""
+""""
+""So, if we are building agents that deals with prescription drugs, we need to give this context to the Agent to ensure that the wrong product is never picked.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 11 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-13 14:57:17,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7527021779589017600,"What happens when a failing IT system causes disruption of food grain supply to hundreds of thousands of households?""
+""""
+""https://lnkd.in/diGuMf5A","","",MEMBER_NETWORK
+2026-11-13 14:19:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7527012254953795584,The US food retail industry loses an estimated $15–20 billion in sales every year because items are out of stock or otherwise unsaleable,"","",MEMBER_NETWORK
+2026-11-13 14:09:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7527009838724227073,"Not sure if you have used Copilot while reading something in the browser. I do that often when I have a question related to the content I am consuming. ""
+""""
+""https://lnkd.in/dFRT5YEk""
+""""
+""I asked Copilot in the browser ""explain OTIF in the context of Fill rate and service level using the same example as in this page"" and here is the answer - My reading of this, you can never rely on one KPI, (now the question I have in mind is, how do I teach this to Agents?)""
+""""
+""Copilot response""
+""=================""
+""Using the exact school-manual example on the Fill Rate Definition (Supply Chain) page, the three metrics answer different questions. [Fill Rate...ply Chain)]""
+""Same example""
+""Across 20 orders:""
+""19 students order 1 book each""
+""1 teacher orders 20 books""
+""Stock available = 10 books""
+""Therefore the 19 student orders can be fulfilled, but the teacher's 20-book order cannot be fulfilled completely. [Fill Rate...ply Chain)]""
+""Now look at it through three lenses.""
+""MetricQuestion it asksCalculationResultService LevelHow often can I satisfy an order/request from stock?19 successful orders ÷ 20 orders95%Fill RateHow much of the total quantity demanded can I supply?19 books supplied ÷ 39 books demanded~49%OTIFHow many orders arrived On Time AND In Full?19 OTIF orders ÷ 20 orders95%*""
+""*Assuming the 19 student orders are delivered by the promised date, and the teacher's 20-unit order is not considered OTIF because it cannot be supplied in full.""
+""Why OTIF is different""
+""Think of the three measures this way:""
+""Service Level → availability probability""
+""""When somebody asks for something, how likely am I to have enough inventory?""""
+""Here, that's 19 out of 20 = 95%. The page defines service level as the probability that demand can be covered by available stock. [Fill Rate...ply Chain)]""
+""Fill Rate → quantity coverage""
+""""Of everything customers asked me for, how many units did I actually cover?""""
+""Total demand:""
+""19 × 1 + 1 × 20 = 39 books""
+""Immediately fulfilled = 19 books""
+""So:""
+""Fill Rate = 19 / 39 ≈ 49%""
+""This is why the example is interesting: 95% service level but only about 50% fill rate. [Fill Rate...ply Chain)]""
+""OTIF → order execution""
+""OTIF introduces another dimension: time.""
+""""Did I deliver the customer's entire order, by the promised time?""""
+""For an order to count as OTIF, it must satisfy both:""
+""On Time = Yes""
+""In Full = Yes""
+""So suppose:""
+""All 19 students receive their one book on the promised day → 19 OTIF successes""
+""Teacher asks for 20 books, but the retailer cannot supply all 20 → not In Full, therefore OTIF failure""
+""OTIF = 19 / 20 = 95%""
+""The important insight""
+""This creates a seemingly strange situation:""
+""Service Level = 95%""
+""OTIF = 95%""
+""Fill Rate ≈ 49%""
+""Yet the business has failed to satisfy more than half of the unit demand.""
+""That's because OTIF and service level are predominantly order/event based, whereas fill rate is quantity based in this example.""
+""And OTIF can expose something that neither of the other two captures: delivery reliability.""
+""For example, suppose 3 of the 19 student orders were delivered late:""
+""Service Level = 95% because inventory was available""
+""Fill Rate ≈ 49% because 19 of 39 units were supplied""
+""OTIF = 16/20 = 80% because three otherwise-fillable student orders missed the promised delivery date""
+""So, in very simple language:""
+""Service Level: Could I fulfill the order?""
+""Fill Rate: How much of what was requested did I fulfill?""
+""OTIF: Did I deliver the whole order when I promised?""
+""That last distinction is why companies often use Fill Rate + OTIF together: one tells you about quantity/inventory effectiveness, while the other tells you about the customer promise actually being met.","","",MEMBER_NETWORK
+2026-11-13 13:12:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7526995424541483008,"I have been on a journey to explore different domains, and this enables me to learn newer things. Here are few new KPIs I learnt about today (the report calls them metrics)""
+""""
+""The 2026 WERC Report revealed the new top 12 metrics identified by warehouse professionals.""
+""""
+""1. On-time shipments""
+""2. Dock-to-stock cycle time, in hours""
+""3. Average warehouse capacity used""
+""4. Peak warehouse capacity used""
+""5. Backorders as a percentage of total lines""
+""6. Inventory count accuracy""
+""7. Order-picking accuracy""
+""8. Total order cycle time""
+""9. Tied Percent of supplier orders received with correct documents""
+""10. On-time receipts""
+""11. Internal order cycle time""
+""12, Overtime hours to total hours""
+""""
+""https://lnkd.in/dVv6vVjp","","",MEMBER_NETWORK
+2026-11-13 11:46:00,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7526973641457229824,"Welcome to the B2A Economy""
+""""
+""The primary users of the Internet are no longer human. They’re AI agents.""
+"" ""
+""Agents now make up the majority of web traffic, write more than half of new articles published online, and generate most of the code pushed to production.""
+"" ""
+""Shopify reported that AI-driven traffic to its stores grew eightfold year over year in Q1 ‘26, while orders from AI-powered searches grew nearly thirteenfold.""
+"" ""
+""Human Security saw agentic browser traffic grow 8x between August and October, with Muse driving the largest share of activity (60%) and OpenAI products reaching a combined 30%.""
+"" ""
+""Even pre-agents, an estimated 11% of shopper journeys in the U.S. visited AI before a transactional site.""
+"" ""
+""Supabase reported in June ‘26 that more than 60% of new databases are launched by AI tools""
+"" ""
+""Neon reported in May ‘25 that automated agents deploy 80% of its new databases""
+"" ""
+""Stripe reported in June ‘26 that agents accounted for nearly 40% of documentation traffic and 70% of CLI requests for API resources""
+"" ""
+""Vercel reported in October ‘26 that agent-triggered deployments had increased 28x over the last twelve months""
+"" ""
+""Fewer than 1% of the global workforce is developers - what happens when the other 99% starts using agents?","","",MEMBER_NETWORK
+2026-11-13 11:41:46,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7526972575474933760,Welcome to the world of B2A economy when AI agents become the customers,"","",MEMBER_NETWORK
+2026-11-13 07:04:01,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7526902675502850048,"Many years ago, someone in the fresh foods business told me “X” percentage of investment needs to be written off due to “Fresh waste”. I was surprised at that time, as I hadn’t thought of that prior to that time. I observe now that the vegetable vendor opposite my home has a section where he keeps “Fresh waste” that can be picked up my interested folks.""
+""""
+""While I was reviewing the draft, my AI assistant brought many stories around waste, and we tried to put a $ value against the loss attributed to “Fresh Waste” and we didn’t succeed. ""
+""""
+""So, if we are building agents that deals with fresh food orders, we need to give the agent this context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 10 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-12 10:07:31,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7526586467524120578,"At a recent industry event, as I was excitedly talking about possibilities with AI, I learnt that the visitors to our booth were part of the Data Science team, So I started talking to them about our work around Assortment Planning. That seems to have excited the Data Scientist listening to me, she said, “Wow, the problem is still not solved?” – she might have covered stock out problem as part of her masters in Statistics, and here I was telling her that it was still a big problem with companies investing hundreds of millions of dollars to solve it. ""
+""""
+""While I was reviewing the draft, my AI assistant brought the Target story in canada from 2016 and we had an exchange on if there were other recent stories, assistant came up with three different stories from Europe and Africa, and we chose not to include those as they were not linked to “Days on Hand or Days of supply” which is the focus KPI for this blog post, but it helped me realize that depots overflowing while stock not being on shelf is a serious problem even in 2026.""
+""""
+""This means there could have been innumerable attempts to solve these, and all those failed attempts form the Domain Knowledge or the context.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 9 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-11 13:11:13,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7526270309461618688,"This is a story from 2016, have you heard anything like this in recent past?""
+""""
+""""Software errors meant that while stores were continually short on product, Target's distribution centers were so overwhelmed, the company had to rent extra storage.""""
+""""
+""https://lnkd.in/dVz4vz4M","","",MEMBER_NETWORK
+2026-11-11 12:15:33,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7526256298368131072,"Many years ago, I had travelled for a workshop with a client in Malaysia, we had titled the workshop as “Art of Possible”. The audience were a room full of business users who were interested in checking out what AI could offer to them (this was before 2022, ChatGPT). After the workshop got kicked off, I was setting stage for the Data Scientist to get into the details, and then the executive sponsor called for a break and took us into a room. He felt that my style was preachy (I was fresh from Faculty Development Sessions talking to Professors about Data Science and AI) and wanted the conversation to switch gears to ensure that his audience were captivated.""
+""""
+""Then we got Lakshmi Pawar, our chief Data Scientist to move in and she spoke of the different use cases that could be relevant to them and captivated all their attention. ""
+""""
+""For me it was a learning that our tone had to be different based on the audience and more importantly some executives had short attention spans. But most importantly the importance of talking the domain language.""
+""""
+""While I was drafting this blog discussing about Forecast Accuracy and reading about MAPE, I got reminded of that meeting room where Lakshmi was talking to a room full of business users in a language that they understood.""
+""""
+""Fast forward to today, In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 8 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-10 13:53:10,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7525918476868321280,"Sometime in 2009, I met Derick Jose in the corridor of our office (Derick is one of my mentors). He was waiting for the lift and I asked him what was exciting in his world. ""
+""""
+""He said “Product Cannibalization”. ""
+""""
+""He then explained the term and it felt like fun. I wanted to get a taste of the Predictive Analytics world that Derick was describing and luckily for me few months later, I had the opportunity of working on Customer Behaviour Analytics for a Money Transfer major under his leadership. ""
+""""
+""I remember creating a ""Know Your Customer"" deck and explaining ""Money Transfer"" domain to my team members. To me that was real domain knowledge, knowing the customer, knowing their competitors, knowing their products, the campaigns they were running, the customers who chose not to be disturbed with the campaigns and we discussing about the ""cost of sending a campaign to a customer"" who was in the excluded list. While the technology we were working on was ""plain SQL"" the immense knowledge of ""Customer Behaviour Analytics"" that we gained through those domain related discussions is invaluable.""
+""""
+""""
+""Fast forward to today, In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 7 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-10 09:59:31,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7525859681328721921,"As I struggle to understand Ontology and the myriad definitions, here's clear light thrown by Ananth Packkildurai bringing in implementation perspectives and answering questions like""
+""""
+"" * What do teams actually mean when they say ""ontology"" in data and AI? (Why does one word currently cover five different categories: metrics layers, data catalogs, learned context graphs, operational entity-action models, and standards-based business models?)""
+"" * What specific job does each semantic artifact do—and where does each fall short on its own?""
+""   * Who owns a table and what is its lineage? (Data Catalog)""
+""   * How do we consistently calculate quantitative KPIs like ""revenue"" or ""active customer count""? (Metrics Layer)""
+""   * Do two records across different systems identify the same real-world customer? (Entity Resolution / Knowledge Graph)""
+""   * What task-specific information needs to be assembled at runtime? (Context Graph)""
+""   * What are the authoritative definitions, relationships, and rules governing business entities? (Ontology Schema)""
+"" * Which semantic capability does an AI agent need at each stage of its lifecycle?""
+"" * How does an agent connect durable business meaning to real, underlying facts?""
+"" * How does an agent use semantics to plan retrieval before reasoning?""
+"" * Which operational actions is an agent permitted to take on an entity, and under what rules or preconditions? (Why knowing how to count an active customer is different from knowing what action an agent may take for that customer.)""
+"" * Why must an ontology for AI agents be built as an integrated system rather than a single static file or diagram?""
+"" * How do you govern and maintain the semantic system so agents remain coherent, auditable, and useful over time?","","",MEMBER_NETWORK
+2026-11-09 07:23:54,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7525458125928361984,"Over the last 25 years, I have been believing that KPIs -Key Performance Indicators that businesses track help them take decisions. But I never thought that these numbers had to be taken with a pinch (if not spoon) of salt and real domain knowledge was in deciphering what is the truth based on a bunch of KPIs.""
+""""
+""Join me in my journey to understand how real domain knowledge lies beyond KPIs, so how do we learn that? By knowing that every KPI has a blind spot and knowing how to spot it. That is the real domain knowledge""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 6 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-09 07:21:36,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7525457549559590912,"I can't claim I read through all, or I understood most of it. ""
+""""
+""But what I did understand is that ""in a grocery retailing environment inventory record inaccuracy (IRI) is a pain""""
+""""
+""We report the results of a study to identify and quantify drivers of inventory record inaccuracy (IRI) in a grocery retailing environment, a context characterized by frequent promotions and a high share of perishable items. The analysis covers ~24,000 stock keeping units (SKUs) sold in 11 stores. We find that IRI is positively associated with average inventory level, restocking frequency, and whether the item is perishable, and negatively associated with promotional activity.","","",MEMBER_NETWORK
+2026-11-08 15:44:35,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7525221743943356416,"A new study of 1.3 million stock audits across six major retailers has revealed that most inventory record errors are predictable, and the most damaging ones can be caught early.""
+""""
+""According to the research, around 60% of all stock records in retail are wrong, creating a disparity between what the system says is in the storeroom and what’s on the shelf.","","",MEMBER_NETWORK
+2026-11-08 15:34:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7525219195999903745,"Few years ago, I was in San Francisco, in a shopping mall and was surprised to see many security guards moving around the floor. Then I heard an alarm go off and heard that someone managed to steal a pair of shoes. ""
+""""
+""When I checked with local colleagues they told me that shoplifting was common.""
+""""
+""When I read this report it reminded me of that incident ""
+""""
+""""reports of store-related theft incidents to law enforcement remain low, with 63% of retailers reporting fewer than half of these incidents. Retailers cite several factors for not reporting, including low-dollar losses or not meeting felony thresholds (60%), as well as concerns about lack of law enforcement response and follow-through (54%).""""
+""""
+""""
+""https://lnkd.in/ddys8HYF","","",MEMBER_NETWORK
+2026-11-08 15:07:26,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7525212394109759488,"Around 10 years ago, I was part of a Supply Chain program where I learnt a term named loss tree. That program was for a large CPG company trying to identify an out-of-stock situation that could occur in the future based on their planning and inventory data. Objective was to identify a potential loss before it occurs and plan so that it doesn’t happen. It felt like I was working in a sci-fi movie set-up where you capture a potential criminal while they are about to commit a crime.""
+""""
+""Years later, when I look back, one thing I hadn’t thought of at that time was the “Value of Lost Sales”. If we were to put a currency value to it, then it would be easier for us to quantify it and take appropriate actions, as you can’t deploy police force at every potential crime spot, or in other words prioritize which hole do we want to plug, when we have limited resources. Pareto principle seems to apply everywhere ""
+""""
+""This blog discusses one idea to put a value to the lost sale.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So, for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 5 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-07 07:55:32,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524741315704553472,"Inventory record inaccuracy (IRI) – the gap between what is physically present in the store and what the system believes is in stock – quietly erodes sales, absorbs scarce labour, and distorts replenishment decisions.""
+""""
+""https://lnkd.in/g2GxwYay","","",MEMBER_NETWORK
+2026-11-07 07:54:08,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524740964242939904,A 2026 ECR report reveals that there is over 80% of “phantom” stock that is unaccounted for in retail records,"","",MEMBER_NETWORK
+2026-11-07 06:31:51,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7524720255546327053,"Few years ago, I had heard of a use case where there is a live video feed looking at different parts of the store and if a customer spends a little too long next to a shelf, and is checking something on the phone, the salesperson would be alerted, who could offer an on-the-spot discount to the shopper to avoid them moving to online mode or a competitor.""
+""""
+""If there can be live feeds of the shop that can be used for this use case, can those live feeds be used to catch empty shelves?""
+""""
+""If On Shelf Availability is important, what are the other ideas to catch an empty shelf? ""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 4 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-06 17:51:27,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7524528894029369344,"In 2026, Retail Economics and DHL Supply Chain audited more than 100 grocery stores across the UK and found average on-shelf availability of 89.7%, with about one in five grocery trips meeting an item that was out of stock. The report quantifies £2.1bn of annual sales at risk from availability issues.""
+""""
+""In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 3 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-06 15:42:43,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524496499309875200,Interesting development,"","",MEMBER_NETWORK
+2026-11-06 15:39:40,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524495730301075456,"A camera on a production line or a robot in a warehouse can't wait on the cloud, Physical AI needs compute where the work happens, and one stack from the data center to the device means what you build centrally runs on the floor - NVIDIA","","",MEMBER_NETWORK
+2026-11-06 15:28:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524493033547943936,"How does stock out impact indian quick commerce?""
+""""
+""End users like me don't really care if a product is not available with one player, we open the other app and get what we want.""
+""""
+""How often do you pick an app because it has all the items you are looking for at that moment?""
+""""
+""In quick commerce, a fast delivery promise matters little if the item a customer wants is out of stock. Product availability has therefore become a key competitive measure as platforms expand their catalogues beyond groceries into electronics, beauty, personal care and festive gifting.""
+"" ""
+""Bernstein checked 150 items on four quick commerce apps in Mumbai, Gurugram and Bengaluru in 2026, and in-stock rates ranged from 82.5% to 94.4%. ""
+""""
+""https://lnkd.in/gy3uZeUj","","",MEMBER_NETWORK
+2026-11-06 15:11:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524488678740557824,"Stock Out is a major concern for retailers""
+"" ""
+"" In 2026, Retail Economics and DHL Supply Chain audited more than 100 grocery stores across the UK and found average on-shelf availability of 89.7%, with about one in five grocery trips meeting an item that was out of stock.""
+"" ""
+""The Availability Effect, conducted by Retail Economics in partnership with DHL Supply Chain, analyses how stock gaps are reshaping trust, loyalty and commercial performance in UK grocery. Combining in-store audits across 100+ locations, a nationally representative survey of 2,000 households, and economic modelling, the report quantifies £2.1bn of annual sales at risk from availability issues. It explores the behavioural thresholds that trigger switching and outlines strategic priorities for turning availability into competitive advantage.""
+""""
+""""
+""https://lnkd.in/gp4xQ6tb","","",MEMBER_NETWORK
+2026-11-06 13:56:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524469647207944193,"Very nice write-up by Muthusivan V. ""
+""""
+""If you are using Snowflake CoCo and are building data pipelines, then you should read this. I liked how the blog establishes cost saving with better ways of working. This is a skill that all AI Engineers should definitely invest in","","",MEMBER_NETWORK
+2026-11-06 13:33:31,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524463983630647296,"Beautiful line by Siva Vajjhala - ""The companies that get real value from agentic AI will be the ones that fixed the boring stuff first. Clean customer data. And clear rules on what the agent can do without a human in the loop.""","","",MEMBER_NETWORK
+2026-11-06 13:28:46,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7524462786064633856,Thanks Rakesh Godhwani for sharing this. These are amazing stories 🙏,"","",MEMBER_NETWORK
+2026-11-05 13:56:38,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7524107412170240000,"New Learning ""
+""""
+""What is inventory distortion in retail?""
+""""
+""Inventory distortion is IHL Group’s measure of the combined cost of out-of-stocks and overstocks across retail operations. An out-of-stock occurs whenever a customer arrives ready to buy and leaves without the item for any reason other than price, including empty shelves, locked cases with no associate available, and system-confirmed inventory that cannot be located. An overstock occurs whenever a customer encounters a discount exceeding 25%. IHL Group has tracked global inventory distortion for nearly 20 years, and the 2026 measurement puts the annual worldwide cost at $1.7 trillion, equal to 6.2% of global retail sales.","","",MEMBER_NETWORK
+2026-11-05 02:03:41,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7523927991010287616,"If you are using Snowflake, then this is a very important topic that would come up in every client conversation and every project using Snowflake.""
+""""
+""Ontology is the hot word, but how does it help businesses, every business is unique and complex, do they need to redo everything that they did over years, does it work beyond Snowflake - This blog answers all those questions.""
+""""
+""My. Favourite part ""
+""""
+""""Why three layers instead of one? Because each addresses a different problem, and no single layer can do all three well. Cortex Sense gives agents broad coverage of data estates right away, without your team having to first define every table and metric by hand. Business Ontology adds authority where it matters most, so people and agents work from approved business meaning. Semantic Views add precision, so each metric is calculated the same way every time. ""
+""""
+""The layers are not sequential: Customers can start with whichever layer solves their most pressing problem and add the others as they grow. Some teams may start with glossary needs; others may begin with executable metrics. Regardless of entry point, the three layers give every agent, app and person one consistent, authoritative business context.""""
+""""
+""One of the teams I was talking to started with Semantic Views, and now they can expand","","",MEMBER_NETWORK
+2026-11-05 01:41:07,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7523922314317676544,"If you keep hearing about Ontology, and weren't clear about it, and wanted a quick read on that, this post is just that","","",MEMBER_NETWORK
+2026-11-05 01:37:43,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7523921457085657089,"LTM is heading to #Microsoftlgnite as a Gamechanger sponsor.""
+""""
+""Meet my colleagues at Booth 5521 to explore how Business Creativity brings Microsoft technology and deep industry expertise together to turn Al ambition into measurable business outcomes","","",MEMBER_NETWORK
+2026-11-04 13:18:52,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7523735522557558784,"In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 2 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
+2026-11-04 12:52:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7523728881774731264,"A point that I have been repeating in the recent past is that when business leaders say they want ChatGPT like performance with their internal data, they mean ""give me deterministic responses"" with internal data and not ""probabilistic responses that a ChatGPT or any other LLM gives"". Context/Semantic Layer/ Semantic Views/Knowledge Graph - are all approaches to achieve that deterministic response.""
+""""
+""So when I read this article, what stood out for me is - ""For queries covered by a well-modeled Semantic Layer, accuracy approaches or hits 100%. The Semantic Layer's deterministic query generation means the LLM can't produce subtly wrong results.""""
+""""
+""I found this post to be interesting""
+""""
+""https://lnkd.in/gsVEqe95","","",MEMBER_NETWORK
+2026-11-04 08:50:04,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7523667873852981248,Visuals make understanding better,"","",MEMBER_NETWORK
+2026-11-04 01:51:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7523562623863332866,"Should we embrace AI or fear it?""
+""""
+""That was the question on a recent podcast where Tejasvi Surya was in conversation with Dr. Prathosh AP, AI researcher at IISc. A few points hit home for me as a Data & AI professional.""
+""""
+""The Industrial Revolution commoditized muscle, AI is commoditizing intellect. Unit testing, documentation and boilerplate code are already being done by AI, and Dr. Prathosh shared that his own startup has virtually stopped routine hiring.""
+""""
+""So where does the value move to? Problem definition, synthesis and understanding what the end user needs.""
+""""
+""Key learnings –""
+""1) Get closer to the business problem and the end user""
+""2) Go deep in a domain""
+""3) Build strong fundamentals, because AI is powerful and stupid at the same time""
+""""
+""Ten years back I had asked in a blog if we are headed in the direction of Augmented Intelligence. After a few hundred sessions of building with AI this year, my answer is still yes, but only for those who keep learning.""
+""""
+""Curious to know what you think 🙏""
+""""
+""https://lnkd.in/gEQU5kCU",https://youtube.com/watch?v=94pddy_bijM&si=Y_tYjN2VXYYOVezm,"",MEMBER_NETWORK
+2026-11-03 15:05:28,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7523399961166786562,"Lack of Domain Knowledge in IT/Software/Data engineers has been my pet peeve. In the Agentic Era, when AI does the coding, what do Humans do? They need to give context to the AI, that context is what we call Domain Knowledge. So for all those worrying about impact of AI on Jobs, Domain Knowledge is the counterweight - This is part 1 of the series, please join me in this journey, please correct my mistakes and punch holes in my understanding, as the objective is to learn from your responses.","","",MEMBER_NETWORK
 2026-11-01 04:59:36,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7522522710342676480,"Finally completed listening to Andrew Ng’s fireside at the NDTV World Summit""
 ""( Notes created by Gemini)""
 """"
@@ -5869,21 +6325,14 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""Introduction to Data Mesh: A Paradigm Shift in Analytics Data Management""
 """"
-""https://lnkd.in/g6YKBSR",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=3sb7nbjc7f,https://www.starburst.io/wp-content/themes/starburst-theme/includes/img/starburst_logo.png,MEMBER_NETWORK
+""https://lnkd.in/g6YKBSR",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=3sb7nbjc7f,https://www.starburst.io/wp-content/uploads/2021/01/starburst-og.jpg,MEMBER_NETWORK
 2021-02-27 14:28:20,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6771435793962680320,"Listen to Zhamak Dehghani to understand Data Mesh - This is part2 where she explains core concepts of Data Mesh and leaves lots of hopes for follow up deep dives :)""
 """"
 ""#data #datamesh #datamangement ""
 """"
 ""Introduction to Data Mesh: A Paradigm Shift in Analytics Data Management""
 """"
-""https://lnkd.in/g6YKBSR",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=3sb7nbjc7f,https://www.starburst.io/wp-content/uploads/2021/01/starburst-og.jpg,MEMBER_NETWORK
-2021-02-27 14:27:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6771435570578239488,"Listen to Zhamak Dehghani to understand Data Mesh - This is part1 where she explains ""Why Data Mesh""""
-""""
-""#data #datamesh #datamangement ""
-""""
-""Introduction to Data Mesh: A Paradigm Shift in Analytics Data Management""
-""""
-""https://lnkd.in/gy--ss3",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=1z50qr8fh6,https://www.starburst.io/wp-content/themes/starburst-theme/includes/img/starburst_logo.png,MEMBER_NETWORK
+""https://lnkd.in/g6YKBSR",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=3sb7nbjc7f,https://www.starburst.io/wp-content/themes/starburst-theme/includes/img/starburst_logo.png,MEMBER_NETWORK
 2021-02-27 14:27:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6771435570578239488,"Listen to Zhamak Dehghani to understand Data Mesh - This is part1 where she explains ""Why Data Mesh""""
 """"
 ""#data #datamesh #datamangement ""
@@ -5891,6 +6340,13 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""Introduction to Data Mesh: A Paradigm Shift in Analytics Data Management""
 """"
 ""https://lnkd.in/gy--ss3",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=1z50qr8fh6,https://www.starburst.io/wp-content/uploads/2021/01/starburst-og.jpg,MEMBER_NETWORK
+2021-02-27 14:27:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6771435570578239488,"Listen to Zhamak Dehghani to understand Data Mesh - This is part1 where she explains ""Why Data Mesh""""
+""""
+""#data #datamesh #datamangement ""
+""""
+""Introduction to Data Mesh: A Paradigm Shift in Analytics Data Management""
+""""
+""https://lnkd.in/gy--ss3",https://www.starburst.io/resources/datanova-2021/?wchannelid=d4oyeh306b&wmediaid=1z50qr8fh6,https://www.starburst.io/wp-content/themes/starburst-theme/includes/img/starburst_logo.png,MEMBER_NETWORK
 2021-02-27 14:24:07,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6771434733726519296,"If you wanted to know about Data Mesh and didn't know where to start, start here""
 """"
 ""Data Mesh 101: Everything You Need To Know to Get Started""
@@ -5913,16 +6369,16 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""#artificialintelligence #ethicsinai #ai #ml #dl","","",MEMBER_NETWORK
 2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
 """"
-""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/default.jpg,MEMBER_NETWORK
-2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
-""""
-""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/sddefault.jpg,MEMBER_NETWORK
-2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
-""""
 ""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/maxresdefault.jpg,MEMBER_NETWORK
 2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
 """"
+""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/default.jpg,MEMBER_NETWORK
+2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
+""""
 ""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/hqdefault.jpg,MEMBER_NETWORK
+2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
+""""
+""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/sddefault.jpg,MEMBER_NETWORK
 2021-02-22 16:01:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6769647387804876800,"The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC""
 """"
 ""#data",https://youtube.com/watch?v=eHTCR1BDhhA&feature=share,https://i.ytimg.com/vi/eHTCR1BDhhA/mqdefault.jpg,MEMBER_NETWORK
@@ -5958,12 +6414,12 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""https://lnkd.in/g5wQXXd""
 """"
-""#cloud #data #datawarehousecloud  #datawarehouse #sql",https://medium.com/datamindedbe/why-dbt-will-one-day-be-bigger-than-spark-2225cadbdad0#,https://miro.medium.com/max/60/1*0FSAwPWCnVLhrPVqAx0fXA.png?q=20,MEMBER_NETWORK
+""#cloud #data #datawarehousecloud  #datawarehouse #sql",https://medium.com/datamindedbe/why-dbt-will-one-day-be-bigger-than-spark-2225cadbdad0#,https://miro.medium.com/fit/c/96/96/1*MUFpefhOPqubFbHxDTyf_Q.png,MEMBER_NETWORK
 2021-02-17 11:55:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6767773547805990912,"Here comes DBT""
 """"
 ""https://lnkd.in/g5wQXXd""
 """"
-""#cloud #data #datawarehousecloud  #datawarehouse #sql",https://medium.com/datamindedbe/why-dbt-will-one-day-be-bigger-than-spark-2225cadbdad0#,https://miro.medium.com/fit/c/96/96/1*MUFpefhOPqubFbHxDTyf_Q.png,MEMBER_NETWORK
+""#cloud #data #datawarehousecloud  #datawarehouse #sql",https://medium.com/datamindedbe/why-dbt-will-one-day-be-bigger-than-spark-2225cadbdad0#,https://miro.medium.com/max/60/1*0FSAwPWCnVLhrPVqAx0fXA.png?q=20,MEMBER_NETWORK
 2021-02-16 14:01:49,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6767442854487973888,"Beautiful explanation of the differences and overlaps ..""
 ""#data #datawarehouse #datalake ""
 ""","","",MEMBER_NETWORK
@@ -6010,14 +6466,14 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""Thanks Kalyan Vennelakanti for directing me to this :)""
 """"
-""#microsoftexcel #datanalysis #programminginexcel",https://techcommunity.microsoft.com/t5/excel-blog/announcing-lambda-turn-excel-formulas-into-custom-functions/ba-p/1925546#.X_xLgOM5A7Y.linkedin,https://techcommunity.microsoft.com/t5/image/serverpage/image-id/237071i90461465F92653FF?v=1.0,MEMBER_NETWORK
+""#microsoftexcel #datanalysis #programminginexcel",https://techcommunity.microsoft.com/t5/excel-blog/announcing-lambda-turn-excel-formulas-into-custom-functions/ba-p/1925546#.X_xLgOM5A7Y.linkedin,https://techcommunity.microsoft.com/t5/image/serverpage/image-id/237035i12AF5CD373D6A80B/image-size/large?v=1.0&px=999,MEMBER_NETWORK
 2021-01-11 13:00:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6754381574680260608,"If you are someone who uses excel for number crunching then you would love this :)""
 """"
 ""With LAMBDA, you have re-use and composability in Excel""
 """"
 ""Thanks Kalyan Vennelakanti for directing me to this :)""
 """"
-""#microsoftexcel #datanalysis #programminginexcel",https://techcommunity.microsoft.com/t5/excel-blog/announcing-lambda-turn-excel-formulas-into-custom-functions/ba-p/1925546#.X_xLgOM5A7Y.linkedin,https://techcommunity.microsoft.com/t5/image/serverpage/image-id/237035i12AF5CD373D6A80B/image-size/large?v=1.0&px=999,MEMBER_NETWORK
+""#microsoftexcel #datanalysis #programminginexcel",https://techcommunity.microsoft.com/t5/excel-blog/announcing-lambda-turn-excel-formulas-into-custom-functions/ba-p/1925546#.X_xLgOM5A7Y.linkedin,https://techcommunity.microsoft.com/t5/image/serverpage/image-id/237071i90461465F92653FF?v=1.0,MEMBER_NETWORK
 2021-01-08 17:06:39,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6753356243596922881,Akshay Jang Bahadur #Kudos I really appreciate the impact you create in everything that you do #MakingAnImpact 🙏,"","",MEMBER_NETWORK
 2021-01-08 03:26:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6753149936260542464,"SMITH - Finally, something that understands a paragraph and relationships between paragraphs""
 """"
@@ -6097,17 +6553,17 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""#machinelearning #datascience #ml #deeplearning #ai ""
 """"
-""https://lnkd.in/g37dxsh",https://analyticsindiamag.com/top-10-datarobot-alternatives-one-must-know/,https://analyticsindiamag.com/wp-content/uploads/2020/11/Aim_dr.jpg,MEMBER_NETWORK
-2020-11-30 07:13:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6739073881430196224,"Interesting ""
-""""
-""#machinelearning #datascience #ml #deeplearning #ai ""
-""""
 ""https://lnkd.in/g37dxsh",https://analyticsindiamag.com/top-10-datarobot-alternatives-one-must-know/,https://analyticsindiamag.com/wp-content/uploads/2020/11/Blood_pressure_monitoring-180x180.jpg,MEMBER_NETWORK
 2020-11-30 07:13:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6739073881430196224,"Interesting ""
 """"
 ""#machinelearning #datascience #ml #deeplearning #ai ""
 """"
 ""https://lnkd.in/g37dxsh",https://analyticsindiamag.com/top-10-datarobot-alternatives-one-must-know/,https://analyticsindiamag.com/wp-content/authors/ambika.choudhury-239.jpg,MEMBER_NETWORK
+2020-11-30 07:13:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6739073881430196224,"Interesting ""
+""""
+""#machinelearning #datascience #ml #deeplearning #ai ""
+""""
+""https://lnkd.in/g37dxsh",https://analyticsindiamag.com/top-10-datarobot-alternatives-one-must-know/,https://analyticsindiamag.com/wp-content/uploads/2020/11/Aim_dr.jpg,MEMBER_NETWORK
 2020-11-27 09:32:20,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6738021621451370496,"The history of computer chips is a thrilling tale of extreme miniaturization.""
 ""The smaller, the better is a trend that’s given birth to the digital world as we know it. So, why on earth would you want to reverse course and make chips a lot bigger? ....""
 ""","","",MEMBER_NETWORK
@@ -6123,13 +6579,13 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2020-11-25 13:15:50,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6737353087687766016,Vikas Razdan #Kudos I want to take a moment to say #ThankYou,"","",MEMBER_NETWORK
 2020-11-25 06:46:19,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6737255064492232704,"If you are using Snowflake, then Snowsight might interest you""
 ""#snowflake #datavisualization ""
-""#clouddw #data #bi",https://bit.ly/39a2tmD,https://cdn.ttgtmedia.com/rms/onlineimages/Snowflake_screenshot_mobile.jpg,MEMBER_NETWORK
+""#clouddw #data #bi",https://bit.ly/39a2tmD,https://cdn.ttgtmedia.com/rms/onlineImages/avidon_eric.jpg,MEMBER_NETWORK
 2020-11-25 06:46:19,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6737255064492232704,"If you are using Snowflake, then Snowsight might interest you""
 ""#snowflake #datavisualization ""
 ""#clouddw #data #bi",https://bit.ly/39a2tmD,https://cdn.ttgtmedia.com/visuals/searchBusinessAnalytics/BI_management/businessanalytics_article_002.jpg,MEMBER_NETWORK
 2020-11-25 06:46:19,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6737255064492232704,"If you are using Snowflake, then Snowsight might interest you""
 ""#snowflake #datavisualization ""
-""#clouddw #data #bi",https://bit.ly/39a2tmD,https://cdn.ttgtmedia.com/rms/onlineImages/avidon_eric.jpg,MEMBER_NETWORK
+""#clouddw #data #bi",https://bit.ly/39a2tmD,https://cdn.ttgtmedia.com/rms/onlineimages/Snowflake_screenshot_mobile.jpg,MEMBER_NETWORK
 2020-11-23 15:18:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6736659166594777088,"Looking forward to the session by Kalyan Vennelakanti""
 ""#data  #DenodoDataFest""
 ""","","",MEMBER_NETWORK
@@ -6249,8 +6705,8 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2020-06-28 10:15:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682949409166127104,"Our $wap Loyalty Exchange platform deployed on Hyperledger  Fabric technology, helps customers redeem reward points across providers for goods and services. Download case study: https://okt.to/elfr0U",https://okt.to/SmA2xN,https://s3.amazonaws.com/com-oktopost-app-message-pictures/9e29f3ca-00bb-4e63-a7dc-fc04a5e29ded/SocialMediaBanner.jpg,MEMBER_NETWORK
 2020-06-28 10:15:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682949407631007744,"Our revolutionary $wap loyalty platform helps ease merchant on-boarding with a new #blockchain-powered platform that introduces a fast, seamless system for acquirer banks and payment service providers to engage with new businesses. Download case study: https://okt.to/TgEAMB""
 "" ",https://okt.to/6hHct5,https://s3.amazonaws.com/com-oktopost-app-message-pictures/9e29f3ca-00bb-4e63-a7dc-fc04a5e29ded/SocialMediaBanner.jpg,MEMBER_NETWORK
-2020-06-27 13:00:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682628540845850624,"Amazing journey in to what is under the hood of the Delta Engine, a journey in to how CPUs continue to be bottleneck, How workloads have changed and genesis of Photon from a paper in 2005 around Hyper-Pipelining Query Execution and how Photon is better utilizing the SIMD register width, if only I could understand everything he said …",https://www.youtube.com/watch?v=o54YMz8zvCY&feature=share,https://i.ytimg.com/vi/o54YMz8zvCY/hqdefault.jpg,MEMBER_NETWORK
 2020-06-27 13:00:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682628540845850624,"Amazing journey in to what is under the hood of the Delta Engine, a journey in to how CPUs continue to be bottleneck, How workloads have changed and genesis of Photon from a paper in 2005 around Hyper-Pipelining Query Execution and how Photon is better utilizing the SIMD register width, if only I could understand everything he said …",https://www.youtube.com/watch?v=o54YMz8zvCY&feature=share,https://i.ytimg.com/vi/o54YMz8zvCY/maxresdefault.jpg,MEMBER_NETWORK
+2020-06-27 13:00:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682628540845850624,"Amazing journey in to what is under the hood of the Delta Engine, a journey in to how CPUs continue to be bottleneck, How workloads have changed and genesis of Photon from a paper in 2005 around Hyper-Pipelining Query Execution and how Photon is better utilizing the SIMD register width, if only I could understand everything he said …",https://www.youtube.com/watch?v=o54YMz8zvCY&feature=share,https://i.ytimg.com/vi/o54YMz8zvCY/hqdefault.jpg,MEMBER_NETWORK
 2020-06-27 10:15:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682587139160449024,"The journey of Spark narrated by the person who wrote it first, Matei Zaharia. ""
 ""Interesting things learnt ""
 ""1) 68% of the commands on Databricks today are in Python, compared to 18% in SQL follwed by 11% in Scala and 3% in R. ""
@@ -6264,8 +6720,8 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""9) Spark 3.0 is 2x faster than 2.4""
 ""10) ANSI SQL compliance",https://www.youtube.com/watch?v=p4PkA2huzVc&feature=share,https://i.ytimg.com/vi/p4PkA2huzVc/hqdefault.jpg,MEMBER_NETWORK
 2020-06-27 07:59:06,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682552812011835393,"precision in Supply Chain through Digitization, concepts like Cross Stocking, contactless delivery and auto correct delivery addresses based on local intelligence - Nice listening to Amit Kulkarni and Kashi KS","","",MEMBER_NETWORK
-2020-06-27 07:43:15,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682548825111990272,"Simple overview of how Data Lakehouse pattern developed from Data Warehouses, Data Lakes, the nine challenges that traditional data lakes had and how Delta Lake solves them. While This is something which all people using Delta Lake for the past year knew about, it is all packaged in to this nice 15 minute visual capsule :)",https://www.youtube.com/watch?v=g11y-kJHr3I&feature=share,https://i.ytimg.com/vi/g11y-kJHr3I/maxresdefault.jpg,MEMBER_NETWORK
 2020-06-27 07:43:15,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682548825111990272,"Simple overview of how Data Lakehouse pattern developed from Data Warehouses, Data Lakes, the nine challenges that traditional data lakes had and how Delta Lake solves them. While This is something which all people using Delta Lake for the past year knew about, it is all packaged in to this nice 15 minute visual capsule :)",https://www.youtube.com/watch?v=g11y-kJHr3I&feature=share,https://i.ytimg.com/vi/g11y-kJHr3I/hqdefault.jpg,MEMBER_NETWORK
+2020-06-27 07:43:15,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682548825111990272,"Simple overview of how Data Lakehouse pattern developed from Data Warehouses, Data Lakes, the nine challenges that traditional data lakes had and how Delta Lake solves them. While This is something which all people using Delta Lake for the past year knew about, it is all packaged in to this nice 15 minute visual capsule :)",https://www.youtube.com/watch?v=g11y-kJHr3I&feature=share,https://i.ytimg.com/vi/g11y-kJHr3I/maxresdefault.jpg,MEMBER_NETWORK
 2020-06-27 07:22:45,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6682543667414106112,Interesting development - Lot more to read about Photon :),"","",MEMBER_NETWORK
 2020-06-19 14:58:03,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6679759143210913793,The new normal,"","",MEMBER_NETWORK
 2020-06-18 10:50:17,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6679334400561303552,Technology outlook for the low touch economy #techtrends,"","",MEMBER_NETWORK
@@ -6357,13 +6813,13 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""Don’t Focus on Big Data; Focus on the Data That’s Big""
 ""#bigdata #data #datamanagement #datamodeling""
 ""https://lnkd.in/fugixAD","","",MEMBER_NETWORK
-2020-03-01 14:49:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6639894437499629568,Definitely read the first two paragraphs ! #analytics #neuralnetworks #bigdata #artificialintelligence #datascience,https://www.forbes.com/sites/bernardmarr/2020/02/24/the-9-best-free-online-data-science-courses-in-2020/#4d0ed5942bbf,https://specials-images.forbesimg.com/imageserve/5e535e1dd378190007f41e88/960x0.jpg?fit=scale,MEMBER_NETWORK
 2020-03-01 14:49:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6639894437499629568,Definitely read the first two paragraphs ! #analytics #neuralnetworks #bigdata #artificialintelligence #datascience,https://www.forbes.com/sites/bernardmarr/2020/02/24/the-9-best-free-online-data-science-courses-in-2020/#4d0ed5942bbf,https://thumbor.forbes.com/thumbor/600x315/https%3A%2F%2Fspecials-images.forbesimg.com%2Fimageserve%2F5e535e1dd378190007f41e88%2F960x0.jpg,MEMBER_NETWORK
+2020-03-01 14:49:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6639894437499629568,Definitely read the first two paragraphs ! #analytics #neuralnetworks #bigdata #artificialintelligence #datascience,https://www.forbes.com/sites/bernardmarr/2020/02/24/the-9-best-free-online-data-science-courses-in-2020/#4d0ed5942bbf,https://specials-images.forbesimg.com/imageserve/5e535e1dd378190007f41e88/960x0.jpg?fit=scale,MEMBER_NETWORK
 2020-03-01 04:53:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6639744320331186176,Nice one Krishna Prabu,"","",MEMBER_NETWORK
 2020-03-01 04:47:37,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6639742858217787392,Great example of Data Driven Culture,"","",MEMBER_NETWORK
 2020-02-28 10:36:52,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6639105974596657152,Pradeep Ramaswamy #Kudos Thanks for creating the right impact in all that you do #MakingAnImpact,"","",MEMBER_NETWORK
-2020-02-26 03:36:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6638275292001550336,Open Source and cloud - Two of the hottest topics in the market.,http://bit.ly/2SJHpLb,https://cdn.ttgtmedia.com/rms/computerweekly/CWE-250220-cover-252px.jpg,MEMBER_NETWORK
 2020-02-26 03:36:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6638275292001550336,Open Source and cloud - Two of the hottest topics in the market.,http://bit.ly/2SJHpLb,https://itknowledgeexchange.techtarget.com/open-source-insider/files/2020/02/Ali_Ghodsi.jpg,MEMBER_NETWORK
+2020-02-26 03:36:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6638275292001550336,Open Source and cloud - Two of the hottest topics in the market.,http://bit.ly/2SJHpLb,https://cdn.ttgtmedia.com/rms/computerweekly/CWE-250220-cover-252px.jpg,MEMBER_NETWORK
 2020-02-21 09:06:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6636546608932716544,"Very nicely articulated. Data is the starting point...""
 ""#data #analytics #dataanalytics #datascience #artificialintelligence #algorithms #ai #machinelearning #ml #deeplearning #neuralnetworks #datamanagement",https://www.forbes.com/sites/markminevich/2020/02/19/5-steps-to-get-digital-enterprises-ready-for-ai-adoption/#4ffddd023154,https://specials-images.forbesimg.com/imageserve/1072273650/960x0.jpg?fit=scale,MEMBER_NETWORK
 2020-02-21 09:06:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6636546608932716544,"Very nicely articulated. Data is the starting point...""
@@ -6420,11 +6876,11 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""https://lnkd.in/fFJH3dw""
 ""#neuralnetworks #machinelearning #ai #artificialintelligence #datascience #ml #continouslearning #algorithms #technology",https://towardsdatascience.com/transformers-141e32e69591,https://miro.medium.com/max/1127/1*Aqcm4iX3AQNWx9Zb-z7o1Q.png,MEMBER_NETWORK
-2020-01-12 06:26:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622010772488851456,#kpis #kpi,https://www.scoro.com/blog/financial-kpis-for-financial-kpi-dashboard/,https://www.scoro.com/wp-content/uploads/2016/03/Financial-KPIs.jpg,MEMBER_NETWORK
 2020-01-12 06:26:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622010772488851456,#kpis #kpi,https://www.scoro.com/blog/financial-kpis-for-financial-kpi-dashboard/,https://www.scoro.com/wp-content/uploads/Karola-Karlson.jpg,MEMBER_NETWORK
+2020-01-12 06:26:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622010772488851456,#kpis #kpi,https://www.scoro.com/blog/financial-kpis-for-financial-kpi-dashboard/,https://www.scoro.com/wp-content/uploads/2016/03/Financial-KPIs.jpg,MEMBER_NETWORK
 2020-01-12 06:26:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622010772488851456,#kpis #kpi,https://www.scoro.com/blog/financial-kpis-for-financial-kpi-dashboard/,https://www.scoro.com/wp-content/uploads/2016/03/Quick-ratio-financial-kpi.png,MEMBER_NETWORK
-2020-01-12 06:19:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622009010499481600,#kpis #kpi,https://www.accountingdepartment.com/blog/12-key-performance-indicators-you-should-be-tracking,https://www.accountingdepartment.com/hubfs/Blog-Images/AdobeStock_204813238.jpg#keepProtocol,MEMBER_NETWORK
 2020-01-12 06:19:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622009010499481600,#kpis #kpi,https://www.accountingdepartment.com/blog/12-key-performance-indicators-you-should-be-tracking,https://www.accountingdepartment.com/hs-fs/hubfs/Blog-Images/AdobeStock_204813238.jpg?width=600&name=AdobeStock_204813238.jpg,MEMBER_NETWORK
+2020-01-12 06:19:39,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6622009010499481600,#kpis #kpi,https://www.accountingdepartment.com/blog/12-key-performance-indicators-you-should-be-tracking,https://www.accountingdepartment.com/hubfs/Blog-Images/AdobeStock_204813238.jpg#keepProtocol,MEMBER_NETWORK
 2020-01-12 05:59:23,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6622003913606426624,Naveen K #Kudos Thanks for impacting thousands of careers #MakingAnImpact,"","",MEMBER_NETWORK
 2020-01-11 07:28:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6621663827945713664,Mindtree Global Learning Centre,"","",MEMBER_NETWORK
 2020-01-10 04:38:19,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6621258733240578048,Santhosh MP #Kudos I really appreciate all that you do #ThankYou,"","",MEMBER_NETWORK
@@ -6518,9 +6974,9 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""","","",MEMBER_NETWORK
 2019-12-07 09:26:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6609010161161990144,"","","",MEMBER_NETWORK
 2019-12-07 05:17:49,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6608947487543779328,"Can't claim I understood everything :) I liked the overall flow and focus on ""Understanding the Business Value"", which generally gets lost in technical blogs. #deeplearning #ml #artificialintelligence #machinelearning","","",MEMBER_NETWORK
-2019-12-07 05:12:05,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6608946044065673217,"We won the South Asian Federation of Accountants (#SAFA) award as a mark of recognition of our strong ethics, excellence in financial reporting and corporate governance. Read more: https://okt.to/XFYwet""
-""","","",MEMBER_NETWORK
 2019-12-07 05:12:05,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6608946043419754496,"Mindtree achieved specialization in #Adobe Experience Manager Run & Operate in Americas region. Kudos to the team! https://okt.to/D8jZgJ""
+""","","",MEMBER_NETWORK
+2019-12-07 05:12:05,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6608946044065673217,"We won the South Asian Federation of Accountants (#SAFA) award as a mark of recognition of our strong ethics, excellence in financial reporting and corporate governance. Read more: https://okt.to/XFYwet""
 ""","","",MEMBER_NETWORK
 2019-12-03 08:55:16,https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6607552658301640705,"Our opinions are greatly influenced by what we read, hence here is a subset of what I have read over last two years (Since I wrote Part 2 of the blog) #artificialintelligence #isg #neuralnetworks #ml #deeplearning #datascience #machinelearning #ai","","",MEMBER_NETWORK
 2019-12-03 03:35:00,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6607472063005454336,"","","",MEMBER_NETWORK
@@ -6752,10 +7208,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2018-11-18 14:35:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469931004726468608,Interesting thoughts around Digital Twin,"","",MEMBER_NETWORK
 2018-11-17 07:50:21,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469466546380070912,Future of data warehouse is in the cloud and Snowflake is one of the three major players. This video explains the architecture in a simple illustrative manner in 6 minutes,https://www.youtube.com/attribution_link?a=EXO2zSyb7rM&u=%2Fwatch%3Fv%3DdZlBCLLL7UA%26feature%3Dshare,https://media.licdn.com/media-proxy/ext?w=1280&h=720&f=n&hash=MvU8WKfKZpxJ1HWmpH84Cmn56uo%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6j3QIOyxEmrq2OoACm7QhDf47-IUzdJyLPi8rdMT-rLISLLOTw4QFSZnZBxw,MEMBER_NETWORK
 2018-11-17 07:50:21,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469466546380070912,Future of data warehouse is in the cloud and Snowflake is one of the three major players. This video explains the architecture in a simple illustrative manner in 6 minutes,https://www.youtube.com/attribution_link?a=EXO2zSyb7rM&u=%2Fwatch%3Fv%3DdZlBCLLL7UA%26feature%3Dshare,"",MEMBER_NETWORK
-2018-11-17 02:48:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469390672062443520,"The center of gravity is shifting, 4 mega trends , the one that interests me the most is ML & AI running on containers and microservices",https://venturebeat.com/2018/10/06/cloudera-and-hortonworks-merger-means-hadoops-influence-is-declining/,https://media.licdn.com/media-proxy/ext?w=578&h=346&f=n&hash=1WnG4tuvaL2Tza4jJYgXjMWzQ4E%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R68lhUO1w4k4quAuQGz60oIUpKRAW__H3D0vsrFICu2KJOcZrChpVUJeSwexVhnP7f5HnT_SNPrJNy2OdF0jJ_wJuPnMlFAeggkjHkS7d03,MEMBER_NETWORK
 2018-11-17 02:48:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469390672062443520,"The center of gravity is shifting, 4 mega trends , the one that interests me the most is ML & AI running on containers and microservices",https://venturebeat.com/2018/10/06/cloudera-and-hortonworks-merger-means-hadoops-influence-is-declining/,"",MEMBER_NETWORK
-2018-11-17 02:48:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469390672062443520,"The center of gravity is shifting, 4 mega trends , the one that interests me the most is ML & AI running on containers and microservices",https://venturebeat.com/2018/10/06/cloudera-and-hortonworks-merger-means-hadoops-influence-is-declining/,https://media.licdn.com/media-proxy/ext?w=350&h=175&f=n&hash=vHVqzQyqqsFu9JQRjO64YJj9qOE%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R68lhUO1w4k4quAuQGz60oIUpKRAW__H3D0vsrFICu2KJOcZrChpVUJeCQewVpmPbDxFC2hS8ahd9W4IsIry8DqZsWnbx0DNE9j1Swdz4BsbF83oYavFbbxbCI,MEMBER_NETWORK
+2018-11-17 02:48:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469390672062443520,"The center of gravity is shifting, 4 mega trends , the one that interests me the most is ML & AI running on containers and microservices",https://venturebeat.com/2018/10/06/cloudera-and-hortonworks-merger-means-hadoops-influence-is-declining/,https://media.licdn.com/media-proxy/ext?w=578&h=346&f=n&hash=1WnG4tuvaL2Tza4jJYgXjMWzQ4E%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R68lhUO1w4k4quAuQGz60oIUpKRAW__H3D0vsrFICu2KJOcZrChpVUJeSwexVhnP7f5HnT_SNPrJNy2OdF0jJ_wJuPnMlFAeggkjHkS7d03,MEMBER_NETWORK
 2018-11-17 02:48:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469390672062443520,"The center of gravity is shifting, 4 mega trends , the one that interests me the most is ML & AI running on containers and microservices",https://venturebeat.com/2018/10/06/cloudera-and-hortonworks-merger-means-hadoops-influence-is-declining/,https://media.licdn.com/media-proxy/ext?w=350&h=175&f=n&hash=F1qYq%2FcJwunIVM5Q%2BhC6JVSKcac%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R68lhUO1w4k4quAuQGz60oIUpKRAW__H3D0vsrFICu2KJOcZrChpVUJeS0e81dwKrr2XVO5TdehKYrudcFwiorlI421ckpUJ05kyzgboeEWdwkqssu0APj5eisTgbkIKH2eYu68IUErGCwnoO2FIQ,MEMBER_NETWORK
+2018-11-17 02:48:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469390672062443520,"The center of gravity is shifting, 4 mega trends , the one that interests me the most is ML & AI running on containers and microservices",https://venturebeat.com/2018/10/06/cloudera-and-hortonworks-merger-means-hadoops-influence-is-declining/,https://media.licdn.com/media-proxy/ext?w=350&h=175&f=n&hash=vHVqzQyqqsFu9JQRjO64YJj9qOE%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R68lhUO1w4k4quAuQGz60oIUpKRAW__H3D0vsrFICu2KJOcZrChpVUJeCQewVpmPbDxFC2hS8ahd9W4IsIry8DqZsWnbx0DNE9j1Swdz4BsbF83oYavFbbxbCI,MEMBER_NETWORK
 2018-11-17 02:20:45,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469383599861923840,Aquisitions in the age of AI,"","",MEMBER_NETWORK
 2018-11-17 02:17:42,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6469382831578681344,"Big data is dead, long live data! #technology #data #bigdata #machinelearning #mapreduce #ai",http://www.forbes.com/sites/forbestechcouncil/2018/11/16/are-we-nearing-the-end-of-hadoop-and-big-data/,"",MEMBER_NETWORK
 2018-11-16 00:36:17,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6468994921515847680,https://lnkd.in/feXKRge #machinelearning #artificialintelligence #deeplearning #ai,https://medium.com/@andrewng/announcing-ai-for-everyone-a-new-course-from-deeplearning-ai-44b609c042f,"",MEMBER_NETWORK
@@ -6780,20 +7236,20 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2018-10-01 07:14:14,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6452425229133238272,"Manoj Karanth - Interview as part of AWS Summit in Baharain, What does this mean to the region? Will this help them leapfrog their tech journey? Will Cloud Native solutions be the norm? How does GDPR play a role""
 """,https://www.youtube.com/attribution_link?a=FUY95AjzXow&u=%2Fwatch%3Fv%3DsX2a5WSdGio%26feature%3Dshare,"",MEMBER_NETWORK
 2018-09-07 04:06:43,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6443680730227765248,"Very interesting article, nice journey with Jupyter Notebooks - #bigdata #terminology #machinelearning #datascience #DataEngineering""
-""https://lnkd.in/eC253HX",https://medium.com/netflix-techblog/notebook-innovation-591ee3221233,"",MEMBER_NETWORK
-2018-09-07 04:06:43,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6443680730227765248,"Very interesting article, nice journey with Jupyter Notebooks - #bigdata #terminology #machinelearning #datascience #DataEngineering""
 ""https://lnkd.in/eC253HX",https://medium.com/netflix-techblog/notebook-innovation-591ee3221233,https://media.licdn.com/media-proxy/ext?w=1600&h=520&f=n&hash=U4UnehJFrCLpEvnmces5g3QjzVA%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6plxVXyxEg56uS4B7-6UJDTJfRTGP-Bjr3q52fYXHpedjeY8zD-ytKeXAFzH1UHp7ZBm2TbejoL_vxJ5wk3A,MEMBER_NETWORK
-2018-08-30 03:42:06,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6440775432022388736,"If you want to start learning big data from the beginning, then read this 5 year old book. I learnt about some 25 new terminologies by glancing through this. Liked the images and the embedded links""
-""https://lnkd.in/fgruA-Y #bigdata #terminology",https://sf.tradepub.com/free/w_hado01/,"",MEMBER_NETWORK
+2018-09-07 04:06:43,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6443680730227765248,"Very interesting article, nice journey with Jupyter Notebooks - #bigdata #terminology #machinelearning #datascience #DataEngineering""
+""https://lnkd.in/eC253HX",https://medium.com/netflix-techblog/notebook-innovation-591ee3221233,"",MEMBER_NETWORK
 2018-08-30 03:42:06,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6440775432022388736,"If you want to start learning big data from the beginning, then read this 5 year old book. I learnt about some 25 new terminologies by glancing through this. Liked the images and the embedded links""
 ""https://lnkd.in/fgruA-Y #bigdata #terminology",https://sf.tradepub.com/free/w_hado01/,https://media.licdn.com/media-proxy/ext?w=1200&h=1555&f=n&hash=14jTv54bAH%2FG4DbsL%2FsiHQApRdU%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6jnhxU1g4g5KuRuE3-50hKCoTOB2W-HEryq4HfYHb2IJqOLufiuxp5IH1VzwQzLOe2GnC2,MEMBER_NETWORK
+2018-08-30 03:42:06,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6440775432022388736,"If you want to start learning big data from the beginning, then read this 5 year old book. I learnt about some 25 new terminologies by glancing through this. Liked the images and the embedded links""
+""https://lnkd.in/fgruA-Y #bigdata #terminology",https://sf.tradepub.com/free/w_hado01/,"",MEMBER_NETWORK
 2018-08-29 10:11:24,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6440511013048676352,"If you are staring your Data Science journey, approach taken by Hari Selvarajan is something you should follow - https://lnkd.in/fkQQKNz""
 """,https://www.kaggle.com/hariselvarajan/titanic-datascience-myfirst-using-one-hot-encoding,"",MEMBER_NETWORK
 2018-08-23 11:06:21,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6438350514529849344,"Mindtree created the on-time and in-full (OTIF) order fulfillment suite to help consumer packaged goods companies gain superior supply chain optimization and visibility. It is one of the first certified industry accelerators on SAP Leonardo. Additionally, Mindtree uses its unique machine learning application service, part of its proprietary ATLAS toolkit, to intelligently route support tickets or suggest known fixes learned from previous SAP issues","","",MEMBER_NETWORK
 2018-08-20 00:42:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6437106461716905984,Mindtree works with Lufthansa to enable Open API functionality taking it to the exclusive club of 4% of IATA members providing this functionality,https://www.mindtree.com/news/lufthansa-and-mindtree-facilitate-context-relevant-travel-planning-direct-booking-api,"",MEMBER_NETWORK
 2018-08-18 16:26:22,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6436619109487730688,Proud to have been part of this journey. Happy birthday Mindtree! ,"","",MEMBER_NETWORK
-2018-08-18 15:45:03,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6436608714140147712,"If you want to learn about cloud computing from scratch and have 45 minutes, this is worth the time",https://www.youtube.com/attribution_link?a=sbhQN8g4AK0&u=%2Fwatch%3Fv%3DA8_9hwC4jO4%26feature%3Dshare,"",MEMBER_NETWORK
 2018-08-18 15:45:03,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6436608714140147712,"If you want to learn about cloud computing from scratch and have 45 minutes, this is worth the time",https://www.youtube.com/attribution_link?a=sbhQN8g4AK0&u=%2Fwatch%3Fv%3DA8_9hwC4jO4%26feature%3Dshare,https://media.licdn.com/media-proxy/ext?w=1280&h=720&f=n&hash=NsRBUatC4UKEzD09gRG%2FAWh7Qdc%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6j3QIOyxEmrq2OoACm7QhmHb2FCnfSX3_V_srdMT-rLISLLOTw4QFSZnZBxw,MEMBER_NETWORK
+2018-08-18 15:45:03,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6436608714140147712,"If you want to learn about cloud computing from scratch and have 45 minutes, this is worth the time",https://www.youtube.com/attribution_link?a=sbhQN8g4AK0&u=%2Fwatch%3Fv%3DA8_9hwC4jO4%26feature%3Dshare,"",MEMBER_NETWORK
 2018-08-18 13:53:36,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6436580666405683200,"An interesting story, 150 years of data, moved to cloud in 24 hours at a cost of $240",https://www.youtube.com/attribution_link?a=Pnzb9AQzNIs&u=%2Fwatch%3Fv%3DeCv7EA9UpxY%26feature%3Dshare,"",MEMBER_NETWORK
 2018-08-10 09:54:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6433621478352220160,More than 70% of the investors support Mindtree decision to spend 10% profit on CSR,https://www.livemint.com/Companies/9qac964t7mKQQkNOqfaImO/Mindtree-move-to-spend-10-profit-on-CSR-spurs-investor-deba.html,"",MEMBER_NETWORK
 2018-08-10 02:42:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6433512792761962496,Very interesting perspective from Praveen P Jose,"","",MEMBER_NETWORK
@@ -6801,9 +7257,9 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2018-08-06 03:21:33,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6432072950282846208,My first BOSS had a great impact on my career. I can't even tag him as he is not active on social media. Thanks Steve for everything #leadership ,"","",MEMBER_NETWORK
 2018-07-30 08:28:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429613470060253184,"Are organizations that are spending as much as 20%-25% of their revenue on trade promotions, really utilizing the investments appropriately?""
 ""https://lnkd.in/fGwCMW6 #investments #dataquality #tradepromotions ",https://www.mindtree.com/blog/trade-promotion-intelligence-right-steps-towards-optimization,"",MEMBER_NETWORK
-2018-07-30 08:17:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429610597033312256,quick read which covers basics,https://www.mapr.com/blog/containers-vs-vms-a-5-minute-guide-to-understanding-their-differences/,https://media.licdn.com/media-proxy/ext?w=3026&h=3024&f=n&hash=afMwOp9hdGic%2BnvNEfQT5kpAw7Y%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6nkgsIjB8u7eGDoUC3q0ZSUYrTEC_iHm_j55PZIzG4J5abIeP_uwxVO3lF0xtxOqXhXXa4UdXtddurJY0vlc2lcw,MEMBER_NETWORK
 2018-07-30 08:17:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429610597033312256,quick read which covers basics,https://www.mapr.com/blog/containers-vs-vms-a-5-minute-guide-to-understanding-their-differences/,https://media.licdn.com/media-proxy/ext?w=974&h=412&f=n&hash=CMZdIThcUAdrhYPLPMFeAgh4GKE%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6nkgsIjB8u7eGDoUC3q0RIS5bdC270GWa3vJadJiqqZJbCfK_8_QNTPHkcx0FrK7q1BG_8V83ofsisOY0v3867c42gbgIPe1EyjG9J6cM-NxohptunFvj1dD0B0eNWeS60Pbz7dB8pGWgh8P_EOo7cLBMB11E,MEMBER_NETWORK
 2018-07-30 08:17:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429610597033312256,quick read which covers basics,https://www.mapr.com/blog/containers-vs-vms-a-5-minute-guide-to-understanding-their-differences/,"",MEMBER_NETWORK
+2018-07-30 08:17:02,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429610597033312256,quick read which covers basics,https://www.mapr.com/blog/containers-vs-vms-a-5-minute-guide-to-understanding-their-differences/,https://media.licdn.com/media-proxy/ext?w=3026&h=3024&f=n&hash=afMwOp9hdGic%2BnvNEfQT5kpAw7Y%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6nkgsIjB8u7eGDoUC3q0ZSUYrTEC_iHm_j55PZIzG4J5abIeP_uwxVO3lF0xtxOqXhXXa4UdXtddurJY0vlc2lcw,MEMBER_NETWORK
 2018-07-30 01:20:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429505692528406528,Technologies to the aid of societies,http://entm.ag/flp,"",MEMBER_NETWORK
 2018-07-30 01:20:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6429505692528406528,Technologies to the aid of societies,http://entm.ag/flp,https://media.licdn.com/media-proxy/ext?w=700&h=350&f=n&hash=f17kVl%2BRUI1dWI9I%2BEbgoL9Wuwk%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6rgAgf1g9v5aCVv0qg9kJJQJfOTGP-Bjr5pYvENSmtZsSXe62jpF0WZy4BkQwyeu-rQDTgEZC1Nsm3OJg13tWmYM-3bUpTMEph1zsevoZ1MwkhssuxDO_kaHMZgrwebj2yI-S7PQM,MEMBER_NETWORK
 2018-07-28 05:11:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6428839244986454016,Manoj Karanth talking about Platformization of Technology,https://www.youtube.com/attribution_link?a=NV-GsxX8Uos&u=%2Fwatch%3Fv%3DQqeoofTu5nQ%26feature%3Dshare,"",MEMBER_NETWORK
@@ -6828,11 +7284,11 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2018-04-08 17:18:23,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6388797001168977920,"If you believe your GPS navigation recommendations blindly , then rethink- ""GPS's algorithm does not concern itself with factors important to truckers carrying a heavy load, such as the 43's 1,300-foot elevation drop over four miles with two sharp turns""""
 ""https://lnkd.in/fjSD6bk",https://www.wired.com/2017/04/courts-using-ai-sentence-criminals-must-stop-now/,https://media.licdn.com/media-proxy/ext?w=2400&h=1800&f=n&hash=Ec%2FVWe3YhdHngwBJQXciIlnWwHA%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6nlh8Tw1I26byEqQGz60oIVYrTFm_iRCCj-NOFNHXvfsfcfebyoQsfeX5UwgY6d_D1EXOlR9GjbOXtedxxl8SKeMm5bxNJSg4_iGwC38U6LQpplL3oD_v3,MEMBER_NETWORK
 2018-04-08 17:09:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6388794763319042048,"The future of AI is here - The State of Explainable AI""
-""https://lnkd.in/fEPJjsz",https://medium.com/@jschwiep/the-state-of-explainable-ai-e252207dc46b,"",MEMBER_NETWORK
+""https://lnkd.in/fEPJjsz",https://medium.com/@jschwiep/the-state-of-explainable-ai-e252207dc46b,https://media.licdn.com/media-proxy/ext?w=845&h=261&f=n&hash=FCp5HUPAT4O1HvpGEqsXhzdpWZ8%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6plxVXyxEg56uS4B7-6UJDTJfRTGP-Bjr3q52fYXHpedjfY7Pg4Bt-C3VL2WI6Fe_5P2n_,MEMBER_NETWORK
 2018-04-08 17:09:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6388794763319042048,"The future of AI is here - The State of Explainable AI""
 ""https://lnkd.in/fEPJjsz",https://medium.com/@jschwiep/the-state-of-explainable-ai-e252207dc46b,https://media.licdn.com/media-proxy/ext?w=274&h=270&f=n&hash=JClkteFlhx0uqFJo1hi0hqq696A%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6plxVXyxEg56uS4B7-6UJDTJfRTGP-Bjr3q52fYXHpedjfY8bcpQFgCUME5w1oDrzJPk3_,MEMBER_NETWORK
 2018-04-08 17:09:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6388794763319042048,"The future of AI is here - The State of Explainable AI""
-""https://lnkd.in/fEPJjsz",https://medium.com/@jschwiep/the-state-of-explainable-ai-e252207dc46b,https://media.licdn.com/media-proxy/ext?w=845&h=261&f=n&hash=FCp5HUPAT4O1HvpGEqsXhzdpWZ8%3D&ora=1%2CaFBCTXdkRmpGL2lvQUFBPQ%2CxAVta5g-0R6plxVXyxEg56uS4B7-6UJDTJfRTGP-Bjr3q52fYXHpedjfY7Pg4Bt-C3VL2WI6Fe_5P2n_,MEMBER_NETWORK
+""https://lnkd.in/fEPJjsz",https://medium.com/@jschwiep/the-state-of-explainable-ai-e252207dc46b,"",MEMBER_NETWORK
 2018-04-08 17:04:09,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6388791562079436804,"Mindtree is looking for people with Azure, Big Data & Power BI skills. Do refer profiles. Send them to me at vinayak.pai@mindtree.com""
 """"
 ""","","",MEMBER_NETWORK
@@ -6846,10 +7302,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2018-04-02 06:42:01,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6386462525533327361,"Open Datasets for the Data Science enthusiasts""
 """"
 """,https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/,https://s3-ap-south-1.amazonaws.com/av-blog-media/wp-content/uploads/2018/03/MNIST.png,MEMBER_NETWORK
-2018-04-02 06:42:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6386462529408860160,Open Datasets for the Data Science enthusiasts,https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/,"",MEMBER_NETWORK
 2018-04-02 06:42:01,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6386462525533327361,"Open Datasets for the Data Science enthusiasts""
 """"
 """,https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/,"",MEMBER_NETWORK
+2018-04-02 06:42:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6386462529408860160,Open Datasets for the Data Science enthusiasts,https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/,"",MEMBER_NETWORK
 2018-03-31 06:27:50,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6385734183372800000,"Jayashree Iyangar writes about - Decision Moments for Marketers to Elevate Customer Experience""
 ""https://lnkd.in/emMQzJD","","",MEMBER_NETWORK
 2018-03-31 06:25:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6385733682149281793,Mindtree Awarded 2018 Adobe Experience Business Award ,"","",MEMBER_NETWORK
@@ -6965,10 +7421,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-11-24 08:18:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6339738696723591168,Totally Agree,"","",MEMBER_NETWORK
 2017-11-22 14:02:20,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6339100528999530496,"Very interesting roles which are emerging, curator and mentor!","","",MEMBER_NETWORK
 2017-11-20 11:25:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6338336160582066176,Great to see Mindtree featured in the Agile & DevOps services research from Gartner,"","",MEMBER_NETWORK
+2017-11-20 07:12:05,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6338272508365635584,Very interesting development - This partnership would benefit a lot of customers,"","",MEMBER_NETWORK
 2017-11-20 07:12:05,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6338272109487329282,"Microsoft + Databricks - Partnership""
 """"
 ""","","",MEMBER_NETWORK
-2017-11-20 07:12:05,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6338272508365635584,Very interesting development - This partnership would benefit a lot of customers,"","",MEMBER_NETWORK
 2017-11-17 13:20:33,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6337278074580766720,"Very insightful, Decentralized AI is an interesting concept, got me to read AI on mobile as well",https://www.forbes.com/sites/forbestechcouncil/2017/11/16/why-decentralized-artificial-intelligence-will-reinvent-the-industry-as-we-know-it/#21b1a8a4511a,"",MEMBER_NETWORK
 2017-11-17 13:20:33,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6337278074710790144,"Decentralized AI and AI on mobile""
 """"
@@ -6982,10 +7438,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-10-30 03:40:08,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6330608543305162754,"Industry leading use of Data Lake, Data Science and AI, making autonomous ships a reality""
 """"
 """,https://www.forbes.com/sites/bernardmarr/2017/10/23/rolls-royce-and-google-partner-to-create-smarter-autonomous-ships-based-on-ai-and-machine-learning/,"",MEMBER_NETWORK
+2017-10-30 03:40:08,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6330609022634426368,"Industry leading use of Data Lake, Data Science and AI, making autonomous ships a reality",https://www.forbes.com/sites/bernardmarr/2017/10/23/rolls-royce-and-google-partner-to-create-smarter-autonomous-ships-based-on-ai-and-machine-learning/#1e27d6256dfe,"",MEMBER_NETWORK
 2017-10-30 03:40:08,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6330608543305162754,"Industry leading use of Data Lake, Data Science and AI, making autonomous ships a reality""
 """"
 """,https://www.forbes.com/sites/bernardmarr/2017/10/23/rolls-royce-and-google-partner-to-create-smarter-autonomous-ships-based-on-ai-and-machine-learning/,https://specials-images.forbesimg.com/imageserve/712848085/960x0.jpg?fit=scale,MEMBER_NETWORK
-2017-10-30 03:40:08,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6330609022634426368,"Industry leading use of Data Lake, Data Science and AI, making autonomous ships a reality",https://www.forbes.com/sites/bernardmarr/2017/10/23/rolls-royce-and-google-partner-to-create-smarter-autonomous-ships-based-on-ai-and-machine-learning/#1e27d6256dfe,"",MEMBER_NETWORK
 2017-10-30 03:32:00,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6330605723910791172,"Data Lake - Big Data - Analytics""
 """"
 """,https://www.bernardmarr.com/default.asp?contentID=684,"",MEMBER_NETWORK
@@ -6995,10 +7451,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-10-29 11:20:41,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6330362536243879936,The main question remains unanswered - how do we derive value from data in  the (warehouse of lake or swamp),"","",MEMBER_NETWORK
 2017-10-24 11:48:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6328557615202824192,"For the people who breath data, this might be an interesting article""
 ""https://lnkd.in/fxKNmXR",https://databricks.com/blog/2017/08/31/cost-based-optimizer-in-apache-spark-2-2.html,"",MEMBER_NETWORK
+2017-10-24 11:10:14,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6328547966869176320,"AI & Automation would definitely have a significant impact, but this article helps us get the facts straight",https://www.forbes.com/sites/bernardmarr/2017/10/03/5-myths-about-artificial-intelligence-ai-you-must-stop-believing/#5652432b2739,"",MEMBER_NETWORK
 2017-10-24 11:10:14,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6328547585028128773,"AI Myths""
 """"
 ""AI & Automation would definitely have a significant impact, but this article helps us get the facts straight",https://www.forbes.com/sites/bernardmarr/2017/10/03/5-myths-about-artificial-intelligence-ai-you-must-stop-believing/,"",MEMBER_NETWORK
-2017-10-24 11:10:14,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6328547966869176320,"AI & Automation would definitely have a significant impact, but this article helps us get the facts straight",https://www.forbes.com/sites/bernardmarr/2017/10/03/5-myths-about-artificial-intelligence-ai-you-must-stop-believing/#5652432b2739,"",MEMBER_NETWORK
 2017-10-24 11:10:14,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6328547585028128773,"AI Myths""
 """"
 ""AI & Automation would definitely have a significant impact, but this article helps us get the facts straight",https://www.forbes.com/sites/bernardmarr/2017/10/03/5-myths-about-artificial-intelligence-ai-you-must-stop-believing/,https://specials-images.forbesimg.com/imageserve/725908177/960x0.jpg?fit=scale,MEMBER_NETWORK
@@ -7049,17 +7505,17 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 """,https://www.forbes.com/sites/bernardmarr/2017/09/19/how-robots-iot-and-artificial-intelligence-are-transforming-the-police/,"",MEMBER_NETWORK
 2017-09-25 05:48:25,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6317957733148655616,"We are getting closer to Minority report, but by using technology and not psychics",https://www.forbes.com/sites/bernardmarr/2017/09/19/how-robots-iot-and-artificial-intelligence-are-transforming-the-police/#7f09b79f5d61,"",MEMBER_NETWORK
-2017-09-25 05:43:00,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6317956369769172992,A quick read for enthusiasts who want to learn about Blockchains,https://www.forbes.com/sites/bernardmarr/2017/09/21/14-things-everyone-should-know-about-blockchains/#27f915fa252a,"",MEMBER_NETWORK
 2017-09-25 05:43:00,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6317955544791515140,"Blockchain""
 """"
 """,https://www.forbes.com/sites/bernardmarr/2017/09/21/14-things-everyone-should-know-about-blockchains/,"",MEMBER_NETWORK
+2017-09-25 05:43:00,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6317956369769172992,A quick read for enthusiasts who want to learn about Blockchains,https://www.forbes.com/sites/bernardmarr/2017/09/21/14-things-everyone-should-know-about-blockchains/#27f915fa252a,"",MEMBER_NETWORK
 2017-09-22 11:37:50,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6316958501734313984,Waiting to read this,"","",MEMBER_NETWORK
 2017-09-20 04:24:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6316124667384041472,Digital Transformation a top priority for many CEOs,"","",MEMBER_NETWORK
+2017-09-15 02:18:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3Ag6639926-6314280222103560195,"","","",MEMBER_NETWORK
+2017-09-15 02:18:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6314281117281280000,"Growth of Analytics and Data Science in an organization from inside the enterprise perspective, simple but effective","","",MEMBER_NETWORK
 2017-09-15 02:18:52,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6314280222103560195,"Insider view on Analytics in an org""
 """"
 ""","","",MEMBER_NETWORK
-2017-09-15 02:18:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3Ag6639926-6314280222103560195,"","","",MEMBER_NETWORK
-2017-09-15 02:18:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6314281117281280000,"Growth of Analytics and Data Science in an organization from inside the enterprise perspective, simple but effective","","",MEMBER_NETWORK
 2017-09-13 03:56:23,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6313580454691868675,"Digital Pumpkin""
 """"
 """,http://www.thehindu.com/business/Industry/mindtree-opens-first-global-innovation-hub-in-us/article19671864.ece,"",MEMBER_NETWORK
@@ -7098,18 +7554,18 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-08-08 04:26:27,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6300541984989904900,"Must read for AI & ML enthusiasts""
 """"
 """,https://www.forbes.com/sites/louiscolumbus/2017/07/09/mckinseys-state-of-machine-learning-and-ai-2017/,https://secure.gravatar.com/avatar/a63e86df47f633647eaa84c20d053d28?s=400&d=mm&r=g,MEMBER_NETWORK
+2017-08-08 04:26:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6300542488725815296,"Must read for AI & ML enthusiasts, with a link to the 80 pager ""Artificial Intelligence, The Next Digital Frontier""",http://www.forbes.com/sites/louiscolumbus/2017/07/09/mckinseys-state-of-machine-learning-and-ai-2017/#dd940d75b648,"",MEMBER_NETWORK
 2017-08-08 04:26:27,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6300541984989904900,"Must read for AI & ML enthusiasts""
 """"
 """,https://www.forbes.com/sites/louiscolumbus/2017/07/09/mckinseys-state-of-machine-learning-and-ai-2017/,"",MEMBER_NETWORK
-2017-08-08 04:26:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6300542488725815296,"Must read for AI & ML enthusiasts, with a link to the 80 pager ""Artificial Intelligence, The Next Digital Frontier""",http://www.forbes.com/sites/louiscolumbus/2017/07/09/mckinseys-state-of-machine-learning-and-ai-2017/#dd940d75b648,"",MEMBER_NETWORK
 2017-08-03 10:22:55,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6298820254667767808,"","","",MEMBER_NETWORK
 2017-08-03 10:01:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6298814983581065216,Nice article explaining AI and its impact in simple language,http://www.forbesindia.com/blog/technology/artificial-intelligence-what-is-so-artificial-about-it/,"",MEMBER_NETWORK
-2017-07-29 09:47:09,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6296997523143909380,"Customer item importance""
-""""
-""",http://www.business2community.com/loyalty-marketing/5-loyalty-secrets-dont-know-retail-rewards-2017-01831529,http://cdn.business2community.com/wp-content/uploads/2017/04/960x0-5.jpg-5.jpg,MEMBER_NETWORK
 2017-07-29 09:47:09,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6296999316020125696,"Customer item importance: This gauges the value of an item, even a slow seller, to very loyal customers. If the item is removed and the retailer offers no alternative options, the customer is likely to take her entire basket to another retailer. Walmart learned this the hard way with its inventory optimization a few years ago.""
 """,http://b2c.news/fHPHkS,"",MEMBER_NETWORK
 2017-07-29 09:47:09,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3Ag6639926-6296997523143909380,"",http://b2c.news/fHPHkS,"",MEMBER_NETWORK
+2017-07-29 09:47:09,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6296997523143909380,"Customer item importance""
+""""
+""",http://www.business2community.com/loyalty-marketing/5-loyalty-secrets-dont-know-retail-rewards-2017-01831529,http://cdn.business2community.com/wp-content/uploads/2017/04/960x0-5.jpg-5.jpg,MEMBER_NETWORK
 2017-07-29 09:47:09,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6296997523143909380,"Customer item importance""
 """"
 """,http://www.business2community.com/loyalty-marketing/5-loyalty-secrets-dont-know-retail-rewards-2017-01831529,"",MEMBER_NETWORK
@@ -7132,10 +7588,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""https://stackoverflow.blog/2017/07/21/trends-cloud-computing-uses-aws-uses-azure/",https://stackoverflow.blog/2017/07/21/trends-cloud-computing-uses-aws-uses-azure,"",MEMBER_NETWORK
 2017-07-28 03:16:47,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6296538688516124672,"Found this interesting link which is at the intersection of Machine Learning  & Visualization""
 ""https://lnkd.in/fTgGRXe",https://aiexperiments.withgoogle.com/visualizing-high-dimensional-space,"",MEMBER_NETWORK
+2017-07-16 05:58:44,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6292230789480452096,"Very interesting offering from Cloudera, seperating the storage and compute - which is increasingly a obvious requirement at large enterprises",http://blog.cloudera.com/blog/2017/05/data-engineering-with-cloudera-altus/,"",MEMBER_NETWORK
 2017-07-16 05:58:44,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6292230789706932224,"Very interesting offering from Cloudera, seperating the storage and compute - which is increasingly a obvious requirement at large enterprises""
 """"
 """,http://blog.cloudera.com/blog/2017/05/data-engineering-with-cloudera-altus/,http://blog.cloudera.com/wp-content/uploads/2017/05/Environment-Quickstart.png,MEMBER_NETWORK
-2017-07-16 05:58:44,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6292230789480452096,"Very interesting offering from Cloudera, seperating the storage and compute - which is increasingly a obvious requirement at large enterprises",http://blog.cloudera.com/blog/2017/05/data-engineering-with-cloudera-altus/,"",MEMBER_NETWORK
 2017-07-16 05:58:44,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6292230789706932224,"Very interesting offering from Cloudera, seperating the storage and compute - which is increasingly a obvious requirement at large enterprises""
 """"
 """,http://blog.cloudera.com/blog/2017/05/data-engineering-with-cloudera-altus/,"",MEMBER_NETWORK
@@ -7157,13 +7613,13 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-07-02 16:22:46,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6287314403721347072,"Amazon and Microsoft gain at the cost of IBM and Oracle, still they are not far behind","","",MEMBER_NETWORK
 2017-07-02 16:20:22,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6287313797715718144,"“whole-brain interface” that enhances the perceptive powers of the brain using artificial intelligence""
 """"
+""",https://www.forbes.com/sites/haroldstark/2017/05/17/elon-musk-and-artificial-intelligence-share-a-tumultuous-relationship/,https://thumbor.forbes.com/thumbor/144x144/https%3A%2F%2Fblogs-images.forbes.com%2Fharoldstark%2Ffiles%2F2017%2F07%2FHarold-Stark_avatar_1500301348-400x400.png,MEMBER_NETWORK
+2017-07-02 16:20:22,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6287313797715718144,"“whole-brain interface” that enhances the perceptive powers of the brain using artificial intelligence""
+""""
 """,https://www.forbes.com/sites/haroldstark/2017/05/17/elon-musk-and-artificial-intelligence-share-a-tumultuous-relationship/,"",MEMBER_NETWORK
 2017-07-02 16:20:22,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6287313797715718144,"“whole-brain interface” that enhances the perceptive powers of the brain using artificial intelligence""
 """"
 """,https://www.forbes.com/sites/haroldstark/2017/05/17/elon-musk-and-artificial-intelligence-share-a-tumultuous-relationship/,https://specials-images.forbesimg.com/imageserve/610735158/960x0.jpg?fit=scale,MEMBER_NETWORK
-2017-07-02 16:20:22,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6287313797715718144,"“whole-brain interface” that enhances the perceptive powers of the brain using artificial intelligence""
-""""
-""",https://www.forbes.com/sites/haroldstark/2017/05/17/elon-musk-and-artificial-intelligence-share-a-tumultuous-relationship/,https://thumbor.forbes.com/thumbor/144x144/https%3A%2F%2Fblogs-images.forbes.com%2Fharoldstark%2Ffiles%2F2017%2F07%2FHarold-Stark_avatar_1500301348-400x400.png,MEMBER_NETWORK
 2017-07-02 16:20:21,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6287313797539553280,“whole-brain interface” that enhances the perceptive powers of the brain using artificial intelligence,http://www.forbes.com/sites/haroldstark/2017/05/17/elon-musk-and-artificial-intelligence-share-a-tumultuous-relationship/#12b5d10a7d83,"",MEMBER_NETWORK
 2017-07-02 04:30:59,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6287135276951273472,"Are you living for the weekend - If the answer is yes, then .....","","",MEMBER_NETWORK
 2017-06-29 04:50:49,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6286053104848855040,"Found this ebook to be really good starting point for understanding Spark - the force that is shaping the big data analytics world""
@@ -7179,11 +7635,11 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-06-19 08:53:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6282490407737753600,"Cloud DW - performance, security, and a broad ecosystem, with the flexibility and scalability of “big data” systems.","","",MEMBER_NETWORK
 2017-06-18 10:07:24,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6282146128695783425,"How AI can help Cyber Security and become a powerful aid to human analysts""
 """"
-""",https://www.youtube.com/watch?v=b6Hf1O_vpwQ,https://i.ytimg.com/vi/b6Hf1O_vpwQ/maxresdefault.jpg,MEMBER_NETWORK
-2017-06-18 10:07:24,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6282146128695783425,"How AI can help Cyber Security and become a powerful aid to human analysts""
-""""
 """,https://www.youtube.com/watch?v=b6Hf1O_vpwQ,"",MEMBER_NETWORK
 2017-06-18 10:07:24,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6282146510155157504,How AI can help Cyber Security and become a powerful aid to human analysts,https://www.youtube.com/attribution_link?a=pX-kWyic1JM&u=%2Fwatch%3Fv%3Db6Hf1O_vpwQ%26feature%3Dshare,"",MEMBER_NETWORK
+2017-06-18 10:07:24,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6282146128695783425,"How AI can help Cyber Security and become a powerful aid to human analysts""
+""""
+""",https://www.youtube.com/watch?v=b6Hf1O_vpwQ,https://i.ytimg.com/vi/b6Hf1O_vpwQ/maxresdefault.jpg,MEMBER_NETWORK
 2017-06-16 09:20:38,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6281409964523212800,"Lab Vs Factory - Data Science perspective""
 ""https://lnkd.in/eTJvGhP",http://www.kdnuggets.com/2017/04/models-from-lab-factory.html,"",MEMBER_NETWORK
 2017-06-16 09:20:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6281409852992479232,"Very interesting writeup on lab Vs Factory in big data world""
@@ -7251,11 +7707,11 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""https://lnkd.in/fEsPDRr",http://www.datasciencecentral.com/profiles/blogs/data-science-summarized-in-one-picture,"",MEMBER_NETWORK
 2017-04-11 05:07:19,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6257428614363607042,Hilarious,"","",MEMBER_NETWORK
 2017-04-08 18:18:50,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6256540643074637824,"Organizations are sitting on ROT (redundant, obsolete or trivial) data lurking beneath the surface of businesses, with barely 14 per cent of the data identified as critical.","","",MEMBER_NETWORK
+2017-04-08 17:49:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6256533280426950656,"Few days back a colleague pinged ""sinking in our old ship unable to meet customer expectation on old golden topics of enterprise metadata , data lineage, data reconciliation etc"" - and I told him ""The same old topics of enterprise metadata is renamed to Data Catalog and coming back"" .....""only terminologies change, good old world continues to hide golden opportunities"" - If there were problems with metadata in a Data Warehouse, how can they not be there in the Data Lake?""
+""",http://blog.waterlinedata.com/blog/top-4-reasons-you-need-a-data-catalog,"",MEMBER_NETWORK
 2017-04-08 17:49:34,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6256533280749907968,"Metadata Management for the Data Lake""
 """"
 ""","","",MEMBER_NETWORK
-2017-04-08 17:49:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6256533280426950656,"Few days back a colleague pinged ""sinking in our old ship unable to meet customer expectation on old golden topics of enterprise metadata , data lineage, data reconciliation etc"" - and I told him ""The same old topics of enterprise metadata is renamed to Data Catalog and coming back"" .....""only terminologies change, good old world continues to hide golden opportunities"" - If there were problems with metadata in a Data Warehouse, how can they not be there in the Data Lake?""
-""",http://blog.waterlinedata.com/blog/top-4-reasons-you-need-a-data-catalog,"",MEMBER_NETWORK
 2017-04-08 06:24:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6256360971762270208,"File your taxes early to beat would-be scammers to the punch. - Beware of the Tax refund related phishing especially in US""
 ""https://lnkd.in/ffB_vUc","","",MEMBER_NETWORK
 2017-04-05 08:25:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6255304260062416896,Explained in simple understandable language,http://www.forbes.com/sites/bernardmarr/2017/03/16/supervised-v-unsupervised-machine-learning-whats-the-difference/#4037ca29485d,"",MEMBER_NETWORK
@@ -7302,10 +7758,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-03-02 15:32:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6243090523083632640,Happy to see Mindtree in top15,"","",MEMBER_NETWORK
 2017-03-02 15:30:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6243090039396491264,High time the industry uses Data Science to tackle cyber crime through security data science,https://www.theguardian.com/uk-news/2017/jan/24/uk-fraud-record-cybercrime-kpmg,"",MEMBER_NETWORK
 2017-03-02 10:21:03,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6243012057063616512,Interesting point of view on Performance Management,"","",MEMBER_NETWORK
+2017-02-24 15:27:09,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240914762188853248,"Did you know about IPU or Graph Theory? CPU = scalar, GPU = vector, IPU = graph - CPUs were designed for office apps, GPUs for graphics, and IPUs for machine intelligence.","","",MEMBER_NETWORK
 2017-02-24 15:27:09,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6240914646946152450,"Did you know about IPU or Graphy Theory?""
 """"
 ""","","",MEMBER_NETWORK
-2017-02-24 15:27:09,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240914762188853248,"Did you know about IPU or Graph Theory? CPU = scalar, GPU = vector, IPU = graph - CPUs were designed for office apps, GPUs for graphics, and IPUs for machine intelligence.","","",MEMBER_NETWORK
 2017-02-24 13:58:31,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240892454023852032,"Very interesting article and an eye opener of sorts from Nathan Benaich""
 """"
 ""I learnt how less I know through this article""
@@ -7320,10 +7776,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2017-02-24 10:47:03,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240844272422219776,Data Science Notebooks is a fast evolving concept and Zeppelin supported by Apache foundation is a good bet,https://www.youtube.com/attribution_link?a=3RlIRVjbOr8&u=%2Fwatch%3Fv%3DJ6Ei1RMG5Xo%26feature%3Dshare,"",MEMBER_NETWORK
 2017-02-24 10:47:03,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6240843761652457474,"Zeppelin and Spark""
 """"
-""",https://www.youtube.com/watch?v=J6Ei1RMG5Xo,"",MEMBER_NETWORK
+""",https://www.youtube.com/watch?v=J6Ei1RMG5Xo,https://i.ytimg.com/vi/J6Ei1RMG5Xo/maxresdefault.jpg,MEMBER_NETWORK
 2017-02-24 10:47:03,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6240843761652457474,"Zeppelin and Spark""
 """"
-""",https://www.youtube.com/watch?v=J6Ei1RMG5Xo,https://i.ytimg.com/vi/J6Ei1RMG5Xo/maxresdefault.jpg,MEMBER_NETWORK
+""",https://www.youtube.com/watch?v=J6Ei1RMG5Xo,"",MEMBER_NETWORK
 2017-02-24 09:57:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240831725145022464,Interesting analysis of different Data Science Notebooks,https://opendatascience.com/blog/jupyter-zeppelin-beaker-the-rise-of-the-notebooks/,"",MEMBER_NETWORK
 2017-02-23 08:13:33,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240443255524298752,Nice thoughts. Straight from the heart :),"","",MEMBER_NETWORK
 2017-02-22 14:33:16,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6240176424184053760,"","","",MEMBER_NETWORK
@@ -7406,10 +7862,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""","","",MEMBER_NETWORK
 2017-01-22 14:02:24,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6228934634588213248,"Many times we speak of passion, calling or purpose, here's a take on how to find it",http://ideas.ted.com/7-lessons-about-finding-the-work-you-were-meant-to-do/?utm_campaign=social&utm_medium=referral&utm_source=facebook.com&utm_content=ideas-blog&utm_,"",MEMBER_NETWORK
 2017-01-22 13:14:48,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6228922652266979328,"Organizations are collecting and hoarding all data that they can lay their hands on, with a hope that they can use it someday",http://www.digitaltrends.com/mobile/is-your-smartphone-listening-to-your-conversations/,"",MEMBER_NETWORK
-2017-01-18 02:17:22,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6227307653614395392,"I thought I was up to date, but I knew only 5 of these",http://www.forbes.com/sites/robertadams/2017/01/10/10-powerful-examples-of-artificial-intelligence-in-use-today/#536aba3e1697,"",MEMBER_NETWORK
 2017-01-18 02:17:22,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6227306833103679492,"AI is the future or is it the current?""
 """"
 """,https://www.forbes.com/sites/robertadams/2017/01/10/10-powerful-examples-of-artificial-intelligence-in-use-today/,"",MEMBER_NETWORK
+2017-01-18 02:17:22,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6227307653614395392,"I thought I was up to date, but I knew only 5 of these",http://www.forbes.com/sites/robertadams/2017/01/10/10-powerful-examples-of-artificial-intelligence-in-use-today/#536aba3e1697,"",MEMBER_NETWORK
 2017-01-18 02:17:22,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6227306833103679492,"AI is the future or is it the current?""
 """"
 """,https://www.forbes.com/sites/robertadams/2017/01/10/10-powerful-examples-of-artificial-intelligence-in-use-today/,https://0.gravatar.com/avatar/3a3c2c86fe75bff1db09bf7dfaaaaf0c?s=400&d=mm&r=g,MEMBER_NETWORK
@@ -7543,10 +7999,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""","","",MEMBER_NETWORK
 2016-08-30 02:13:31,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6176209997702225920,"Profound thoughts. How complaining and negativity impacts our thinking, health and even our surroundings","","",MEMBER_NETWORK
-2016-08-29 11:46:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175991803284684800,Re-read this after many months. Machine Learning explained in a language a normal techie can understand,"","",MEMBER_NETWORK
 2016-08-29 11:46:30,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6175991686196490244,"Machine Learning""
 """"
 ""","","",MEMBER_NETWORK
+2016-08-29 11:46:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175991803284684800,Re-read this after many months. Machine Learning explained in a language a normal techie can understand,"","",MEMBER_NETWORK
 2016-08-29 08:43:31,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175945756835442688,"Machines/Computers/Robots will not take away jobs from humans - In the Industrial age, when machines came there were protests, yet after few years humans learnt to work with machines, similarly in the IT age, when computers came there were protests,yet after few years the same humans have learnt how to work more productively with the aid of computers, similarly in the data age, when automation kicks in there are conspiracy theories about how automation is going to take away jobs, yet in few years we will see humans working with automation/robotics, in the world of Augmented Intelligence.","","",MEMBER_NETWORK
 2016-08-29 03:00:02,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6175859128288808961,"Book to read""
 """"
@@ -7565,10 +8021,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-08-27 14:00:23,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175300721613860864,"Interesting trends""
 ""https://lnkd.in/f6Jd2BU","","",MEMBER_NETWORK
 2016-08-27 13:23:41,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175291487446765568,Rackspace was my first exposure to cloud back in 2010.,"","",MEMBER_NETWORK
-2016-08-27 13:19:55,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175290535822090240,Nice article explaining the power of Shiny R,"","",MEMBER_NETWORK
 2016-08-27 13:19:55,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6175290536119889920,"Shiny R""
 """"
 ""","","",MEMBER_NETWORK
+2016-08-27 13:19:55,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175290535822090240,Nice article explaining the power of Shiny R,"","",MEMBER_NETWORK
 2016-08-27 07:35:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6175203850606211072,Nice Introduction to Spark,"","",MEMBER_NETWORK
 2016-08-27 07:35:27,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6175203288858886145,"Spark""
 """"
@@ -7583,23 +8039,23 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-08-22 04:30:05,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6173345263172837376,Very interesting write-up about SAP HANA Vora.,"","",MEMBER_NETWORK
 2016-08-20 13:37:21,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6172758209766490112,"BI is still very relevant""
 """"
-""Tableau has identified that there are more than 900 million underserved information workers that need business intelligence. That alone is about 10X the market currently called “Business Intelligence.” As Microsoft and Amazon drive down the price point of business intelligence, the industry is bound to see BI proliferate and expand into places we thought out of reach.",http://social.techcrunch.com/2016/08/19/is-big-data-in-big-trouble/,https://tctechcrunch2011.files.wordpress.com/2016/08/gettyimages-588616024.jpg?w=738,MEMBER_NETWORK
+""Tableau has identified that there are more than 900 million underserved information workers that need business intelligence. That alone is about 10X the market currently called “Business Intelligence.” As Microsoft and Amazon drive down the price point of business intelligence, the industry is bound to see BI proliferate and expand into places we thought out of reach.",http://social.techcrunch.com/2016/08/19/is-big-data-in-big-trouble/,https://tctechcrunch2011.files.wordpress.com/2016/08/gettyimages-588616024.jpg,MEMBER_NETWORK
 2016-08-20 13:37:21,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6172758209766490112,"BI is still very relevant""
 """"
 ""Tableau has identified that there are more than 900 million underserved information workers that need business intelligence. That alone is about 10X the market currently called “Business Intelligence.” As Microsoft and Amazon drive down the price point of business intelligence, the industry is bound to see BI proliferate and expand into places we thought out of reach.",http://social.techcrunch.com/2016/08/19/is-big-data-in-big-trouble/,"",MEMBER_NETWORK
 2016-08-20 13:37:21,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6172758209766490112,"BI is still very relevant""
 """"
-""Tableau has identified that there are more than 900 million underserved information workers that need business intelligence. That alone is about 10X the market currently called “Business Intelligence.” As Microsoft and Amazon drive down the price point of business intelligence, the industry is bound to see BI proliferate and expand into places we thought out of reach.",http://social.techcrunch.com/2016/08/19/is-big-data-in-big-trouble/,https://tctechcrunch2011.files.wordpress.com/2016/08/gettyimages-588616024.jpg,MEMBER_NETWORK
+""Tableau has identified that there are more than 900 million underserved information workers that need business intelligence. That alone is about 10X the market currently called “Business Intelligence.” As Microsoft and Amazon drive down the price point of business intelligence, the industry is bound to see BI proliferate and expand into places we thought out of reach.",http://social.techcrunch.com/2016/08/19/is-big-data-in-big-trouble/,https://tctechcrunch2011.files.wordpress.com/2016/08/gettyimages-588616024.jpg?w=738,MEMBER_NETWORK
 2016-08-18 11:23:04,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6171999641035464704,Must read for anyone interested in learning Analytics or looking at a career in Data Science or become a Data Scientist,"","",MEMBER_NETWORK
 2016-08-18 11:11:46,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6171996797863587840,"how many industries globally, today, have the confidence that they will triple in the next 10 years, which is what the Indian IT industry is forecasting for itself? ""
 ""","","",MEMBER_NETWORK
 2016-08-18 11:00:15,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6171993898618064896,Nice and crisp point of view on leadership. I believe Sreejit Menon has summarized it very nicely,"","",MEMBER_NETWORK
 2016-08-16 02:56:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6171147379841040384,On Course to the Billion $ mark,"","",MEMBER_NETWORK
 2016-08-15 14:10:01,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6170954493048516608,Nice video where Walmart specialists speak about LASSO and SVM,"","",MEMBER_NETWORK
-2016-08-15 03:51:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6170798818418880512,"IoT Demystified, its 3 main components and inter-connectivity. Must read if one wants to understand IoT.","","",MEMBER_NETWORK
 2016-08-15 03:51:26,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6170797966408933379,"IoT Demystified""
 """"
 ""Great article explaining IoT, its 3 main components and inter-connectivity. Must read if one wants to understand IoT","","",MEMBER_NETWORK
+2016-08-15 03:51:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6170798818418880512,"IoT Demystified, its 3 main components and inter-connectivity. Must read if one wants to understand IoT.","","",MEMBER_NETWORK
 2016-08-14 10:09:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6170531563806261248,Interesting :),"","",MEMBER_NETWORK
 2016-08-14 10:04:46,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6170530383998873600,Excellent write-up. Great collection of big data facts and a handy guide in the journey of big data.,"","",MEMBER_NETWORK
 2016-08-14 10:04:46,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6170529828031295490,"Must read for big data enthusiasts""
@@ -7620,10 +8076,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-08-12 06:40:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169754319156539392,Kings come and go but the ones who stay for the longest are the ones who can reinvent themselves when times change.,"","",MEMBER_NETWORK
 2016-08-12 06:05:07,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169745299410653184,"GMQ is relevant for starters to understand the different players, but when it comes to the right tool, we should look at the business problem and do our own due diligence","","",MEMBER_NETWORK
 2016-08-12 04:24:59,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169720099671511040,"Digital Transformation is about empowering, enticing & engaging customers in simple & yet subtle ways, to deliver experiences at moments which matter.","","",MEMBER_NETWORK
+2016-08-12 04:20:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169719078601752576,"While Allianz built a catalog of 120 use cases, Unilever focused on business questions and tried answering them","","",MEMBER_NETWORK
 2016-08-12 04:20:56,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6169719056480997377,"Interesting Webinar""
 """"
 ""While Allianz built a catalog of 120 use cases, Unilever focused on business questions and tried answering them","","",MEMBER_NETWORK
-2016-08-12 04:20:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169719078601752576,"While Allianz built a catalog of 120 use cases, Unilever focused on business questions and tried answering them","","",MEMBER_NETWORK
 2016-08-12 04:15:35,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169717733798834176,Big data security analytics is a marriage of the scalability of big data platforms with the analysis capabilities of security analytics tools like SIEM,"","",MEMBER_NETWORK
 2016-08-12 04:11:48,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169716780202852352,Very soon there won't be any Role such as Data analyst. They  will be replaced by Artificial Intelligence (BOTS),"","",MEMBER_NETWORK
 2016-08-12 04:08:30,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6169714866903973890,"Personalization""
@@ -7634,11 +8090,11 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-08-10 15:08:59,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6169157392895438848,"If Clinton wins it is win for traditional BDA else its win for disruptive BDA, either way it is Big Data Analytics.. that wins","","",MEMBER_NETWORK
 2016-08-10 00:58:55,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6168942811942084611,"Edge Analytics""
 """"
-""",http://www.cio.in/opinions/edge-analytics-smart-buildings-and-real-time-predictive-process-control,"",MEMBER_NETWORK
-2016-08-10 00:58:55,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6168942811942084611,"Edge Analytics""
-""""
 """,http://www.cio.in/opinions/edge-analytics-smart-buildings-and-real-time-predictive-process-control,http://www.cio.in/sites/default/files/hitesh-arora_0.jpg,MEMBER_NETWORK
 2016-08-10 00:58:55,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6168943464319938560,Very nice writeup on Edge Analytics and differences with real time analytics,http://www.cio.in/opinions/edge-analytics-smart-buildings-and-real-time-predictive-process-control,"",MEMBER_NETWORK
+2016-08-10 00:58:55,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6168942811942084611,"Edge Analytics""
+""""
+""",http://www.cio.in/opinions/edge-analytics-smart-buildings-and-real-time-predictive-process-control,"",MEMBER_NETWORK
 2016-08-10 00:58:55,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6168942811942084611,"Edge Analytics""
 """"
 """,http://www.cio.in/opinions/edge-analytics-smart-buildings-and-real-time-predictive-process-control,http://www.cio.in/sites/default/files/when-identity-data-eclipses_opt.jpg,MEMBER_NETWORK
@@ -7662,10 +8118,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-07-29 08:57:40,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164715293584261120,"How could Oracle remain behind when rivals had already strong presence!""
 ""https://lnkd.in/fHdmxkA",http://www.bloomberg.com/news/articles/2016-07-28/oracle-buys-netsuite-in-deal-valued-at-about-9-3-billion,"",MEMBER_NETWORK
 2016-07-29 08:51:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164713830132871168,"","","",MEMBER_NETWORK
+2016-07-29 08:49:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164713253671923712,Super Excited that Mindtree is in the Super 50 list for the second consecutive year,"","",MEMBER_NETWORK
 2016-07-29 08:49:34,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6164712774292336644,"Super Excited that Mindtree is in the Super 50 list for the second consecutive year""
 """"
 ""Super Excited that Mindtree is in the Super 50 list for the second consecutive year",http://www.forbesindia.com/lists/super-50-companies-2016/1551/all,"",MEMBER_NETWORK
-2016-07-29 08:49:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164713253671923712,Super Excited that Mindtree is in the Super 50 list for the second consecutive year,"","",MEMBER_NETWORK
 2016-07-29 07:32:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164693952185360384,Very interesting perspective on Design Thinking. Do read all the comments too,"","",MEMBER_NETWORK
 2016-07-29 06:56:20,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164684756693934080,interesting,"","",MEMBER_NETWORK
 2016-07-29 06:55:04,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6164684439755554816,agree,"","",MEMBER_NETWORK
@@ -7788,10 +8244,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-06-06 07:17:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6145483452415307776,"Very nicely explained - Visual Introduction to Machine Learning""
 ""https://lnkd.in/eskqHW7",http://www.r2d3.us/visual-intro-to-machine-learning-part-1/,"",MEMBER_NETWORK
 2016-06-06 05:19:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6145453927111417856,https://lnkd.in/eP9uZXg,http://www.analyticsvidhya.com/blog/2016/02/complete-tutorial-learn-data-science-scratch/,"",MEMBER_NETWORK
-2016-06-03 11:18:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6144456937523212288,"Interesting paper on Big data sources, visual on which V it relates to  and the type of analysis that can be done","","",MEMBER_NETWORK
 2016-06-03 11:18:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6144456207743672323,"Big Data Analytics in Supply Chain Management""
 """"
 ""Interesting paper on Big data sources, visual on which V it relates to  and the type of analysis that can be done","","",MEMBER_NETWORK
+2016-06-03 11:18:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6144456937523212288,"Interesting paper on Big data sources, visual on which V it relates to  and the type of analysis that can be done","","",MEMBER_NETWORK
 2016-06-03 09:58:04,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6144436773800988673,"https://lnkd.in/exRUkp3""
 """"
 ""A guide for Supply chain Managers to understand Big data and Analytics. Nice examples of which statistical algorithms can be used for solving which business problem","","",MEMBER_NETWORK
@@ -7850,10 +8306,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2016-04-01 02:39:17,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6121495912616321024,"","","",MEMBER_NETWORK
 2016-03-30 09:59:17,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6120881714307928067,"Google Provides A Glimpse Into The Future Of Cloud Computing""
 """"
-""Machine learning is on top and will be the technology that will drive the transformation",https://www.forbes.com/sites/mikekavis/2016/03/25/google-provides-a-glimpse-into-the-future-of-cloud-computing/,"",MEMBER_NETWORK
+""Machine learning is on top and will be the technology that will drive the transformation",https://www.forbes.com/sites/mikekavis/2016/03/25/google-provides-a-glimpse-into-the-future-of-cloud-computing/,https://secure.gravatar.com/avatar/e233eea9e1223dfc4ae3b1b1957b4e00?s=400&d=mm&r=g,MEMBER_NETWORK
 2016-03-30 09:59:17,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6120881714307928067,"Google Provides A Glimpse Into The Future Of Cloud Computing""
 """"
-""Machine learning is on top and will be the technology that will drive the transformation",https://www.forbes.com/sites/mikekavis/2016/03/25/google-provides-a-glimpse-into-the-future-of-cloud-computing/,https://secure.gravatar.com/avatar/e233eea9e1223dfc4ae3b1b1957b4e00?s=400&d=mm&r=g,MEMBER_NETWORK
+""Machine learning is on top and will be the technology that will drive the transformation",https://www.forbes.com/sites/mikekavis/2016/03/25/google-provides-a-glimpse-into-the-future-of-cloud-computing/,"",MEMBER_NETWORK
 2016-03-30 09:59:17,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6120881868087885824,Machine learning is on top and will be the technology that will drive the transformation,http://www.forbes.com/sites/mikekavis/2016/03/25/google-provides-a-glimpse-into-the-future-of-cloud-computing/#253b5f94529f,"",MEMBER_NETWORK
 2016-03-30 01:55:10,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6120760034617069568,"We make IoT possible -""
 ""https://lnkd.in/f4uhAA7","","",MEMBER_NETWORK
@@ -7891,23 +8347,23 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2015-12-24 08:17:50,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6085704711548264448,"How big data analytics has helped the Music Industry reinvent itself""
 """"
 ""","","",MEMBER_NETWORK
-2015-12-24 07:57:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6085699692329517056,Beacons influencing holiday sales. Proximity marketers focusing on millennials this season,"","",MEMBER_NETWORK
 2015-12-24 07:57:53,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6085698892572217346,"Beacons influencing holiday sales. ""
 """"
 ""","","",MEMBER_NETWORK
+2015-12-24 07:57:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6085699692329517056,Beacons influencing holiday sales. Proximity marketers focusing on millennials this season,"","",MEMBER_NETWORK
 2015-12-08 07:09:10,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6079889226567086080,The world of Deep Learning is getting more interesting with Google's decision to make its algorithms open source - Why Google Is Willing to Give Away Its Latest Machine-Learning Software - https://lnkd.in/eTjKvNb,http://www.msn.com/en-us/money/technologyinvesting/why-google-is-willing-to-give-away-its-latest-machine-learning-software/ar-CC9IR0?li=AA4Zjn,"",MEMBER_NETWORK
 2015-12-08 04:11:14,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6079844446847987713,10 Big Data Use Cases Everyone Must Read - Nice collection of use cases https://lnkd.in/efG6UrE,http://www.datasciencecentral.com/profiles/blogs/spark-or-hadoop-which-is-the-best-framework,"",MEMBER_NETWORK
+2015-12-07 14:15:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6079634110781931521,"Slightly old news, however exciting nevertheless","","",MEMBER_NETWORK
 2015-12-07 14:15:26,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6079634007530754050,"Greenplum goes open source -- and a new cloud analytics star is born""
 """"
 ""Slightly old news, however exciting nevertheless","","",MEMBER_NETWORK
-2015-12-07 14:15:26,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6079634110781931521,"Slightly old news, however exciting nevertheless","","",MEMBER_NETWORK
 2015-12-07 10:39:20,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6079579729982210048,"Checking out ""10 Free Machine Learning books"" on Data Science Central: https://lnkd.in/eneCPYY",http://www.datasciencecentral.com/profiles/blogs/10-free-machine-learning-books,"",MEMBER_NETWORK
 2015-12-04 05:17:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6078410958525513731,"Most Trusted Brands 2015:""
 """"
-""My teams support 5 of the top 10 brands, proud moment",http://brandequity.economictimes.indiatimes.com/news/business-of-brands/most-trusted-brands-2015-and-the-winners-are-/49909492,"",MEMBER_NETWORK
+""My teams support 5 of the top 10 brands, proud moment",http://brandequity.economictimes.indiatimes.com/news/business-of-brands/most-trusted-brands-2015-and-the-winners-are-/49909492,https://etimg.etb2bimg.com/photo/49909878.cms,MEMBER_NETWORK
 2015-12-04 05:17:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6078410958525513731,"Most Trusted Brands 2015:""
 """"
-""My teams support 5 of the top 10 brands, proud moment",http://brandequity.economictimes.indiatimes.com/news/business-of-brands/most-trusted-brands-2015-and-the-winners-are-/49909492,https://etimg.etb2bimg.com/photo/49909878.cms,MEMBER_NETWORK
+""My teams support 5 of the top 10 brands, proud moment",http://brandequity.economictimes.indiatimes.com/news/business-of-brands/most-trusted-brands-2015-and-the-winners-are-/49909492,"",MEMBER_NETWORK
 2015-12-04 05:17:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6078411496277241856,"My teams support 5 of the top 10 brands, proud moment",http://brandequity.economictimes.indiatimes.com/news/business-of-brands/most-trusted-brands-2015-and-the-winners-are-/49909492,"",MEMBER_NETWORK
 2015-12-04 05:17:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6078410958525513731,"Most Trusted Brands 2015:""
 """"
@@ -7918,24 +8374,24 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2015-10-22 14:26:30,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6062966871978758148,"Put Data Science Before Data Infrastructure""
 """"
 ""Great article on the reality of data science and why some organizations are winning while others are failing",https://www.thoughtworks.com/insights/blog/put-data-science-data-infrastructure,"",MEMBER_NETWORK
+2015-10-22 14:26:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6062967054040907776,Great article on the reality of data science and why some organizations are winning while others are failing,https://www.thoughtworks.com/insights/blog/put-data-science-data-infrastructure?utm_campaign=shareaholic&utm_medium=linkedin&utm_source=socialnetwork,"",MEMBER_NETWORK
 2015-10-22 14:26:30,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6062966871978758148,"Put Data Science Before Data Infrastructure""
 """"
 ""Great article on the reality of data science and why some organizations are winning while others are failing",https://www.thoughtworks.com/insights/blog/put-data-science-data-infrastructure,https://insights-images.thoughtworks.com/Pinkhatmanchester_5db95a509ebadcdf9b3090b10e43de73.gif,MEMBER_NETWORK
-2015-10-22 14:26:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6062967054040907776,Great article on the reality of data science and why some organizations are winning while others are failing,https://www.thoughtworks.com/insights/blog/put-data-science-data-infrastructure?utm_campaign=shareaholic&utm_medium=linkedin&utm_source=socialnetwork,"",MEMBER_NETWORK
 2015-10-12 00:56:38,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6059139365597175808,If you want to be part of the digital revolution and want to know what are the low hanging fruits - Here's one - API,"","",MEMBER_NETWORK
-2015-09-22 05:13:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6051956348130779136,"What we are seeing today in Data Science is just the tip of the iceberg. Gartner provides  the big picture, or is it",http://blogs.gartner.com/alexander-linden/2015/08/27/massive-innovations-in-data-science-yet-to-come/,"",MEMBER_NETWORK
 2015-09-22 05:13:53,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6051956348713787392,"Massive innovations in data science yet to come - Alexander ""
 """"
 ""What we are seeing today in Data Science is just the tip of the iceberg. Gartner provides  the big picture, or is it","","",MEMBER_NETWORK
+2015-09-22 05:13:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6051956348130779136,"What we are seeing today in Data Science is just the tip of the iceberg. Gartner provides  the big picture, or is it",http://blogs.gartner.com/alexander-linden/2015/08/27/massive-innovations-in-data-science-yet-to-come/,"",MEMBER_NETWORK
 2015-09-22 04:26:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6051944513511972864,"Here is a great  collection of different Data Science courses""
 """"
 ""A Great way to learn Data Science by simply doing it""
 ""https://lnkd.in/efauy9a""
 """,http://www.kdnuggets.com/2015/09/learn-data-science-by-doing.html,"",MEMBER_NETWORK
+2015-09-22 04:03:18,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6051938586117357568,Useful information about the changing dynamics of web advertising. Too much clutter on web pages has lead to this,"","",MEMBER_NETWORK
 2015-09-22 04:03:18,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6051938578945105921,"It's the End of the Line for the Ad-Supported Web""
 """"
 ""Useful information about the changing dynamics of web advertising.","","",MEMBER_NETWORK
-2015-09-22 04:03:18,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6051938586117357568,Useful information about the changing dynamics of web advertising. Too much clutter on web pages has lead to this,"","",MEMBER_NETWORK
 2015-09-21 07:54:57,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6051634496564969472,"Top 20 Data Science MOOCs""
 """"
 ""Nice collection. I have had many of my team members attending The Analytics Edge course and vouching for it",https://www.kdnuggets.com/2015/09/top-20-data-science-moocs.html,"",MEMBER_NETWORK
@@ -7971,10 +8427,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""https://lnkd.in/eskqHW7",http://www.r2d3.us/visual-intro-to-machine-learning-part-1/,"",MEMBER_NETWORK
 2015-09-07 04:49:43,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6046514448242397184,"A Data Lake Journey from Truth to Trust""
 ""https://lnkd.in/eDwyHKJ","","",MEMBER_NETWORK
+2015-09-07 04:45:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6046513404460494848,"Very nicely written article, on how to start the digital journey. I liked the personalized solution bit the most","","",MEMBER_NETWORK
 2015-09-07 04:45:34,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6046513257680814081,"How to start your digital journey off on the right foot""
 """"
 ""Very nicely written article, on how to start the digital journey. I liked the personalized solution bit the most","","",MEMBER_NETWORK
-2015-09-07 04:45:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6046513404460494848,"Very nicely written article, on how to start the digital journey. I liked the personalized solution bit the most","","",MEMBER_NETWORK
 2015-08-14 18:41:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6038026464354451456,"There are more sensors in the world than people and the ratio is only going to increase""
 ""That’s Data Science: Airbus Puts 10,000 Sensors in Every Single Wing!""
 ""https://lnkd.in/eCHhtVY",http://www.datasciencecentral.com/profiles/blogs/that-s-data-science-airbus-puts-10-000-sensors-in-every-single?utm_content=bufferf43a5&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer,"",MEMBER_NETWORK
@@ -7988,46 +8444,46 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2015-07-30 04:47:15,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6032380446027890689,"What is Digital? SMAC or SMACI or something else? What is the revenue per Digital employee for Accenture Vs TCS""
 """"
 ""What clients really want is an end to end value proposition—a third party who can do all the work. Not many players are credible across all activities. And therefore players have to decide—do they build these end-to-end capabilities in-house or are they better off partnering with other players in the ecosystem,”",https://www.livemint.com/Industry/3gZ9I7orGbi4ttgx4FrhiP/How-digital-are-Indian-IT-companies.html,"",MEMBER_NETWORK
-2015-07-30 04:47:15,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6032380701091905536,What is Digital? SMAC or SMACI or something else? What is the revenue per Digital employee for Accenture Vs TCS,http://www.livemint.com/Industry/3gZ9I7orGbi4ttgx4FrhiP/How-digital-are-Indian-IT-companies.html,"",MEMBER_NETWORK
 2015-07-30 04:47:15,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6032380446027890689,"What is Digital? SMAC or SMACI or something else? What is the revenue per Digital employee for Accenture Vs TCS""
 """"
 ""What clients really want is an end to end value proposition—a third party who can do all the work. Not many players are credible across all activities. And therefore players have to decide—do they build these end-to-end capabilities in-house or are they better off partnering with other players in the ecosystem,”",https://www.livemint.com/Industry/3gZ9I7orGbi4ttgx4FrhiP/How-digital-are-Indian-IT-companies.html,https://www.livemint.com/r/LiveMint/Period1/2015/07/16/Photos/g_IT_web.jpg,MEMBER_NETWORK
+2015-07-30 04:47:15,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6032380701091905536,What is Digital? SMAC or SMACI or something else? What is the revenue per Digital employee for Accenture Vs TCS,http://www.livemint.com/Industry/3gZ9I7orGbi4ttgx4FrhiP/How-digital-are-Indian-IT-companies.html,"",MEMBER_NETWORK
 2015-07-29 09:35:52,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6032090878753992706,"Business intelligence analysts are wasting time cleaning raw data. Why?""
 """"
 ""Are you working or big data? Are you a data janitor? as per this survey up to 90% time spent on big data is to clean","","",MEMBER_NETWORK
 2015-07-29 09:35:52,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6032090946601054208,Are you working or big data? Are you a data janitor? as per this survey up to 90% time spent on big data is to clean,"","",MEMBER_NETWORK
-2015-07-22 05:37:54,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6029494343704862720,"IoT is no more about connected fridges and microwaves, its about food security and lives of millions of people",http://bit.ly/1UrTRJd,"",MEMBER_NETWORK
 2015-07-22 05:37:54,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6029494236083208193,"The internet of things could save the honeybee from extinction""
 """"
 ""IoT is no more about connected fridges and microwaves, its about food security and lives of millions of people",https://www.computerweekly.com/news/4500249355/The-Internet-of-Things-could-save-the-honeybee-from-extinction,"",MEMBER_NETWORK
+2015-07-22 05:37:54,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6029494343704862720,"IoT is no more about connected fridges and microwaves, its about food security and lives of millions of people",http://bit.ly/1UrTRJd,"",MEMBER_NETWORK
+2015-07-20 05:04:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6028761154032058368,"Machine Learning, leading to Artificial Intelligence is the future of technology. This article gives a glimpse","","",MEMBER_NETWORK
 2015-07-20 05:04:28,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6028759719160672260,"An executive’s guide to machine learning""
 """"
 ""Machine Learning, leading to Artificial Intelligence is the future of technology. This article gives a glimpse","","",MEMBER_NETWORK
-2015-07-20 05:04:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6028761154032058368,"Machine Learning, leading to Artificial Intelligence is the future of technology. This article gives a glimpse","","",MEMBER_NETWORK
-2015-07-16 05:20:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6027315636219244544,Very nice thought process. I liked the connection KPIs bit the most,"","",MEMBER_NETWORK
 2015-07-16 05:20:29,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6027315174166315011,"Tracking KPIs is not enough, they should be actioned upon""
 """"
 ""Very nice thought process. I liked the connection KPIs bit the most","","",MEMBER_NETWORK
+2015-07-16 05:20:29,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6027315636219244544,Very nice thought process. I liked the connection KPIs bit the most,"","",MEMBER_NETWORK
 2015-07-15 09:08:33,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6027010640734932992,"Lethal combination of Supply Chain and Big Data Analytics, interesting article with lots of links",http://onforb.es/1CzLEg2,"",MEMBER_NETWORK
 2015-07-15 09:08:33,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6027010213947723778,"Ten Ways Big Data Is Revolutionizing Supply Chain Management""
 """"
 ""Lethal combination of Supply Chain and Big Data Analytics, interesting article with lots of links",https://www.forbes.com/sites/louiscolumbus/2015/07/13/ten-ways-big-data-is-revolutionizing-supply-chain-management/,"",MEMBER_NETWORK
+2015-07-15 05:28:33,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6026955275733397504,"Fantastic explanation on ""Score"", FICO explained in detail. Liked the Beauty and Power of a Score very much :)","","",MEMBER_NETWORK
 2015-07-15 05:28:33,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6026954802498461698,"Thinking Like A Data Scientist Part III""
 """"
 ""Fantastic explanation on ""Score"", FICO explained in detail. Liked the Beauty and Power of a Score very much :)","","",MEMBER_NETWORK
-2015-07-15 05:28:33,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6026955275733397504,"Fantastic explanation on ""Score"", FICO explained in detail. Liked the Beauty and Power of a Score very much :)","","",MEMBER_NETWORK
 2015-07-13 12:38:41,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6026338599081951233,"Thinking like a Data Scientist Part2""
 """"
 ""","","",MEMBER_NETWORK
 2015-07-13 12:38:41,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6026338747233157120,Thinking like a Data Scientist Part2,"","",MEMBER_NETWORK
+2015-07-13 12:27:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6026336030989307904,"Three to four years back,  the bandwagon of NoSQL players were saying SQL is dead and NoSQL has arrived, and now ...","","",MEMBER_NETWORK
 2015-07-13 12:27:53,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6026335706278871041,"SQL-NoSQL-SQL""
 """"
 ""Three to four years back,  the bandwagon of NoSQL players were saying SQL is dead and NoSQL has arrived, and now ...","","",MEMBER_NETWORK
-2015-07-13 12:27:53,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6026336030989307904,"Three to four years back,  the bandwagon of NoSQL players were saying SQL is dead and NoSQL has arrived, and now ...","","",MEMBER_NETWORK
+2015-07-08 10:35:18,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6024495758680604672,What happens when the 4 Vs of Big Data are used to explain the value of Analytics. Interesting read,"","",MEMBER_NETWORK
 2015-07-08 10:35:18,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6024495759024545792,"4 V's of Analytics""
 """"
 ""What happens when the 4 Vs of Big Data are used to explain the value of Analytics. Interesting read","","",MEMBER_NETWORK
-2015-07-08 10:35:18,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6024495758680604672,What happens when the 4 Vs of Big Data are used to explain the value of Analytics. Interesting read,"","",MEMBER_NETWORK
 2015-07-07 09:30:27,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6024117049742155776,"Very nice article""
 ""https://lnkd.in/eYeVC-T""
 ""","","",MEMBER_NETWORK
@@ -8035,10 +8491,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""https://lnkd.in/evhj4RG","","",MEMBER_NETWORK
 2015-06-08 05:52:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6013552945981898752,"Very nice article on visualizations in Python""
 ""https://lnkd.in/eBtEphB",http://www.datasciencecentral.com/group/tutorials/forum/topics/cheat-sheet-data-visualisation-in-python?xg_source=activity,"",MEMBER_NETWORK
-2015-06-08 04:47:38,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6013536629413728256,A Great beginning.Must read for people who want to understand what Digital Journey is all about,"","",MEMBER_NETWORK
 2015-06-08 04:47:38,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6013536629652807680,"The Digital Journey""
 """"
 ""A Great beginning.Must read for people who want to understand what Digital Journey is all about","","",MEMBER_NETWORK
+2015-06-08 04:47:38,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6013536629413728256,A Great beginning.Must read for people who want to understand what Digital Journey is all about,"","",MEMBER_NETWORK
 2015-05-27 06:56:30,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6009220404697186304,"This free eBook is packed full of tips for improving Data Visualization and Reporting in your business""
 """"
 ""Check out this great free guide for loads of tips on creating best-practice Dashboards and Data Viz. http://hubs.ly/y0QG450","","",MEMBER_NETWORK
@@ -8047,20 +8503,20 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""https://lnkd.in/edHT2fX","","",MEMBER_NETWORK
 2015-05-06 10:51:07,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6001669143428939778,"Mindtree Kalinga - Mindtree's own fully residential training facility""
 """"
-""",https://www.youtube.com/watch?v=cDtk2WCCAP4,"",MEMBER_NETWORK
+""",https://www.youtube.com/watch?v=cDtk2WCCAP4,https://i.ytimg.com/vi/cDtk2WCCAP4/maxresdefault.jpg,MEMBER_NETWORK
 2015-05-06 10:51:07,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6001669143428939778,"Mindtree Kalinga - Mindtree's own fully residential training facility""
 """"
-""",https://www.youtube.com/watch?v=cDtk2WCCAP4,https://i.ytimg.com/vi/cDtk2WCCAP4/maxresdefault.jpg,MEMBER_NETWORK
+""",https://www.youtube.com/watch?v=cDtk2WCCAP4,"",MEMBER_NETWORK
 2015-05-06 10:51:07,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6001669303626186752,Mindtree Kalinga - Mindtree's own fully residential training facility,https://www.youtube.com/attribution_link?a=6CBIYNBbh7A&u=%2Fwatch%3Fv%3DcDtk2WCCAP4%26feature%3Dshare,"",MEMBER_NETWORK
 2015-05-06 09:45:40,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6001652830685982720,Data Analytics explained for layman,"","",MEMBER_NETWORK
 2015-05-06 07:52:49,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6001623790616932356,"BMW encouraging car sharing :)""
 """"
 ""BMW encouraging car sharing :) The world is changing, exponential, digital, sharing, big data, cognitive analytics","","",MEMBER_NETWORK
 2015-05-06 07:52:49,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6001624430739017729,"BMW encouraging car sharing :) The world is changing, exponential, digital, sharing, big data, cognitive analytics","","",MEMBER_NETWORK
+2015-05-06 07:44:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6001622426864148480,"If you have not already heard of BOLD or read it, please read this review and then buy it. I am enjoying reading it","","",MEMBER_NETWORK
 2015-05-06 07:44:51,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6001622237969477653,"Exponential - BOLD""
 """"
 ""If you have not already heard of BOLD or read it, please read this review and then buy it. I am enjoying reading it","","",MEMBER_NETWORK
-2015-05-06 07:44:51,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6001622426864148480,"If you have not already heard of BOLD or read it, please read this review and then buy it. I am enjoying reading it","","",MEMBER_NETWORK
 2015-05-06 04:30:20,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-6001572915185803267,"Interesting article about recommender systems""
 """"
 ""","","",MEMBER_NETWORK
@@ -8075,17 +8531,17 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""Please scorll down to get the link to eBooks",http://www.datasciencecentral.com/profiles/blogs/mega-collection-of-data-science-books-and-terminology,"",MEMBER_NETWORK
 2015-04-07 09:26:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5991138869121159168,"Why Stanford Students Turn Down $150,000 Entry-Level Salaries - Interesting reasons, helps understand how they think","","",MEMBER_NETWORK
-2015-04-07 04:57:09,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5991070977235132416,"With digital transformation there is more to come as technologies in the space of social, mobile, cloud, big data...","","",MEMBER_NETWORK
 2015-04-07 04:57:09,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5991069412277387266,"What Digitization Can Do To Enhance Your Data - insideBIGDATA""
 """"
 "" It can then identify when you’re headed to the store, calculate that it’s been a while since you made chili and guess you might be in the mood. And through mobile and wearables devices, offers you the right-time promotions for chili ingredients and even helps you navigate the stores to find what you need. A store employee enabled with a tablet, a smart watch or a wearable device can extend the experience to a physical touch point by catching you at the register with and ingredient you missed. Pretty remarkable, but not simple.","","",MEMBER_NETWORK
+2015-04-07 04:57:09,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5991070977235132416,"With digital transformation there is more to come as technologies in the space of social, mobile, cloud, big data...","","",MEMBER_NETWORK
 2015-03-30 06:19:24,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5988192571124387840,"Interesting visualizations""
 """"
 ""http://insightfulinteraction.com/index.html#viz","","",MEMBER_NETWORK
+2015-03-17 06:54:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5983490472801247232,Very nice deck covering the journey of a data model,"","",MEMBER_NETWORK
 2015-03-17 06:54:56,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5983489327580082179,"Schema less Databases - A new Modeling Paradigm""
 """"
 ""Very nice deck covering the journey of a data model","","",MEMBER_NETWORK
-2015-03-17 06:54:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5983490472801247232,Very nice deck covering the journey of a data model,"","",MEMBER_NETWORK
 2015-03-17 06:53:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5983490030541246464,"Liked ""Schemaless Databases"" on SlideShare","","",MEMBER_NETWORK
 2015-03-16 13:38:49,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5983229726221692929,Using Machine Learning And Wearables To Make Babies - a case study for internet of things - Ovuline,"","",MEMBER_NETWORK
 2015-03-16 13:38:49,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5983229311841234962,"Using Machine Learning And Wearables To Make Babies""
@@ -8111,6 +8567,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2015-03-10 11:01:15,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5981015743116955648,"Resume over the years""
 """"
 ""The resume has changed drastically over the hundreds of years that have passed since Leonardo da Vinci created the first official resume in 1482.","","",MEMBER_NETWORK
+2015-03-04 12:52:50,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5978869497606529024,"Liked the opening line “The Internet of Things is coming to a city near you”. ""
+""and liked Placemeter and Enlighted""
+""""
+""",http://mashable.com/2015/02/20/smart-cities-europe-brandspeak/#:eyJzIjoibCIsImkiOiJfcGdnOHNhNGZyenB6aHZmbyJ9,"",MEMBER_NETWORK
 2015-03-04 12:52:50,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5978869162196422657,"The Internet of Things is coming to a city near you""
 """"
 ""I liked the opening line “The Internet of Things is coming to a city near you”""
@@ -8121,10 +8581,6 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 "" Enlighted, a company that installs sensors into the lighting fixtures of commercial buildings. ""These sensors gather data and are able to communicate with one another to improve energy consumption and provide data about exactly what’s happening within the building,"" ""
 ""","","",MEMBER_NETWORK
-2015-03-04 12:52:50,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5978869497606529024,"Liked the opening line “The Internet of Things is coming to a city near you”. ""
-""and liked Placemeter and Enlighted""
-""""
-""",http://mashable.com/2015/02/20/smart-cities-europe-brandspeak/#:eyJzIjoibCIsImkiOiJfcGdnOHNhNGZyenB6aHZmbyJ9,"",MEMBER_NETWORK
 2015-02-23 10:24:34,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5975570694661038081,"Spare Change Effect""
 """"
 ""Approximately 35% of all spare-change offers are accepted, and most of the time, customers pay 35% to 45% less",https://hbr.org/2005/05/capturing-customers-spare-change,"",MEMBER_NETWORK
@@ -8133,10 +8589,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 ""Approximately 35% of all spare-change offers are accepted, and most of the time, customers pay 35% to 45% less",https://hbr.org/2005/05/capturing-customers-spare-change,https://hbr.org/resources/images/covers/BR0505_500.png,MEMBER_NETWORK
 2015-02-23 10:24:34,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5975570694585536512,"Approximately 35% of all spare-change offers are accepted, and most of the time, customers pay 35% to 45% less""
 """,https://hbr.org/2005/05/capturing-customers-spare-change,"",MEMBER_NETWORK
+2015-02-23 06:42:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5975514728640888832,Very interesting Infographic on BI professionals and leaders opinion  and experience with cloud solutions,"","",MEMBER_NETWORK
 2015-02-23 06:42:11,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5975513621386588164,"2015 Cloud BI Snapshot [Infographic]""
 """"
 ""Very interesting Infographic on BI professionals and leaders opinion  and experience with cloud solutions","","",MEMBER_NETWORK
-2015-02-23 06:42:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5975514728640888832,Very interesting Infographic on BI professionals and leaders opinion  and experience with cloud solutions,"","",MEMBER_NETWORK
 2015-02-22 14:19:16,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5975267300171931649,"Data Musings for a Chief Analytics Officer""
 """"
 ""What should the Chief Analytics Officer do? treat analytics as an engineering problem or business problem","","",MEMBER_NETWORK
@@ -8144,22 +8600,22 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2015-02-19 06:09:11,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5974056875472281600,"If you are thinking of a career in Data Science then you should start by learning ""R""""
 """"
 ""https://lnkd.in/egNmepm","","",MEMBER_NETWORK
-2015-02-17 06:37:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5973339150978465792,If the next billion people who come online use Facebook but not internet then organizations should look at Facebook,"","",MEMBER_NETWORK
 2015-02-17 06:37:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5973338406007160835,"Facebook is bigger than the internet""
 """"
 ""If the next billion people who come online use Facebook but not internet then organizations should look at Facebook","","",MEMBER_NETWORK
+2015-02-17 06:37:12,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5973339150978465792,If the next billion people who come online use Facebook but not internet then organizations should look at Facebook,"","",MEMBER_NETWORK
+2015-02-06 08:36:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5969382898221010944,Will it ever be possible to write the good old SQL and let some tool do big data crunching? Is it a pipe dream?,https://stacresearch.com/blog/2015/01/20/sql-hadoop-still-chasing-dream#.VNR6t7I47r8.linkedin,"",MEMBER_NETWORK
 2015-02-06 08:36:28,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5969382607132114946,"Will it ever be possible to write the good old SQL and let some tool do big data crunching? Is it a pipe dream?""
 """"
 ""","","",MEMBER_NETWORK
-2015-02-06 08:36:28,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5969382898221010944,Will it ever be possible to write the good old SQL and let some tool do big data crunching? Is it a pipe dream?,https://stacresearch.com/blog/2015/01/20/sql-hadoop-still-chasing-dream#.VNR6t7I47r8.linkedin,"",MEMBER_NETWORK
 2015-02-06 06:47:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5969355591678775296,Nicely written piece about myths around cloud computing,"","",MEMBER_NETWORK
 2015-02-06 06:47:58,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5969355387491667971,"Nicely written piece about myths around cloud computing""
 """"
 ""","","",MEMBER_NETWORK
+2015-02-05 17:04:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5969148469011640320,New win for Mindtree,"","",MEMBER_NETWORK
 2015-02-05 17:04:56,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5969148313159692290,"New win for Mindtree""
 """"
 ""","","",MEMBER_NETWORK
-2015-02-05 17:04:56,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5969148469011640320,New win for Mindtree,"","",MEMBER_NETWORK
 2015-02-04 10:49:46,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5968690808470204419,"IOT""
 """"
 ""  I found this Forbes blog interesting. More importantly I liked the line “it’s in the sphere of business intelligence that IoT will really make a difference.”","","",MEMBER_NETWORK
@@ -8167,10 +8623,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2015-02-03 06:38:28,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5968265916033622018,"Omnichannel Data Issues""
 """"
 ""Interesting Infographic :)","","",MEMBER_NETWORK
-2015-01-23 02:06:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5964211445339086848,Very nicely written and timely article,"","",MEMBER_NETWORK
 2015-01-23 02:06:58,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5964210482511429634,"5 Trends in Big Data Uncovered""
 """"
 ""Very nicely written and timely article","","",MEMBER_NETWORK
+2015-01-23 02:06:58,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5964211445339086848,Very nicely written and timely article,"","",MEMBER_NETWORK
 2015-01-11 17:16:57,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5960091796821327872,"","","",MEMBER_NETWORK
 2014-12-26 10:03:20,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5954184468381134848,"221 trillion transactional records, 100 billion unstructured documents, data from 30 billion sources",http://bit.ly/Z5CGok,"",MEMBER_NETWORK
 2014-12-26 10:03:20,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5954184317537181699,"Inside the World’s Largest Data Warehouse""
@@ -8184,10 +8640,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 """"
 ""","","",MEMBER_NETWORK
 2014-12-26 08:51:13,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5954166320009400320,The future of computing,"","",MEMBER_NETWORK
-2014-12-19 04:10:40,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5951559001924792321,A happy client manager speaking about Mindtree's capabilities in general and DW/BI in specefic,"","",MEMBER_NETWORK
 2014-12-19 04:10:40,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5951557673647435778,"A Happy customer""
 """"
 ""A happy client manager speaking about Mindtree's capabilities in general and DW/BI in specefic","","",MEMBER_NETWORK
+2014-12-19 04:10:40,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5951559001924792321,A happy client manager speaking about Mindtree's capabilities in general and DW/BI in specefic,"","",MEMBER_NETWORK
 2014-12-04 07:01:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5946165343738220545,"Gartner Hype Cycle""
 """"
 ""Finally Big data starts to slide down the hype cycle. You can expect to see a lot of big data players to go bust in the next 5 years :)",https://www.gartner.com/newsroom/id/2819918,"",MEMBER_NETWORK
@@ -8195,10 +8651,10 @@ Date,ShareLink,ShareCommentary,SharedUrl,MediaUrl,Visibility
 2014-12-04 07:01:12,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5946165343738220545,"Gartner Hype Cycle""
 """"
 ""Finally Big data starts to slide down the hype cycle. You can expect to see a lot of big data players to go bust in the next 5 years :)",https://www.gartner.com/newsroom/id/2819918,http://na1.www.gartner.com/imagesrv/newsroom/images/HC_ET_2014.jpg;wadf79d1c8397a49a2,MEMBER_NETWORK
-2014-12-03 09:52:14,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5945846754229444608,Interesting thoughts on self service BI,"","",MEMBER_NETWORK
 2014-12-03 09:52:14,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5945846676496400386,"Interesting thoughts on self service BI""
 """"
 ""","","",MEMBER_NETWORK
+2014-12-03 09:52:14,https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A5945846754229444608,Interesting thoughts on self service BI,"","",MEMBER_NETWORK
 2014-12-03 09:49:32,https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A6639926-5945845168358903811,"Big Data trends""
 """"
 ""Sounds interesting","","",MEMBER_NETWORK
