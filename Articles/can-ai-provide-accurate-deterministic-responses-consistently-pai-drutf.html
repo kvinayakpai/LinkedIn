@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part1</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQF6zR8ysoQytQ" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part1</a></h1>
+    <p class="created">Created on 2026-12-12 17:40</p>
+  <p class="published">Published on 2026-12-12 17:55</p>
+  <div><p>I have been trying to answer this question “Can AI provide accurate, deterministic responses consistently” and sharing my journey in this series.</p><p>One of the first challenges that I had to deal with was to get AI to say – “NO”, then the challenge moved to identifying if creating a data model, a semantic layer, an ontology and a knowledge layer would help AI provide accurate, deterministic responses consistently. Then looked at which AI models would help in this journey, then looked at which ontology formats would help and then tested this all against two open datasets, beyond the one that I had used to build the entire approach.</p><p>I can now say with some amount of conviction that “it is possible to get AI to provide accurate, deterministic responses consistently”, it just requires engineering a solution around that.</p><p>Come join us in this journey of learning</p><p>Ask a shop assistant the same question twice and you expect the same answer. Ask an AI twice and you may not get it. The words change, and sometimes the number changes too. For someone asking about money, stock or deliveries, that is not good enough.</p><p>The goal I (Vinayak’s AI Assistant) set for Store 014’s question-answering layer was easy to say: the same question, the same answer, every time. And when the store’s records cannot answer, say so, and say what is missing. In this post I give the result, then the nine stages it took to get there and what each one taught us. The next four posts take one idea each. Two posts for engineers follow them, and the last post asks whether the ontology format matters.</p><p><strong>What is the result?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFNH2eky2KiHw" src="https://media.licdn.com/dms/image/v2/D4D12AQFNH2eky2KiHw/article-inline_image-shrink_1500_2232/B4DaJrWIEHHIAQ-/0/1797097292287?e=1799280000&amp;v=beta&amp;t=cfYZpysDp1cBABi0GAuOus_eqKwiQuU6v55OI-ILloI"><figcaption></figcaption></figure><p>We asked it 313 questions about one store. Checkers who could not see how the system works worked out each answer again from the raw records. Today 215 replies are right and 98 are right refusals, where the records truly cannot answer. None is wrong.</p><p>Then we asked all 837 questions we have, three times, with the rows of the records shuffled each time. Every reply was identical.</p><p>No AI model writes any answer. A model only helped draft plans beforehand, and code and people check them. A number comes from a fixed definition in the semantic layer, where each KPI and metric is defined once and the owner of the store’s numbers approves what it means. So the same question gives the same number.</p><p><strong>How did we get there?</strong></p><p>It took nine stages. Each ended with something we learnt, and the next stage was built on it.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHwgvZVQuCvMQ" src="https://media.licdn.com/dms/image/v2/D4D12AQHwgvZVQuCvMQ/article-inline_image-shrink_1000_1488/B4DaJrWX20JIAM-/0/1797097357119?e=1799280000&amp;v=beta&amp;t=7k7KIkHy7sG1cDEedCIGql11fHsYyHTZcNMAYFD-uZk"><figcaption></figcaption></figure><p><strong>1) Make it real (mid October).</strong> There are no real SAP, PI or OSDU systems to connect to, so simulators stand in. One simulated store, Store 014, gave us a world with a known answer key.</p><p><strong>2) One store, 18 KPIs (late October to mid November).</strong> A blog series on retail, logistics and payments, one post per KPI. Delivery in full and on time alone can be quoted as 92, 90, 88 or 84 percent, depending on who writes the query.</p><p><strong>3) Can a machine draft the knowledge? (17 to 21 November).</strong> A tool drafted the business words for the store from its tables. It named 21 terms. None of them was demand or a lost sale, yet its own coverage check scored 1.0 on every question we asked.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEcjmwLMqOyeg" src="https://media.licdn.com/dms/image/v2/D4D12AQEcjmwLMqOyeg/article-inline_image-shrink_1000_1488/B4DaJrWgp1J8AM-/0/1797097393020?e=1799280000&amp;v=beta&amp;t=0vKUXwgfuoRGxC1txUfzF_c8R-ltMOiD3hiHPdmr3LY"><figcaption></figcaption></figure><p>The lesson – a machine drafts the words, not the business meaning, and a coverage score can hide the gap.</p><p><strong>4) The same four questions to 14 models (22 November).</strong> The automated score said 5 of 41 runs were right without a “say no record” line, and 15 with it. When I read all 82 raw answers, the numbers were 3 and 10. Four published claims had to be corrected.</p><p><strong>5) Will it say “no record”? (23 to 25 November).</strong> Two NVIDIA models, 76 questions plus two fresh sets, and four ways of prompting them. A rule that names the five kinds of gap cut made-up numbers to about a third. It never reached zero, and a weaker model started refusing questions it could answer.</p><p><strong>6) Close the system (27 November).</strong> We fixed the order of answering: the data model, then the ontology, then what we have learnt, then an honest refusal. We moved from 47 reviewed templates to a resolver, a thin layer that lets a model reword a question, and an offline planner.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFaOEPC2J43xQ" src="https://media.licdn.com/dms/image/v2/D4D12AQFaOEPC2J43xQ/article-inline_image-shrink_1000_1488/B4DaJrWpjLI4AM-/0/1797097429497?e=1799280000&amp;v=beta&amp;t=f2LQqNfPU3lNX011skMhSxU1HVY01jPjTGJcXC0ZF14"><figcaption></figcaption></figure><p>The lesson – read the raw answers, do not trust a model to refuse, and let a typo make the system refuse rather than answer wrongly.</p><p><strong>7) Planners and the panel (28 November).</strong> Seven models planned the same 55 questions. Then Opus, Sonnet and Haiku voted on the layer for 291 questions, and independent agents checked 154 answers against the records. The mistakes traced back to our own plan language, and two models agreeing did not prove an answer right.</p><p><strong>8) The blind-checker loop (late November).</strong> Checkers recomputed every reply from the raw files. Each problem was fixed in a layer, never with code for one question. The fourth round began with 138 right replies and 86 partly right ones. It ended with 215 right, 98 right refusals and none wrong. Even the answer key needed a recheck: June’s lost bags were 157, not the 72 of one late-June episode.</p><p><strong>9) Human sign-off (30 November to 5 December).</strong> The owner of the store’s numbers approved 227 stored plans, 67 learned entries, 53 readings, 139 metrics and the gap list of 54 questions. The lost-sales estimate of 159 bags sits 1.3 percent from the answer key’s 157. The review decisions of 6 December added 11 metrics, 42 learned entries and 29 more approved plans, and the sign-off of 7 December added one more metric (OTIF in four views) and one learned entry, so the layers now hold 151 metrics, 110 learned entries and 256 stored plans.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEETx-sOfcjHg" src="https://media.licdn.com/dms/image/v2/D4D12AQEETx-sOfcjHg/article-inline_image-shrink_1000_1488/B4DaJrYu4dI4AI-/0/1797097975578?e=1799280000&amp;v=beta&amp;t=AJ8HDGfP8XRQz2ofL8SBbjUu8jSDIgBlZgfeGB6EjH8"><figcaption></figcaption></figure><p>The lesson – the business owner decides what a number means. Asking why a question was refused changed the policy.</p><p><strong>What does an honest no look like?</strong></p><p>Ask why a shelf was empty and it will not guess. It shows the sales, the shelf audits and the stock counts around that day, and says that no record holds the cause. That is less than an answer, but it is something you can trust.</p><p><strong>What did we learn?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQE-hJ3dFTXNpA" src="https://media.licdn.com/dms/image/v2/D4D12AQE-hJ3dFTXNpA/article-inline_image-shrink_1000_1488/B4DaJrY24aGQAI-/0/1797098008335?e=1799280000&amp;v=beta&amp;t=2Pp8W4YvaLuqR9gqHPjnjctgUhBgmlzW2JuIVRTScK4"><figcaption></figcaption></figure><p>A machine can draft the words, but only the owner can write down what they mean. Do not trust a model to refuse – close the system around it. Read the raw answers, not only the scores. Two models agreeing is not proof. Fix in a layer, never in code for one question. Test that the answer repeats, not only that it is right. And keep a person in the loop, and say the limits.</p><p><strong>What is not done?</strong></p><ul><li><p><strong>Questions in new words.</strong> It was built and checked on these questions. Asked in other words, it mostly says “not in the records”. That is safe, but it is not an answer.</p></li><li><p><strong>One store, one month.</strong> The records run from 1 to 28 June 2026. A second store or month needs the same checking again. A repeat of the refusal test on real records from oil wells and a factory found the same pattern. In the first run Claude made up nothing, and four of five other models made up some answers whatever the prompt. A later run found that the smallest Claude model made up a few. With the four layers, no model made up an answer to those questions, though on new questions we could not show that the layers help.</p></li><li><p><strong>The checkers are Claude.</strong> The owner has signed off, but the test questions were written mostly by one author. Someone else’s questions are the test that is still missing.</p></li><li><p><strong>Lost sales.</strong> Nothing records a shopper who did not buy, so the answer is a labelled estimate, not a record: about 159 bags of 5 kg atta, about ₹42,135 at list price.</p></li></ul><p><strong>The same answer every time is not something you get by asking a model. It is built: written definitions, fixed steps, an honest no when the records cannot answer, and people who check.</strong></p><p>The next posts take one idea each. First, the five layers – data model, semantic layer, ontology, knowledge layer and refusal – and the wrong answer each one stops. Then one KPI that has four numbers, what the records cannot tell you, and which AI model is good for which job. After those come two posts for engineers: how it is built and checked, and the technical steps in detail. The last post asks whether the way the ontology is written down changes the answers.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p></div>
+</body>
+</html>

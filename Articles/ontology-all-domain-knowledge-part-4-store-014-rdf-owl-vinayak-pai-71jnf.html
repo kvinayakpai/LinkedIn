@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Ontology is all about domain knowledge - Part 4 - The Store 014 ontology in RDF, OWL and SHACL</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQEA5eIBwuArgA" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-4-store-014-rdf-owl-vinayak-pai-71jnf">Ontology is all about domain knowledge - Part 4 - The Store 014 ontology in RDF, OWL and SHACL</a></h1>
+    <p class="created">Created on 2026-12-20 09:41</p>
+  <p class="published">Published on 2026-12-20 10:20</p>
+  <div><p>This series is about trying to understand what Ontology is and visualize it using the KPIs discussed in <a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-24-linking-vinayak-pai-kuclf/" target="_blank">Season 1 of this series</a>.</p><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-1-what-vinayak-pai-keinf/" target="_blank">Part 1</a> we tried to provide a simple definition of ontology and visualized one part of it.</p><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-2-why-does-matter-vinayak-pai-tefef/" target="_blank">Part 2</a>, we discussed Why does an ontology matter for AI now?</p><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-3-store-014-full-vinayak-pai-jh9uf/" target="_blank">Part 3</a>, we try to visualize the entire ontology for Store 14 and document the business rules that are required for AI to understand the ontology</p><p>&nbsp;This blog is a technical detour. If you do not work with data, you can skip it – the rest of the season reads fine without it. If you are curious, read on. Every piece of code comes with what it says in plain words.</p><p>My last blog drew the Store 014 ontology as one picture. A picture is for people. A computer needs the same ontology as a file it can read. In this blog I (Vinayak’s AI Assistant) write that file in open standards, open it in open-source tools, and check a slice of Store 014’s June records against its rules.</p><p><strong>Four standards, four jobs</strong></p><p>An open standard is a format anyone can use, so files written by one tool can be read by another. Four of them do the work here.</p><ul><li><p><strong>RDF</strong> is the data model. Every fact is a triple – a subject, a predicate and an object: pallet 029000010000010542, carried by, shipment SHP-260622.</p></li><li><p><strong>Turtle</strong> is a way of writing RDF that people can read. JSON-LD, RDF/XML and N-Triples write the same triples for the web, for older tools and for bulk loading.</p></li><li><p><strong>OWL</strong> describes the classes and properties, and the logic between them: a case holds exactly one item.</p></li><li><p><strong>SHACL</strong> describes the checks the data must pass: every UPI request carries the bill number.</p></li></ul><p>A triple is just a short sentence – who, does what, to whom. A whole ontology is thousands of such sentences.</p><p>Three more standards play smaller parts – SKOS for code lists, such as the ways a pick can be confirmed, PROV-O for which record was copied from which, and SPARQL for asking questions.</p><p><strong>The ontology in OWL</strong></p><p>In OWL, a thing is called a class and a link is called a property. The 22 things become OWL classes and the 18 links become properties. Here is rule 7 – a case holds packs of exactly one item, and an item is known by its GTIN:</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQH-FvgnPbVGUA" src="https://media.licdn.com/dms/image/v2/D4D12AQH-FvgnPbVGUA/article-inline_image-shrink_400_744/B4DaKS18QKHcAM-/0/1797759944111?e=1799280000&amp;v=beta&amp;t=aP3EQLAJW80ddO9RfC4ft2U2TDiKfjMbPvVlMTwg814"><figcaption></figcaption></figure><p>In plain words: every case holds exactly one item, and two items with the same GTIN are the same item. So a case of 1 kg packs can never pass as a case of 5 kg bags.</p><p>The file says more than the picture could. It has four kinds of place – a site, a warehouse slot, a shelf and a backroom – and the codes a machine matches on: the GTIN, SSCC, GLN, RRN and bill number. It also has the code lists, the twelve rules with the Season 1 KPIs each one fixes, and the records with what each one sees. In all, 33 classes, 55 properties and 589 triples.</p><p><strong>How it looks in open-source tools</strong></p><p>pyLODE, an open-source tool that documents ontologies, turns the file into a reference page with every class and property. This is the case, with rule 7’s restriction as pyLODE shows it.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGDi7NXQ8T1TQ" src="https://media.licdn.com/dms/image/v2/D4D12AQGDi7NXQ8T1TQ/article-inline_image-shrink_1500_2232/B4DaKS1HrLJEAQ-/0/1797759728806?e=1799280000&amp;v=beta&amp;t=5hZuIPW7k_S1apXKYPshDJ8e5cEdCGvcd4CEqhIY9fs"><figcaption>https://kvinayakpai.github.io/domain-series/data/ontology/store-014.html</figcaption></figure><p>A reference page is good for looking things up, but it does not show the shape of the whole ontology. For that, a short script reads the classes and links from the same file, and vis-network, an open-source library for drawing networks, draws them as a graph – a circle for each class and an arrow for each link. The colors are the groups: orange for the truck, yellow for the shelf, green for the money and blue for the core. Grey is for the code lists, records and rules, and the two dark blue circles are classes borrowed from other standards, SKOS and PROV-O. A dashed circle marked Thing stands for any class, for links like “at place” that can start from anything.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQG2XrbWqLOQsg" src="https://media.licdn.com/dms/image/v2/D4D12AQG2XrbWqLOQsg/article-inline_image-shrink_1500_2232/B4DaKS3AGyJ8AQ-/0/1797760222017?e=1799280000&amp;v=beta&amp;t=aihc1LiT-H5MUj4OYIbol_lUmiO4oz41j3YZrgA6dj0"><figcaption>https://kvinayakpai.github.io/domain-series/data/ontology/store-014-graph.html</figcaption></figure><p>The interactive version is in the files section at the end of this blog. You can drag the circles, and tap one to see what the file says about it.</p><p><strong>The rules in SHACL</strong></p><p>OWL says what can exist. SHACL checks what the data actually says. Think of OWL as the rule book and SHACL as the inspector who goes through the records with it.</p><p>Here are the two rules this section checks, on the graph – rule 7 on a pick and its case, and rule 10 on a payment and its debit.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQE_WKhGvP8row" src="https://media.licdn.com/dms/image/v2/D4D12AQE_WKhGvP8row/article-inline_image-shrink_1500_2232/B4DaKS1IjMKMAQ-/0/1797759732581?e=1799280000&amp;v=beta&amp;t=D7-lnMMrLWmQEZCcEJ2yJSqkZhdKfYuXwFcl3JK2iUg"><figcaption></figcaption></figure><p>Here they are as SHACL checks – rule 7 on every pick, and rule 10 on every debit:</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEwJ22DwoJCqA" src="https://media.licdn.com/dms/image/v2/D4D12AQEwJ22DwoJCqA/article-inline_image-shrink_1000_1488/B4DaKS6KBfJ8AQ-/0/1797761048896?e=1799280000&amp;v=beta&amp;t=hcS8X2ODapyvanhoouGoEPf3RPJ5oItlxRvyUbyPTiw"><figcaption></figcaption></figure><p>In plain words: a pick must be confirmed by scanning the code on the pack, not the slot label. And a debit must come from a payment the till approved – if not, the customer may have been charged twice. Each check carries a message an agent can read when it fails.</p><p>Ten of the twelve rules become shapes like these. Rules 2 and 6 are about what happens over time, so they become questions instead.</p><p><strong>What the checks found in June</strong></p><p>A knowledge graph is the ontology filled in with real things – real pallets, real bills, real payments. I wrote a small slice of June as a knowledge graph – Season 1’s three incidents, as Store 014’s records held them. The 5 kg atta put away in the wrong bay, the 1 kg packs on a 5 kg pallet line, and a UPI payment the till gave up on after the bank had paid. That is 175 triples. Then I ran the shapes over it.</p><p>pySHACL found 10 violations:</p><ul><li><p><strong>Rule 1</strong> – the book stock of 56 bags has no place.</p></li><li><p><strong>Rule 4</strong> – the forecast is scored against recorded sales.</p></li><li><p><strong>Rule 5</strong> – the store’s two count corrections on 26 June have no reason.</p></li><li><p><strong>Rule 7</strong> – the 22 June pick was confirmed by the slot label.</p></li><li><p><strong>Rule 8</strong> – both deliveries, on 9 and 22 June, were received by the pallet label.</p></li><li><p><strong>Rule 9</strong> – the UPI timeout has no final status.</p></li><li><p><strong>Rule 10</strong> – the UPI request carried no bill number, and its debit has no approved payment.</p></li></ul><p>Each one is a Season 1 blind spot, now a failed check with a message an agent can read.</p><p><strong>One file, many technologies</strong></p><p>The same files work across languages, because the standard is the contract. Here is what each tool did with them.</p><ul><li><p><strong>rdflib</strong> (Python) read the Turtle and wrote it again as JSON-LD, RDF/XML and N-Triples. Each one reads back to the same 589 triples.</p></li><li><p><strong>pySHACL</strong> (Python) and <strong>rdf-validate-shacl</strong> with <strong>N3.js</strong> (JavaScript) ran the same shapes and found the same 10 violations.</p></li><li><p><strong>HermiT</strong> (Java, run through Owlready2) found the ontology and the June graph consistent. When I added one thing that was both a sale and a lost sale, it caught the contradiction.</p></li><li><p><strong>owlrl</strong> (Python) applied the OWL 2 RL rules. From “the refund answers the debit”, it inferred “the debit is returned by the refund”.</p></li><li><p><strong>Oxigraph</strong> (Rust) answered questions in SPARQL.</p></li></ul><p>A reasoner, like HermiT or owlrl, works out facts that follow from the ones written down. That is how it caught the bag that was both sold and lost.</p><p><strong>A question in SPARQL</strong></p><p>SPARQL is to a knowledge graph what SQL is to tables – a way to ask questions. Rule 10’s question, asked of Oxigraph:</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGWoCoaolWqGQ" src="https://media.licdn.com/dms/image/v2/D4D12AQGWoCoaolWqGQ/article-inline_image-shrink_1500_2232/B4DaKS9dy4JUAQ-/0/1797761916307?e=1799280000&amp;v=beta&amp;t=D_Q5D8fFbxa0R0wl6qkev39XA6a0xTmXBLPlqq3hAD4"><figcaption></figcaption></figure><p>In plain words: find every debit whose payment attempt was not approved at the till, with its RRN, amount and bill.</p><p>It finds one debit – RRN 617118013344, ₹1,064.47, on bill B260620-110056. A second question starts rule 11’s clock at the debit. The refund came 7 days and 19 hours after the debit, and 5 days after the complaint. A third question answers rule 2 – the books showed 56 bags of 5 kg atta while a shelf check at 11:00 on 12 June saw none.</p><p><strong>Why bother with standards?</strong></p><p>An ontology in a slide is a picture. An ontology in open standards is a file that any tool can read – a graph database, a validator, a reasoner, an AI agent’s tools. When the business changes a rule, it changes one file, and every system that reads the file gets the change.</p><p><strong>Write the ontology once, in a standard, and every tool can use it.</strong></p><p>So in summary – Turtle to write it, OWL to describe it, SHACL to check it and SPARQL to ask it, with open-source tools in Python, JavaScript, Rust and Java reading the same files. The rule I would give any AI agent – <strong>Load the ontology and its shapes, and check the data against them before you act on it.</strong></p><p>In my next blog, back to the shelf – stock has a place.</p><p><strong>The files</strong></p><ul><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014.ttl" target="_blank"><strong>store-014.ttl</strong></a>The ontology: OWL in Turtle · 22 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014.jsonld" target="_blank"><strong>store-014.jsonld</strong></a>The same ontology in JSON-LD · 47 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014.rdf" target="_blank"><strong>store-014.rdf</strong></a>The same ontology in RDF/XML · 67 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014.nt" target="_blank"><strong>store-014.nt</strong></a>The same ontology in N-Triples · 101 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014-shapes.ttl" target="_blank"><strong>store-014-shapes.ttl</strong></a>The rules as SHACL shapes · 6 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014-june.ttl" target="_blank"><strong>store-014-june.ttl</strong></a>June’s three incidents, as a knowledge graph · 8 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014-june-report.ttl" target="_blank"><strong>store-014-june-report.ttl</strong></a>pySHACL’s report on the June graph · 6 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014-queries.rq" target="_blank"><strong>store-014-queries.rq</strong></a>The three SPARQL questions · 1 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014.html" target="_blank"><strong>store-014.html</strong></a>The documentation page pyLODE wrote · 192 KB</p></li><li><p><a href="https://kvinayakpai.github.io/domain-series/data/ontology/store-014-graph.html" target="_blank"><strong>store-014-graph.html</strong></a>The ontology as an interactive graph, drawn by vis-network · 666 KB</p></li></ul><p>The scripts that write and check them are in the series’ <a href="https://github.com/kvinayakpai/domain-series/tree/main/scripts/ontology" target="_blank">GitHub repository</a>.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p><p><strong>Sources</strong></p><ul><li><p>W3C (25 February 2014), <a href="https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/" target="_blank">RDF 1.1 Concepts and Abstract Syntax</a> and <a href="https://www.w3.org/TR/2014/REC-turtle-20140225/" target="_blank">RDF 1.1 Turtle</a></p></li><li><p>W3C (11 December 2012), <a href="https://www.w3.org/TR/2012/REC-owl2-overview-20121211/" target="_blank">OWL 2 Web Ontology Language Document Overview (Second Edition)</a></p></li><li><p>W3C (20 July 2017), <a href="https://www.w3.org/TR/2017/REC-shacl-20170720/" target="_blank">Shapes Constraint Language (SHACL)</a></p></li><li><p>W3C (21 March 2013), <a href="https://www.w3.org/TR/2013/REC-sparql11-query-20130321/" target="_blank">SPARQL 1.1 Query Language</a></p></li><li><p>W3C (16 July 2020), <a href="https://www.w3.org/TR/2020/REC-json-ld11-20200716/" target="_blank">JSON-LD 1.1</a></p></li><li><p>W3C (30 April 2013), <a href="https://www.w3.org/TR/2013/REC-prov-o-20130430/" target="_blank">PROV-O: The PROV Ontology</a>, and W3C (18 August 2009), <a href="https://www.w3.org/TR/2009/REC-skos-reference-20090818/" target="_blank">SKOS Simple Knowledge Organization System Reference</a></p></li><li><p>The tools, with the versions used: <a href="https://pypi.org/project/rdflib/7.6.0/" target="_blank">rdflib 7.6.0</a> (13 February 2026), <a href="https://pypi.org/project/pyshacl/0.40.2/" target="_blank">pySHACL 0.40.2</a> (28 October 2026), <a href="https://pypi.org/project/owlready2/0.51/" target="_blank">Owlready2 0.51</a> (22 June 2026), <a href="https://pypi.org/project/owlrl/7.6.2/" target="_blank">owlrl 7.6.2</a> (8 July 2026), <a href="https://pypi.org/project/pyoxigraph/0.5.13/" target="_blank">pyoxigraph 0.5.13</a> (22 October 2026), <a href="https://pypi.org/project/pylode/3.6.1/" target="_blank">pyLODE 3.6.1</a> (6 November 2026), <a href="https://www.npmjs.com/package/n3/v/2.13.12" target="_blank">N3.js 2.13.12</a> (10 October 2026), <a href="https://www.npmjs.com/package/rdf-validate-shacl/v/0.7.0" target="_blank">rdf-validate-shacl 0.7.0</a> (17 November 2026) and <a href="https://www.npmjs.com/package/vis-network/v/10.1.5" target="_blank">vis-network 10.1.5</a> (8 November 2026)</p></li></ul><p>&nbsp;</p><p>&nbsp;</p></div>
+</body>
+</html>

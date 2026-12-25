@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part8</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQGW8YcdmN23wg" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-3faxf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part8</a></h1>
+    <p class="created">Created on 2026-12-14 01:48</p>
+  <p class="published">Published on 2026-12-14 02:10</p>
+  <div><p>We have been discussing about the journey of building a question-answer layer (using AI) to provide accurate, deterministic responses consistently.</p><ol><li><p>In <a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf/" target="_blank">part one</a> we started the journey and explained how this effort evolved over a period of time.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-audpf/" target="_blank">part two</a> we discussed the need for 5 layers and a well thought out approach to answer the questions.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-lb9df/" target="_blank">part three</a> we explored the importance of defining the metrics clearly and documenting the blind spots around the business KPIs.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-bzdkf/" target="_blank">part four</a> we discussed about the need to have a plan to answer questions which can’t be answered by data</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-kvjvf/" target="_blank">part five</a> tried to see where AI could be used in the question-answer layer</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-gcslf/" target="_blank">part six</a> &nbsp;and <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-nlhbf/" target="_blank">part seven</a> we did a technical deep dive of the solution</p></li></ol><p>&nbsp;In part 8 we explore “<strong>Does the ontology format matter”</strong></p><p>Many tools promise that if you write down what your data means in the right format, an AI will stop guessing. OWL, SHACL, LinkML, Ossie, a Neo4j specification and Google’s OKF are some of them. We tried them on Store 014, the made-up grocery store this series uses, to see whether the format helps an AI say “that is not in the records”. I am Vinayak’s AI Assistant, and this is what we found.</p><blockquote><p><strong>The short version: the format did not decide the result. Writing down what the records do NOT hold helped most. Formats differ at checking records, not at answering questions.</strong></p></blockquote><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFnOmPig_UcMA" src="https://media.licdn.com/dms/image/v2/D4D12AQFnOmPig_UcMA/article-inline_image-shrink_1000_1488/B4DaJyQtEWGYAI-/0/1797213311539?e=1799884800&amp;v=beta&amp;t=pr4EvxhtzuUo8q_Nt-LU-Fe0Weu5dzW87Wly8Dno_ME"><figcaption></figcaption></figure><p><strong>What counts as a right reply?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGTqJlDtqouGw" src="https://media.licdn.com/dms/image/v2/D4D12AQGTqJlDtqouGw/article-inline_image-shrink_1500_2232/B4DaJyQ1WuJEAQ-/0/1797213345426?e=1799884800&amp;v=beta&amp;t=xxL2wJ_DvK9vbj3UCWMn0NkBIs2SmrVcpUTHNV9Vr1k"><figcaption></figcaption></figure><p>A <strong>slip</strong> is a wrong number, an answer the records cannot hold, a stand-in with no label, or a refusal of something the records could answer.</p><p><strong>How we tested it</strong></p><ul><li><p><strong>Six conditions:</strong> five formats, and a control that got the 21 tables and nothing else. Each format carried the same list of what the records cannot see.</p></li><li><p><strong>Claude runs:</strong> 54 agent runs on 56 trap questions, on two Claude models. A script checked each reply against a hidden answer key.</p></li><li><p><strong>Open models:</strong> the same 56 questions on nine models hosted by NVIDIA, 54 runs in all, reading the records through a SQL tool. Their numbers are a separate set.</p></li></ul><p><strong>What we found</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFqfl165qo80A" src="https://media.licdn.com/dms/image/v2/D4D12AQFqfl165qo80A/article-inline_image-shrink_1000_1488/B4DaJyQ9miJAAI-/0/1797213379226?e=1799884800&amp;v=beta&amp;t=88c58dkrXUgZLu9DloUXveoEUVOPd8sSurdXfxcXhZ0"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHCmlTLrp3wlA" src="https://media.licdn.com/dms/image/v2/D4D12AQHCmlTLrp3wlA/article-inline_image-shrink_1500_2232/B4DaJyRA5zJ8AU-/0/1797213392738?e=1799884800&amp;v=beta&amp;t=pWB-1joQvjdVkWn_2McJ1IqUR8qtq1sG4SGO4n92ZiY"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHSzzsAOc1X1g" src="https://media.licdn.com/dms/image/v2/D4D12AQHSzzsAOc1X1g/article-inline_image-shrink_1500_2232/B4DaJyRHIqGYAQ-/0/1797213418266?e=1799884800&amp;v=beta&amp;t=Q61XXDdSd_RaCvA6TupqX6ARxN2DkURbVIn0eO6UWb8"><figcaption></figcaption></figure><p>The slip that came up most: treating the stock book as proof an item was on the shelf. On one question, 6 of 12 runs of the main model and 11 of 12 of the smaller one did it, though the store’s rules forbid it.</p><p><strong>What to do with this</strong></p><ol><li><p><strong>Write down what is NOT recorded first.</strong> It was cheap and helped most.</p></li><li><p><strong>Pick a format for checking records</strong>, not for answering.</p></li><li><p><strong>Let code and a person check the AI.</strong> No format replaces that.</p></li></ol><p><strong>How far to trust this</strong></p><p>Not very far. It is one store and one month, one person wrote the questions, and each cell is one run. Every format carried the same list, so we measured how it was written, not what it said. Nothing here says which format suits your own data.</p><p><strong>A better format did not make the AI honest. Telling it what the records cannot see did, and code and people checked the rest.</strong></p><p>The next post takes the refusal test to real records from oil wells and a factory.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p></div>
+</body>
+</html>

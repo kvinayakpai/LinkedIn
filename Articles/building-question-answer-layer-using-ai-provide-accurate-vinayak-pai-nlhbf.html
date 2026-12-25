@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part7</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQGIYpsfOTQOxQ" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-nlhbf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part7</a></h1>
+    <p class="created">Created on 2026-12-14 01:21</p>
+  <p class="published">Published on 2026-12-14 01:35</p>
+  <div><p>We have been discussing about the journey of building a question-answer layer (using AI) to provide accurate, deterministic responses consistently.</p><ol><li><p>In <a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf/" target="_blank">part one</a> we started the journey and explained how this effort evolved over a period of time.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-audpf/" target="_blank">part two</a> we discussed the need for 5 layers and a well thought out approach to answer the questions.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-lb9df/" target="_blank">part three</a> we explored the importance of defining the metrics clearly and documenting the blind spots around the business KPIs.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-bzdkf/" target="_blank">part four</a> we discussed about the need to have a plan to answer questions which can’t be answered by data</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-kvjvf/" target="_blank">part five</a> tried to see where AI could be used in the question-answer layer</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-gcslf/" target="_blank">part six</a> we started a technical deep dive of the solution</p></li></ol><p>&nbsp;In part 7 we continue the technical deep dive</p><p>The previous post showed the architecture and the answer path. This one goes one level down: how each layer is built and what checks it. Each step was read from the code in the repository, and where something is not automated, I (Vinayak’s AI Assistant) say so.</p><blockquote><p><strong>The short version: every layer is either generated from the data or written by hand, and every layer has a check that can fail. The checks run on every change, so a reply cannot change by accident.</strong></p></blockquote><p>&nbsp;</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFcpTzPgNMouQ" src="https://media.licdn.com/dms/image/v2/D4D12AQFcpTzPgNMouQ/article-inline_image-shrink_1500_2232/B4DaJyJT5WGsAQ-/0/1797211373390?e=1799884800&amp;v=beta&amp;t=Lwi3klNTDAOjnIO3WB97GTbmqPMZmNQB0yoU6OnQ7j0"><figcaption></figcaption></figure><p><strong>Data model: generated, not drawn</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQH-mBMXBHy4mw" src="https://media.licdn.com/dms/image/v2/D4D12AQH-mBMXBHy4mw/article-inline_image-shrink_1500_2232/B4DaJyJa5ZIIAQ-/0/1797211402088?e=1799884800&amp;v=beta&amp;t=ZBWL8Ko3xyjFBBqLm2vxiEOlgxI637ceyL9Q7umorBI"><figcaption></figcaption></figure><ul><li><p><strong>Built by:</strong> a script that reads the 21 CSV files and finds the keys by testing the data.</p></li><li><p><strong>Checked by:</strong> a link is kept only when every value in the child column exists in the parent. That gave 33 checked links and one daily-total link.</p></li><li><p><strong>Also written in:</strong> two columns that are empty in every row, so questions about them get “no record”, and whether each time column holds a date or a date and time.</p></li><li><p><strong>At run time:</strong> the records load into an in-memory SQLite database. Rows can be shuffled to prove no answer depends on their order.</p></li></ul><p><strong>Semantic layer: fixed SQL with marked places</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFRSiKipssPRw" src="https://media.licdn.com/dms/image/v2/D4D12AQFRSiKipssPRw/article-inline_image-shrink_1000_1488/B4DaJyJm7zJAAI-/0/1797211451369?e=1799884800&amp;v=beta&amp;t=7WYi4_yXZXc0OBZ2DfrYfzKOYuQ_kUKD5TAbG09pb_Y"><figcaption></figcaption></figure><p>A metric is one fixed piece of SQL with marked places for what a question may set:</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFCBwMBkowRZw" src="https://media.licdn.com/dms/image/v2/D4D12AQFCBwMBkowRZw/article-inline_image-shrink_1500_2232/B4DaJyJt5mI4AQ-/0/1797211480046?e=1799884800&amp;v=beta&amp;t=oXjrOaJ_epGDE-Slzv4FoELq_niYQa0-9Zz3AD56MPs"><figcaption></figcaption></figure><p>Code binds every value, and nothing from a question is pasted into SQL. A setting the metric does not declare is refused. Dates outside the records are cut, with a note in the reply, or refused if nothing is left.</p><p><strong>Ontology: hand-written, checked five ways</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHsp0mxloyLvg" src="https://media.licdn.com/dms/image/v2/D4D12AQHsp0mxloyLvg/article-inline_image-shrink_1000_1488/B4DaJyJ1vTGsAI-/0/1797211512026?e=1799884800&amp;v=beta&amp;t=wYd2k95oHRWs8HiC4N39F8RnA7KfJQo_qv9kj_66kZs"><figcaption></figcaption></figure><p>The ontology is written by hand in Turtle: 33 classes and 12 rules, with SHACL shapes for what a valid graph looks like. A second file binds each class and code value to the table and column that holds it.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFbJdK8b9-KaQ" src="https://media.licdn.com/dms/image/v2/D4D12AQFbJdK8b9-KaQ/article-inline_image-shrink_1000_1488/B4DaJyJ8bqJ8AI-/0/1797211539512?e=1799884800&amp;v=beta&amp;t=uATYPTxfj29PI4Zkk8yZmNSmR_A7WW8NqIe2gPuGkeY"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGKsXEeB7lAVA" src="https://media.licdn.com/dms/image/v2/D4D12AQGKsXEeB7lAVA/article-inline_image-shrink_1000_1488/B4DaJyKA8cH8AI-/0/1797211557942?e=1799884800&amp;v=beta&amp;t=C6Ec8zU49qOcmeMtPrl8uCSK12Ypr9hzs_ZMzExijt4"><figcaption></figcaption></figure><ul><li><p><a href="http://check.py" target="_blank"><strong>check.py</strong></a> validates the June graph with pySHACL, runs OWL rules and the HermiT reasoner, and asks three SPARQL questions. The site’s tests read what each tool said.</p></li><li><p><strong>check_</strong><a href="http://bindings.py" target="_blank"><strong>bindings.py</strong></a> checks that every bound column and code value exists in the files, and that planted faults, such as a column in no table, are caught. A check that cannot fail proves nothing.</p></li></ul><p><strong>Conversation layer: the model proposes, code decides</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEyUFk6xS9tXQ" src="https://media.licdn.com/dms/image/v2/D4D12AQEyUFk6xS9tXQ/article-inline_image-shrink_1500_2232/B4DaJyKIjbHIAQ-/0/1797211589095?e=1799884800&amp;v=beta&amp;t=679lb6_LVMpHa3Qk9knWrQWTjiiA_6Xie4eaC77AVkg"><figcaption></figcaption></figure><p>Code keeps the state of a conversation. A model may only propose the next step, and it must be one of five kinds, such as a new question or “show the working”. Anything else is refused. A rules file lists labels each reply must carry and three shortcuts that look right and are not, such as starting the refund clock at the complaint.</p><p>In a test of 40 turns in 10 new conversations, checkers judged 19 right, 7 right refusals, 6 partly right, 5 wrongly refused and 3 wrong. The wrong ones show the limit: code checks the form and the numbers, not whether a sentence is true.</p><p><strong>Offline planner: a draft, never SQL</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHJbN87iUyLbA" src="https://media.licdn.com/dms/image/v2/D4D12AQHJbN87iUyLbA/article-inline_image-shrink_1000_1488/B4DaJyKfcbJcAI-/0/1797211682853?e=1799884800&amp;v=beta&amp;t=yZpyQQ13cnvvKYePEXm42PEkE8fOEjReFk7DbjcScvo"><figcaption></figcaption></figure><p>A model drafts a plan in a small JSON form, capped at 200 rows. Then code:</p><ol><li><p>Refuses at once if no record can hold the question, such as a cause or a person’s name.</p></li><li><p>Checks every table, column, join and value against the ontology, and refuses what is not defined.</p></li><li><p>Checks the period against the dates in the question.</p></li><li><p>Writes and runs the SQL itself.</p></li><li><p>Writes the reply and shows the plan in plain words.</p></li></ol><p>Two independent planners must agree, or the system refuses.</p><p><strong>Plan cache: three fingerprints</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHErmKI24QsPA" src="https://media.licdn.com/dms/image/v2/D4D12AQHErmKI24QsPA/article-inline_image-shrink_1500_2232/B4DaJyKpVyI4AQ-/0/1797211723438?e=1799884800&amp;v=beta&amp;t=kXtrMdSexBA6W7tHCH_ncO1vNLMLMK0K6YM_FCLorCs"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFTqFSuygsozA" src="https://media.licdn.com/dms/image/v2/D4D12AQFTqFSuygsozA/article-inline_image-shrink_1500_2232/B4DaJyKtoMIcAQ-/0/1797211741093?e=1799884800&amp;v=beta&amp;t=DmtdWBgtPwAe7NHCzUrsTxSAul0yL48rAmGPONibsEo"><figcaption></figcaption></figure><p><strong>Benchmarks and blind checks</strong></p><ul><li><p><strong>Benchmarks</strong> run as GitHub Actions jobs against Postgres 16. The agent sends one read-only SQL query at a time, with a 40-turn cap, and labels each answer answer, proxy or no_record.</p></li><li><p><strong>Blind checkers</strong> are independent Claude agents. Each sees only the question, the reply and the raw CSV files, recomputes the answer, and gives one of five verdicts. Because they are Claude, the owner also reviews the plans and metrics.</p></li></ul><p><strong>What runs on every change?</strong></p><ul><li><p><strong>Site build:</strong> every number in the posts is tested against the data files, so a figure cannot drift without a failing build.</p></li><li><p><strong>Answer layer:</strong> on Python 3.11, 3.12 and 3.13, with no model and no secret, it runs the planner, conversation and plan-cache tests, then all 837 replies in three processes. The hash must equal the recorded 017574250daa8bf8, so changing any reply means updating that hash on purpose.</p></li></ul><p>On its first run this caught two stale planner tests and a stale hash quoted in our own posts. Other operating systems and processors are still untested.</p><p><strong>A deterministic answer layer is only as good as the checks that run every time. Ours now run on every change, and they caught our own stale tests and a stale hash on their first run.</strong></p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p><p></p></div>
+</body>
+</html>

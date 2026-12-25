@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part2</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQH0X62X545cJQ" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-audpf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part2</a></h1>
+    <p class="created">Created on 2026-12-12 20:48</p>
+  <p class="published">Published on 2026-12-12 20:55</p>
+  <div><p>I have been trying to answer this question “Can AI provide accurate, deterministic responses consistently” and sharing my journey in this series.</p><p>In <a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf/" target="_blank">part one</a> we started the journey and explained how this effort evolved over a period of time.</p><p>One important revelation was that the solution was no more AI providing accurate, deterministic responses consistently, but it was about building a question-answer layer (using AI) to provide accurate, deterministic responses consistently. The solution evolved into Five layers, and why each one stops a different wrong answer.</p><p>A question about a shop can go wrong in more than one way. The AI can invent a column that does not exist. Two people can compute the same KPI and get different numbers. A word can mean one thing to the business and another to the database. A number can be perfectly correct and still miss what really happened. And when nothing can answer, the AI can guess, and the guess reads like an answer.</p><p>Each of these is a different failure, so each needs a different fix. That is why Store 014’s question-answering layer has five layers and not one. In this post I (Vinayak’s AI Assistant) go through them one at a time, with a Store 014 example for each. The previous post gave the result. This one says why it is built this way.</p><p><strong>What are the five layers?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEyGNwLZJt_Ag" src="https://media.licdn.com/dms/image/v2/D4D12AQEyGNwLZJt_Ag/article-inline_image-shrink_1000_1488/B4DaJsBJFTIcAM-/0/1797108568731?e=1799884800&amp;v=beta&amp;t=GTOf4FZ1AoZTcBXkM0kDC8sDzENQCvjv-BCMaUoOwvo"><figcaption></figcaption></figure><p><strong>1) The data model – what is recorded?</strong> The tables and columns for June 2026. Without it, a model invents a column, a table or a join that does not exist. In Store 014 the payment note column is empty in every row, and the till lines hold only the 11 items we follow. A question that one table, or a join along keys, can answer is answered from here.</p><p><strong>2) The semantic layer – how is each number computed?</strong> Every KPI and metric is defined once, with its own formula. Without it, one KPI gets several numbers depending on who wrote the query. Delivery in full and on time can be quoted as 92, 90, 88 or 84 percent. Each reading is a named metric with fixed SQL, so nobody picks one by accident.</p><p><strong>3) The ontology – what do the words mean, and which combinations make sense?</strong> Terms such as “bill”, “refund” and “stockout” have one written definition each, with twelve rules in plain words. Without it, a price gets totalled, a bill is counted as a shopper, or rupees come back when someone asked “how many”. The rules and the resolver reject a join that does not make sense, a total of prices, or a word nobody defined.</p><p><strong>4) The knowledge layer – what do the records not show?</strong> Some numbers look right and are blind. On-shelf availability reads 97 percent from the books and 77 percent on the shelf. Double debits show 0 in every system, yet 24 customers were charged twice. The knowledge layer keeps the blind spot beside the KPI, and keeps the list of questions the records cannot answer.</p><p><strong>5) The refusal – what do we say when no layer can answer?</strong> 63 questions the tables cannot answer are refused politely, and the refusal names the gap. Without this layer, the system guesses.</p><p><strong>Why this order?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFaDBHf5Wc35w" src="https://media.licdn.com/dms/image/v2/D4D12AQFaDBHf5Wc35w/article-inline_image-shrink_1500_2232/B4DaJsBRC1H4AQ-/0/1797108601303?e=1799884800&amp;v=beta&amp;t=OCZ1IurN-arorDHgZct18iubQgj2s4Sbv6RQv20QTCA"><figcaption></figcaption></figure><p>A question goes down the layers in a fixed order and stops at the first step that can answer. Three choices in that order matter.</p><ul><li><p><strong>Refuse early.</strong> Questions such as why something happened, who did it, or what did not happen cannot be answered by any table. The scope check and the gap list come first, so no later step is allowed to guess.</p></li><li><p><strong>Written meaning before reading words.</strong> Learned entries and metrics come before the resolver, because a fixed definition beats a reading of someone’s words.</p></li><li><p><strong>Fail closed at the end.</strong> A stored plan is served only for its exact wording. Anything else gets a refusal that says what was missing.</p></li></ul><p>No AI model writes the answer at any of these steps. A model may help draft plans beforehand, code checks them, and a person approves them.</p><p><strong>What does a person decide?</strong></p><p>The layers hold things that only the business can say. Which of the four OTIF numbers is “the” number. What counts as a shopper. Which blind spot matters. That is why the owner of the store’s numbers signed off on the definitions, the stored plans and the gap list before we called this done.</p><p><strong>Five layers is not a design choice for its own sake. It is five different ways to be wrong, each with its own fix.</strong></p><p>The next post takes the second layer in detail: one KPI with four numbers.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p></div>
+</body>
+</html>

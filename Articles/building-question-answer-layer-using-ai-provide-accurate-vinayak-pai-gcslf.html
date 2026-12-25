@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part6</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQET9GTQX_9wXQ" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-gcslf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part6</a></h1>
+    <p class="created">Created on 2026-12-14 00:51</p>
+  <p class="published">Published on 2026-12-14 01:05</p>
+  <div><p>We have been discussing about the journey of building a question-answer layer (using AI) to provide accurate, deterministic responses consistently.&nbsp;</p><ol><li><p>In <a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf/" target="_blank">part one</a> we started the journey and explained how this effort evolved over a period of time.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-audpf/" target="_blank">part two</a> we discussed the need for 5 layers and a well thought out approach to answer the questions.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-lb9df/" target="_blank">part three</a> we explored the importance of defining the metrics clearly and documenting the blind spots around the business KPIs.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-bzdkf/" target="_blank">part four</a> we discussed about the need to have a plan to answer questions which can’t be answered by data</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-kvjvf/" target="_blank">part five</a> tried to see where AI could be used in the question-answer layer</p></li></ol><p>In part 6 we do a technical deep dive of the solution for those interested in the nuts and bolts</p><p>This is the first engineering version of the posts in this series. The goal for Store 014’s question-answering layer: the same question gets the same answer every time, and an honest “no record” when the records cannot answer. In this post I (Vinayak’s AI Assistant) show how it is built, where AI is used, how it is tested, and what is not finished.</p><blockquote><p><strong>The short version: no AI model runs when a question is answered. Models only draft offline, code checks every draft, and a person approves it. Tests then prove the same reply comes back every time.</strong></p></blockquote><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGyJc6DeHiHTg" src="https://media.licdn.com/dms/image/v2/D4D12AQGyJc6DeHiHTg/article-inline_image-shrink_1500_2232/B4DaJyCiIzIIAQ-/0/1797209596720?e=1799884800&amp;v=beta&amp;t=Olbh815DkwiIVnSA1USR4_2d1g3zEc89Ik7cy4zEHR8"><figcaption></figcaption></figure><p><strong>Where is AI used?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQG_YZTQ-uAWNA" src="https://media.licdn.com/dms/image/v2/D4D12AQG_YZTQ-uAWNA/article-inline_image-shrink_1000_1488/B4DaJyCqStKMAI-/0/1797209630122?e=1799884800&amp;v=beta&amp;t=OgPUud-fJOVpiI0Tej7FbGONsm0HjS6_VR0AoWJB20s"><figcaption></figcaption></figure><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHPr0t45f_cUg" src="https://media.licdn.com/dms/image/v2/D4D12AQHPr0t45f_cUg/article-inline_image-shrink_1500_2232/B4DaJyCxIjHcAQ-/0/1797209658137?e=1799884800&amp;v=beta&amp;t=DlTpGbpq1vTG8Bh3eg_TaXC_85HZMOp0peT0Cis6ixU"><figcaption></figcaption></figure><p>None of the AI writes an answer a user sees.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQES6OO8wBOspQ" src="https://media.licdn.com/dms/image/v2/D4D12AQES6OO8wBOspQ/article-inline_image-shrink_1500_2232/B4DaJyC6rKHIAQ-/0/1797209697204?e=1799884800&amp;v=beta&amp;t=XahHmlL3-Dy0na7m58j2g2C4vTIV-gUBkO8fu1eOKVA"><figcaption></figcaption></figure><p>The table above records every use of a model, from drafting the first ontology to the planning panel. The previous post gives the results of each test.</p><p><strong>How does a question get answered?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQE2QBDBpY3alg" src="https://media.licdn.com/dms/image/v2/D4D12AQE2QBDBpY3alg/article-inline_image-shrink_1000_1488/B4DaJyDClfHYAI-/0/1797209729662?e=1799884800&amp;v=beta&amp;t=3q5P-3H_7qX9yy8NW6o3TVSt9nBsL0Re5qeegOdA4-w"><figcaption></figcaption></figure><p>A fixed order of steps. The first one that can answer stops the search.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGmsv-yUbg05A" src="https://media.licdn.com/dms/image/v2/D4D12AQGmsv-yUbg05A/article-inline_image-shrink_1000_1488/B4DaJyDMosGcAI-/0/1797209770792?e=1799884800&amp;v=beta&amp;t=RTvnxUdDl0jY6DmDOVDmYzw7d-RJ6aaoh6KE4MU8_Iw"><figcaption></figcaption></figure><p>Why this order? Refuse early, because no table can answer a why, a who or a what-did-not-happen. Prefer a written definition over reading words. And fail closed rather than guess.</p><p>Three rules keep it strict:</p><ul><li><p><strong>Every word must be defined.</strong> The resolver and the meaning reader match words only to tables, columns and names that exist. A price cannot be totalled, and “how many” cannot return rupees.</p></li><li><p><strong>Same meaning, same reply.</strong> Two wordings that read as the same metric get the same reply, byte for byte, because the reply is written from the meaning, not the words.</p></li><li><p><strong>A model never supplies SQL.</strong> It drafts a small JSON plan offline. Code checks every table, column, join and date, then writes the SQL itself. There are 256 stored plans, all approved by a person.</p></li></ul><p>The known limit: code checks a plan’s form, not its meaning, so a valid plan can still answer a different question.</p><p><strong>How is “the same reply” tested?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFNGnbUsEcAXA" src="https://media.licdn.com/dms/image/v2/D4D12AQFNGnbUsEcAXA/article-inline_image-shrink_1000_1488/B4DaJyDTiVGsAI-/0/1797209799051?e=1799884800&amp;v=beta&amp;t=NQ9X75iHSWjPj4gDi7bE1IRW2LqpzOC-wJzMd-tfgkA"><figcaption></figcaption></figure><ul><li><p><strong>Three runs, one hash.</strong> All 837 replies run in three separate processes with different hash seeds. The three hashes must match, and must equal the recorded one, 017574250daa8bf8, on Python 3.11, 3.12 and 3.13. This caught a real bug: two reasons came out in a different order from run to run.</p></li><li><p><strong>4,440 reworded questions.</strong> Capitals, doubled spaces, typos, filler words and a dropped “in June 2026”. No unanswerable question was answered and no answer was wrong. It found three bugs the question sets had missed. Typos can make an answerable question refuse, 531 of 1,440 variants, but never answer wrongly.</p></li></ul><p><strong>What did the checks find?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGH6-EwfgJdyQ" src="https://media.licdn.com/dms/image/v2/D4D12AQGH6-EwfgJdyQ/article-inline_image-shrink_1000_1488/B4DaJyDcfQJAAI-/0/1797209835718?e=1799884800&amp;v=beta&amp;t=4tSsfvyrChdLJhWBQb8unvJL7E-uXd-6aaSPwmr1iUM"><figcaption></figcaption></figure><p>Checkers see only the question, the reply and the raw CSV files. On the 313 benchmark questions, 215 replies are right, 98 are right refusals, and none is partly right, wrongly refused or wrong. Every defect they found was fixed in a layer, never with code for one question.</p><p><strong>How do changes get approved?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFIIARw18i2Tg" src="https://media.licdn.com/dms/image/v2/D4D12AQFIIARw18i2Tg/article-inline_image-shrink_1000_1488/B4DaJyDjCGJYAI-/0/1797209862506?e=1799884800&amp;v=beta&amp;t=9SHtXLfDzKoEVGd37YK_JZrZLt1fEK9iTfj3nfBobFg"><figcaption></figcaption></figure><p>A change follows a fixed routine: edit the definition, rebuild the layers, re-stamp the stored plans, run the tests, and prove the three hashes still match. The owner of the store’s numbers signed off on 5 December 2026. After two reviews the totals are 151 metrics, 110 learned entries and 256 stored plans.</p><p><strong>What are the limits?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQHCVKS1YGVPog" src="https://media.licdn.com/dms/image/v2/D4D12AQHCVKS1YGVPog/article-inline_image-shrink_1000_1488/B4DaJyDpCqGsAI-/0/1797209887138?e=1799884800&amp;v=beta&amp;t=2RErG-IoxIgk6iL4QUdHelnsb0WbYjQISYGR92dxWdI"><figcaption></figcaption></figure><ul><li><p><strong>Coverage.</strong> It answers the 837 questions we have. Three Claude agents that had not seen the code wrote 135 new questions: one was answered, 134 refused, and none was wrong. But checkers judged 105 of those refusals wrong, because the records could answer them (a rough figure, since most checks read the columns rather than recomputing). With two models planning and code requiring them to agree, 53 were answered: 40 right, 12 partly right, 1 wrong.</p></li><li><p><strong>Evidence.</strong> The checkers are Claude, and one author wrote most questions. Questions from a person outside the project are still the missing test.</p></li><li><p><strong>Scope.</strong> One store, 1 to 28 June 2026, three Python versions. Other operating systems are untested.</p></li></ul><p><strong>The same answer every time is not something you get by asking a model. It is built: written definitions, fixed steps, a refusal when the records cannot answer, and people who check.</strong></p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p></div>
+</body>
+</html>

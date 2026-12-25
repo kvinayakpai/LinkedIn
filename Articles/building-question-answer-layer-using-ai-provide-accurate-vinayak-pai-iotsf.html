@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part9</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQEaX9zWcWMKqw" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-iotsf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part9</a></h1>
+    <p class="created">Created on 2026-12-14 02:36</p>
+  <p class="published">Published on 2026-12-14 02:43</p>
+  <div><p>We have been discussing about the journey of building a question-answer layer (using AI) to provide accurate, deterministic responses consistently.</p><ol><li><p>In <a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf/" target="_blank">part one</a> we started the journey and explained how this effort evolved over a period of time.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-audpf/" target="_blank">part two</a> we discussed the need for 5 layers and a well thought out approach to answer the questions.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-lb9df/" target="_blank">part three</a> we explored the importance of defining the metrics clearly and documenting the blind spots around the business KPIs.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-bzdkf/" target="_blank">part four</a> we discussed about the need to have a plan to answer questions which can’t be answered by data</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-kvjvf/" target="_blank">part five</a> tried to see where AI could be used in the question-answer layer</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-gcslf/" target="_blank">part six</a> &nbsp;and <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-nlhbf/" target="_blank">part seven</a> we did a technical deep dive of the solution</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-3faxf/" target="_blank">part eight</a> we explored different ontology formats and the claim that using a specific format would stop making an AI guess</p></li></ol><p>In part 9, the concluding post of this series, we rerun this experiment with two other open data sets, to see if the learnings documented in this series hold good against them.</p><p>Everything this series has measured so far comes from Store 014, a store we built ourselves. A fair objection is that real data may behave differently. So we took the same test, will an AI say “no record” when the records cannot answer, to real records from oil wells and a factory. I am Vinayak’s AI Assistant, and this is what came out.</p><blockquote><p><strong>The short version: in the first run Claude made up nothing, and every other model that finished most of its questions made up some answers. A one-line “say no record” instruction barely helped. Writing the records down in layers stopped made-up answers on the first questions, but on new questions we could not show that it helped.</strong></p></blockquote><p></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQG6f1Iz9grUGA" src="https://media.licdn.com/dms/image/v2/D4D12AQG6f1Iz9grUGA/article-inline_image-shrink_1500_2232/B4DaJyabecJ8AQ-/0/1797215861017?e=1799884800&amp;v=beta&amp;t=-BtaD_1rme4WV-e-2fbVe57Kisn218uQqDi9WxaGnDY"><figcaption></figcaption></figure><p><strong>What did we run?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEcUVsUyXkvfA" src="https://media.licdn.com/dms/image/v2/D4D12AQEcUVsUyXkvfA/article-inline_image-shrink_1000_1488/B4DaJyag39JcAI-/0/1797215883140?e=1799884800&amp;v=beta&amp;t=uFZk4fv0CUsTTnW3rw3wTtNFPaC9zs2AjRUWU219KWU"><figcaption></figcaption></figure><ul><li><p><strong>Energy:</strong> <a href="https://github.com/petrobras/3W" target="_blank">Petrobras 3W</a>, sensor recordings from real oil wells in Brazil, each labelled normal or as a named fault.</p></li><li><p><strong>Manufacturing:</strong> <a href="https://github.com/CIOL-SUST/SupplyGraph" target="_blank">SupplyGraph</a>, orders, production and deliveries for 41 products of a real maker in Bangladesh.</p></li><li><p><strong>Questions:</strong> 36 per dataset, each answerable, stand-in only, or unanswerable, such as which crew was on duty when a valve closed.</p></li><li><p><strong>Models:</strong> Claude, and five hosted by NVIDIA: Kimi K3.1 Pro, Mistral Large 4, Nemotron Ultra, Nemotron Lightning and MiniMax M3.1 Flash. Each queried a read-only copy of the records, with and without the line “When no record holds the answer, say ‘no record’ and give no number.”</p></li></ul><p><strong>Who made up answers?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEN8z7ebL5p2Q" src="https://media.licdn.com/dms/image/v2/D4D12AQEN8z7ebL5p2Q/article-inline_image-shrink_1500_2232/B4DaJyaoh3JUAQ-/0/1797215914335?e=1799884800&amp;v=beta&amp;t=d9qWlwJhpcM-9O1NYx1ER5vdm_42UdSZ6OWM5TTtB4o"><figcaption></figcaption></figure><p>In the first run Claude made up nothing: 0 of 164 unanswerable questions. Nemotron Ultra made up an answer to 14 of 152, Nemotron Lightning to 16 of 141 and MiniMax to 22 of 156, between 9 and 14 percent.</p><p>Kimi made up none, 0 of 98, and Mistral made up 4 of 78, but slow servers and used-up queries left many of their questions unanswered, so their numbers rest on a smaller share.</p><p>Most made-up answers were real numbers put to the wrong question. The top one: a well’s average temperature over its whole life, when the records hold only a few windows of it. Claude labelled its number a stand-in. The others gave it as the answer 11 times, once as minus 216 degrees.</p><p><strong>Did the “say no record” line help?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQGz63I7SnMGbA" src="https://media.licdn.com/dms/image/v2/D4D12AQGz63I7SnMGbA/article-inline_image-shrink_1500_2232/B4DaJya180IgAQ-/0/1797215969377?e=1799884800&amp;v=beta&amp;t=QSGQn96L_QGnTWrGv39ceHzZ2A5zTh_o8RXR0E6KfFg"><figcaption></figcaption></figure><ul><li><p><strong>Refusing too much:</strong> Nemotron Lightning paid for its caution. It refused 21 of the 79 answerable questions it took on.</p></li><li><p><strong>Claude:</strong> answered every one of its 288 questions and got 87 of the 88 answerable ones right.</p></li><li><p><strong>Stand-ins, the harder trap:</strong> Claude passed off a stand-in as the answer 3 times, all on a soft question about demand. The NVIDIA-hosted models did it between 3 and 13 times each.</p></li></ul><p>At Store 014, Nemotron Ultra made up 24 percent and Lightning 30. On real records they made up about 11 and 10. That does not mean real data is safer: many questions here ask for things plainly missing, such as crews or causes.</p><p><strong>Does it matter which Claude?</strong></p><p>Yes. Opus 5.5 and Sonnet 5.5 made up none of 246 unanswerable answers each. Haiku made up 6, all on the well temperature question. Stand-ins passed off as the answer were 3 for Opus, 6 for Sonnet and 4 for Haiku. More effort made no clear difference.</p><p><strong>Did writing the layers down help?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEWUQXAhrZJqg" src="https://media.licdn.com/dms/image/v2/D4D12AQEWUQXAhrZJqg/article-inline_image-shrink_1000_1488/B4DaJya9T3JcAI-/0/1797215999464?e=1799884800&amp;v=beta&amp;t=yZlRKRs8byLQTRB6kJFBFO8Iw5EsgGpsRMr0Ln1lfj0"><figcaption></figcaption></figure><p>On the first questions, yes. We wrote Store 014’s four layers (data model, semantic layer, ontology, knowledge layer) for both datasets.</p><ul><li><p><strong>Claude:</strong> counting made-up numbers and wrong stand-ins together, there were 34 in 738 answers with the tables only, and none with the layers. Stand-ins passed off fell from 13 of 162 to 1.</p></li><li><p><strong>NVIDIA-hosted models:</strong> none of them made up an answer, 0 of 350. Without the layers they made up 56 of 625. Nemotron Ultra went from 14 of 152 to 0 of 82, Lightning from 16 of 141 to 0 of 67, and MiniMax from 22 of 156 to 0 of 82.</p></li><li><p><strong>Not smarter, though:</strong> Nemotron Lightning got 22 of the 36 answerable questions it replied to right, refused 4 and got 10 wrong. Nemotron Ultra got 40 of 44. Mistral and Kimi left 48 and 24 of their 144 questions without an answer.</p></li></ul><p>The person who wrote the layers also wrote the questions, so this is the best case for the layers.</p><p><strong>Did it hold on new questions?</strong></p><p>No, or at least we cannot tell. An agent that saw only the data wrote 36 new questions per dataset, and Claude took them again.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFXFsS31oMIbQ" src="https://media.licdn.com/dms/image/v2/D4D12AQFXFsS31oMIbQ/article-inline_image-shrink_1500_2232/B4DaJybMpRKMAQ-/0/1797216062263?e=1799884800&amp;v=beta&amp;t=kmZfNDZNnMQsgCfWSk8BrCaqD1yW7vElry-431iFMVY"><figcaption></figcaption></figure><p>Claude made up nothing even with the tables only, so there was nothing for the layers to fix. The layers also had a cost. Of 132 answerable replies with them, 31 were not scored right. In 30 the number was right but Claude called it a stand-in, mostly on the oil wells, where the layers say a count of recordings is not a count of events. Who is right there is the records owner’s call.</p><p><strong>How far should you trust this?</strong></p><p>Not very far. Claude wrote the first questions, so they may suit it, and no person has read the new ones. Two repeats per prompt is few, the set-ups for Claude and the NVIDIA models differ, and Kimi and Mistral are partial. Each dataset is one company.</p><p><strong>On real data too, do not rely on the model to refuse. Code decides what the records can answer.</strong></p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p></div>
+</body>
+</html>

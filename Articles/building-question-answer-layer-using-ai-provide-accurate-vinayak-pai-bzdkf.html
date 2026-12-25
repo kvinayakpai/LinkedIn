@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part4</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQGRwVLlF3R2DA" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-bzdkf">Building a question-answer layer (using AI) to provide accurate, deterministic responses consistently - Part4</a></h1>
+    <p class="created">Created on 2026-12-12 21:14</p>
+  <p class="published">Published on 2026-12-12 21:24</p>
+  <div><p>We have been discussing about the journey of building a question-answer layer (using AI) to provide accurate, deterministic responses consistently.</p><ol><li><p>In <a href="https://www.linkedin.com/pulse/can-ai-provide-accurate-deterministic-responses-consistently-pai-drutf/" target="_blank">part one</a> we started the journey and explained how this effort evolved over a period of time.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-audpf/" target="_blank">part two</a> we discussed the need for 5 layers and a well thought out approach to answer the questions.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/building-question-answer-layer-using-ai-provide-accurate-vinayak-pai-lb9df/" target="_blank">part three</a> we explored the importance of defining the metrics clearly and documenting the blind spots around the business KPIs.</p></li></ol><p>In part 4 we discuss about “What the records cannot tell you”, and the importance of documenting them</p><p>Some questions about a shop have no answer in its records. How many shoppers left without buying? Why was the shelf empty? What would a different price have done? Nothing was written down, so nothing can be worked out.</p><p>An AI that does not know this will still answer. So the most important part of Store 014’s question-answering layer is a list of what the records cannot see. In this post I (Vinayak’s AI Assistant) show what is on that list, how it grows, and one case where the answer is an estimate and a person had to decide.</p><p><strong>What are the 63 questions?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEy9lgTtJrUNA" src="https://media.licdn.com/dms/image/v2/D4D12AQEy9lgTtJrUNA/article-inline_image-shrink_1500_2232/B4DaJsHn5KHkAQ-/0/1797110267715?e=1799884800&amp;v=beta&amp;t=cPAGI2cJ3AokhQFf-t2NlNIOqDdgtAZhxtaNMHIveRw"><figcaption></figcaption></figure><p>We wrote down 63 questions that Store 014’s tables cannot answer. 17 of them are about shoppers and demand, such as how many shoppers left without buying. Others are about price, profit, range, store operations, supply chain, payments and customers, or things outside the store and over time.</p><p>Each one has two notes. The first is the reason it cannot be answered, for example “nothing records a shopper who did not buy”. The second is what would answer it, for example “a footfall counter”.</p><p>54 of the 63 are still refused from the list. For 9 of them, a test run found something the records do show, or a labelled estimate, and that is now stored as a learned entry.</p><p><strong>How does a test run teach the system?</strong></p><p>Every round of testing follows the same loop.</p><ol><li><p><strong>Check.</strong> Checkers who cannot see how the system works recompute each reply from the raw files.</p></li><li><p><strong>Find.</strong> A reply is partly right, wrong, or wrongly refused.</p></li><li><p><strong>Fix in a layer.</strong> A metric, a learned entry or a reading is added or changed. Never code for one question.</p></li><li><p><strong>Recheck.</strong> Changed replies go back to a checker.</p></li><li><p><strong>Approve.</strong> A person signs off before it is stored.</p></li></ol><p>By the end there were 67 learned entries and 53 readings, and the owner approved all of them. A learned entry records the question, who found the problem and how, how it was verified, who decided, what the reply was before and after, what the records show and what they do not. A reading is a plain sentence added to an answered reply that says what the figures show, and a test fails if a reading prints a number the reply does not show.</p><p><strong>What happens with lost sales?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQEnXsYqlct6vA" src="https://media.licdn.com/dms/image/v2/D4D12AQEnXsYqlct6vA/article-inline_image-shrink_1500_2232/B4DaJsHxyoGYAQ-/0/1797110308483?e=1799884800&amp;v=beta&amp;t=BX-IybJDESbgQCOqerLlSgocksAA3KhKxLZUim-8pSc"><figcaption></figcaption></figure><p>How many bags of 5 kg atta did Store 014 lose in June because the shelf was empty? Nothing records a shopper who did not buy, so no record answers it. For a while, the system refused both lost-sales questions.</p><p>Then Vinayak asked why they were refused. The answer was that nothing records demand, but the records do show something: when sales stopped for far longer than usual. So the system now gives a labelled estimate. It adds up the stretches with no sales that run over 20 times the usual gap, works out the usual rate of sale in the other hours, and scales it up. The estimate is about 159 bags, or about ₹42,135 at list price.</p><p>Because the data is simulated, we also know the answer key. For all of June it is 157 bags, or ₹41,605. The estimate is 1.3 percent away.</p><p>A checker found both replies correct, after a wording fix and two disclosed choices. One question also asks about all items, not only atta, and the reply says that the other items are supported less well.</p><p>The estimate rests on an assumption, the ordinary rate of sale in the long stretches, and on the 20 times rule. Those are business choices, not facts in the records. So the owner had to approve them.</p><p><strong>Who and why, after sign-off</strong></p><p>The first rule was strict: any “who” or “why” question was refused, because no table names a person or a cause. The owner’s sign-off of 6 December asked for a general rule instead of one fix per question, with a firm limit.</p><p>So since 7 December a “who” or “why” question is answered when a record can carry it. “Which customers have not got their refund?” is answered by bill and provider reference, and the reply says that no table names a customer. “Why did stock adjustments happen on 23 and 25 June?” is answered with the two recorded reasons. A name of a cashier, driver or supplier, a cause such as theft or weather, and “who approved this” are still refused. Of 504 test questions, 7 changed, and none of the trap questions did.</p><p>One reply changed. The refund-by-reference question first listed all 26 extra debits, including 23 that were already refunded. It now shows that 3 were never refunded, worth ₹2,064.20.</p><p><strong>Who decides?</strong></p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQH1KN5_4IHY0g" src="https://media.licdn.com/dms/image/v2/D4D12AQH1KN5_4IHY0g/article-inline_image-shrink_1000_1488/B4DaJsH4xWIIAM-/0/1797110336844?e=1799884800&amp;v=beta&amp;t=umer7LIKSNn64yPVMU09uTvRP2NSgDhM2uzz2h6XxwA"><figcaption></figcaption></figure><p>On 5 December 2026 the owner of the store’s numbers approved everything on the review list. That was 227 stored plans, 67 learned entries, 53 readings and 139 metrics, along with the gap list and the lost-sales replies with their assumption. The checkers are still Claude checkers, and the questions were mostly written by one author, so the owner’s sign-off is not the same as an independent test. The review of 6 December then added 42 learned entries, which makes 109, and 29 more plans.</p><p><strong>A refusal is not a failure. A refusal that says what is missing, and an estimate that says what it assumes, are both ways of being honest.</strong></p><p>The next post asks which AI model is good for which job.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p><p>&nbsp;</p></div>
+</body>
+</html>

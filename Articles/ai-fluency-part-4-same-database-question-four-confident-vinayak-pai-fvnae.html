@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>AI Fluency – Part 4: Same database, same question, four confident answers</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4E12AQECVjptJ370JA" alt="MTBF - Same Database, Same Question, Four Answers 135× Apart" title="MTBF - Same Database, Same Question, Four Answers 135× Apart" />
+      <h1><a href="https://www.linkedin.com/pulse/ai-fluency-part-4-same-database-question-four-confident-vinayak-pai-fvnae">AI Fluency – Part 4: Same database, same question, four confident answers</a></h1>
+    <p class="created">Created on 2026-12-19 02:15</p>
+  <p class="published">Published on 2026-12-19 02:27</p>
+  <div><p>In <a href="https://www.linkedin.com/pulse/ai-fluency-part-1-using-same-being-fluent-vinayak-pai-uac3f/" target="_blank"><strong>part 1</strong></a> , <a href="https://www.linkedin.com/pulse/ai-fluency-part-2-description-more-than-prompt-vinayak-pai-y1xyf/" target="_blank"><strong>part 2</strong></a> &nbsp;and <a href="https://www.linkedin.com/pulse/ai-fluency-part-3-discernment-can-i-tell-when-wrong-vinayak-pai-92zne/" target="_blank"><strong>part 3</strong></a> of this series so far, we discussed about Delegation, Description and Discernment.</p><p>In the last part I wrote about how AI fails on a small, fictional store. This part is about what happens when the stakes are closer to the real world, in my industrial AI work.</p><p>The objective here is to create an AI layer that understands industrial data well enough to answer questions from business users. A demonstration usually asks one question. A real user does not stop there. The first answer causes another question, that answer results in a third and the user may go four or five levels deep. So we have to ask a few things.</p><ul><li><p>Does the system retain context? </p></li><li><p>Does it interpret the business concept consistently? </p></li><li><p>Does it continue to use the right evidence? </p></li><li><p>If the user proposes something incorrect, does it simply agree? </p></li><li><p>Can it refuse to answer when the necessary evidence does not exist?</p></li></ul><p>The problem is therefore not whether the model can answer a question. The problem is whether the entire application can maintain reliable reasoning through a real business conversation.</p><h3>The one question behind the whole exercise</h3><blockquote><p><strong><em>If I connect an AI to industrial data, what must I teach it so that it understands the data, calculates the way the business expects, remembers the right context, and knows when to say “I don’t know”?</em></strong></p></blockquote><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQGu-7VbnngDhg" src="https://media.licdn.com/dms/image/v2/D4E12AQGu-7VbnngDhg/article-inline_image-shrink_1500_2232/B4EaKMGHtKIYAQ-/0/1797646746194?e=1799884800&amp;v=beta&amp;t=uPW7MXYeOxPyDkFzmkhsiYQuHzvAelwZtKuQhuj6sYk"><figcaption></figcaption></figure><p>The practical outcome is not a leaderboard. It is a map from failure to missing context to an accountable layer.</p><h3>Same database, same question</h3><p>The experiment used a queryable database of 47 tables and 113,006 rows of industrial records. There were 12 questions, a mix of facts, plausible-sounding questions and questions with no record. Four combinations of model and context, with a context pack and with the schema alone, gave 96 answers, and every one of them was reviewed.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQFVqlYGppItUw" src="https://media.licdn.com/dms/image/v2/D4E12AQFVqlYGppItUw/article-inline_image-shrink_1500_2232/B4EaKMGH2aI4AQ-/0/1797646746128?e=1799884800&amp;v=beta&amp;t=BSWSFay60S0bVZmfbr4KiKNbvcEBi19rejYJkAWWkTQ"><figcaption></figcaption></figure><p>Now look at what happened with one question on mean time between failures (MTBF). Same database, same hour, four unguided answers – about 119 days, about 11.1 years, about 31.6 years and about 43.9 fleet-years. That is a spread of roughly 135 times.</p><p>Each number was internally defensible. None of them was a true MTBF, because the operating-time denominator that the calculation needed did not exist in the data.</p><blockquote><p><strong>Language fluency is not business understanding</strong></p></blockquote><h3>The architecture that emerged</h3><p>These experiments led me to a layered model of the context an AI system may need. The idea is to give each kind of misunderstanding one accountable layer.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQHWXOB14IYs9Q" src="https://media.licdn.com/dms/image/v2/D4E12AQHWXOB14IYs9Q/article-inline_image-shrink_1000_1488/B4EaKMGIT8I8AI-/0/1797646748468?e=1799884800&amp;v=beta&amp;t=u6n61rn2_T43pk6ixCn3y_0PQFcgcyFrKkkTQsx92Lo"><figcaption></figcaption></figure><blockquote><p><strong><em>Physical Schema → Semantic Layer → Ontology → Knowledge Layer → AI/Agents</em></strong></p></blockquote><p>1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Physical schema – Where is it?</strong> The tables, columns, keys and related physical structures. Some questions can be answered directly from this layer. The test is whether the model can find the records.</p><p>2)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Semantic layer – What does it mean?</strong> Governed business meaning, such as business entities, KPI definitions, calculations, dimensions and identity resolution. If the physical schema is not enough, this may give AI what it needs. The test is whether it knows what the business means.</p><p>3)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Ontology – How is it related?</strong> Concepts, relationships and hierarchies. When a question needs an understanding of how things relate, physical and semantic structure alone may not be sufficient. The test is whether it can reason across relationships.</p><p>4)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Knowledge layer – What may we conclude?</strong> Some knowledge cannot be discovered from the data or the ontology. This layer holds human-authoritative information such as domain rules, evidence rules, judgment, exceptions and policies. The test is whether it knows where the evidence stops.</p><p>5)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>AI and agents – How is it used?</strong> Only after these contextual layers do we reach the agent that talks to the user and does the work. The test is whether it can use the layers reliably in context.</p><p>&nbsp;A sensible system should use the least complex context necessary and escalate only when the question demands richer knowledge. That leads naturally to another consideration, which is economics.</p><h3>Reliability first, economics next</h3><blockquote><p><strong>There is a temptation to optimize AI systems for cost too early</strong></p></blockquote><p>The layered approach helps economically because every question does not need every source of context. If the physical schema gives enough reliable information, perhaps we need not invoke the richer layers. If semantics are required, move there. Then ontology. Then knowledge.</p><p>But this sequence should not become an excuse for unreliable answers. </p><blockquote><p><strong><em>Once we can achieve appropriate reliability, then we can compare latency, cost, context, security and deployment fit.</em></strong></p></blockquote><blockquote><p><strong><em>Reliability first. Economics next.</em></strong></p></blockquote><h3>Where this leaves the Four Ds</h3><p>If you look at the loop again, Delegate, Describe, Discern and Re-delegate, you will notice that none of it works as a checklist. The four Ds operate continuously. And Diligence surrounds the whole loop, which is the subject of the last part.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQEwk62c1df-xg" src="https://media.licdn.com/dms/image/v2/D4E12AQEwk62c1df-xg/article-inline_image-shrink_1500_2232/B4EaKMGIcYIkAQ-/0/1797646748276?e=1799884800&amp;v=beta&amp;t=KAeeBwyeuHcsZDH-XH3IY_yF0j0ylruL5KywH8VFC7c"><figcaption></figcaption></figure><p><strong>Key learning – </strong>Give each kind of misunderstanding one accountable layer, and judge the system on how reliably it handles a whole conversation, not on one good answer.</p><p>In Part 5 I will talk about accountability.</p><p>If you have connected AI to your own enterprise data, which layer was missing when it went wrong?</p><p>Curious to know what you think 🙏</p></div>
+</body>
+</html>

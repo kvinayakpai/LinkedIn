@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Ontology is all about domain knowledge - Part 1 - What is an ontology?</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4D12AQHQmHsKGXFR6Q" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-1-what-vinayak-pai-keinf">Ontology is all about domain knowledge - Part 1 - What is an ontology?</a></h1>
+    <p class="created">Created on 2026-12-20 08:27</p>
+  <p class="published">Published on 2026-12-20 08:35</p>
+  <div><p>“Ontology” sounds like a word from a philosophy class. In data and AI it means something very practical, and I believe it will be one of the most important things a data team builds in the next few years.</p><p>&nbsp;In <a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-24-linking-vinayak-pai-kuclf/" target="_blank">Season 1 of this series</a>, we looked at eighteen KPIs at Store 014, a supermarket we simulated in Jayanagar, Bengaluru. Every KPI was computed correctly, and every one of them missed something that actually happened. Each fix was a piece of domain knowledge – what a word really means, which record can be trusted, which rule must always hold.</p><p>This season writes all of that down in one place. That place is called an ontology.</p><p><strong>So what is an ontology?</strong></p><blockquote><p><strong>An ontology is the language of a business, written down so that a machine can use it. </strong></p></blockquote><p>It says three things:</p><ol><li><p><strong>What exists</strong> – a product, a pack, a shelf, a truck, a bill, a payment.</p></li><li><p><strong>How these connect</strong> – a case holds packs, a truck carries pallets, a payment pays a bill.</p></li><li><p><strong>Which rules must hold</strong> – a 5 kg bag is never the same item as a 1 kg pack, and one bill is paid once.</p></li></ol><p>That is all. Things, links and rules.</p><p><strong>You already know one</strong></p><p>Think of your neighborhood kirana. The shopkeeper knows that the family in flat 302 buys on udhaar (Credit) and pays at the end of the month. He knows that atta (Flour) comes in 1 kg and 5 kg packs, and that they are not the same thing on his shelf. He knows that no family’s udhaar can cross the limit he has set.</p><p>Those are the things, the links and the rules of his shop. That is an ontology. It just lives in his head.</p><p>A new helper at the counter picks it up over time, by watching and asking. An AI agent cannot. It knows only what someone has written down.</p><p><strong>What one looks like</strong></p><p>When an ontology is written down, it can be drawn as a graph. Here is a small part of the Store 014 ontology – the path a bag of atta takes from the truck to the bill.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFINhwpRipJzA" src="https://media.licdn.com/dms/image/v2/D4D12AQFINhwpRipJzA/article-inline_image-shrink_1500_2232/B4DaKSkNYQHIAQ-/0/1797755295924?e=1799280000&amp;v=beta&amp;t=mgxG67G0U7Qikjb6DNUFHabLoSSEMv_RWGF2QkLmFik"><figcaption></figcaption></figure><p>Here is how to read it:</p><ul><li><p><strong>A circle is a thing.</strong> Case, item, bill.</p></li><li><p><strong>An arrow is a link, and you read it like a sentence.</strong> A case is loaded on a pallet. A sale is a line on a bill.</p></li><li><p><strong>“Exactly 1” is a rule.</strong> A case holds exactly one item. So a case of 1 kg packs can never be counted as 5 kg bags.</p></li></ul><p>Each post in this season shows the part of this graph it talks about. By the end of the season, you will have seen the whole map.</p><p><strong>How is it different from what we already have?</strong></p><p>Most companies already have pieces of this, and the words get mixed up. Here they are on one ladder, with the same kirana:</p><ul><li><p><strong>Glossary</strong> – what a word means: udhaar means pay at the end of the month.</p></li><li><p><strong>Taxonomy</strong> – what kind of thing it is: atta is a kind of flour.</p></li><li><p><strong>Data model</strong> – how one system stores it: the billing software’s tables for items, bills and customers.</p></li><li><p><strong>Semantic layer</strong> – one formula for one number: monthly sales is bills minus returns.</p></li><li><p><strong>Ontology</strong> – the things, links and rules across all of it: a family holds an udhaar account, a bill belongs to one family, and udhaar cannot cross the limit.</p></li><li><p><strong>Knowledge graph</strong> – the ontology filled in with real things: flat 302’s account and this month’s bills.</p></li></ul><p>Each step adds something. The ontology is the first step that says how the whole business fits together, across systems, with its rules.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4D12AQFJut85iuybcg" src="https://media.licdn.com/dms/image/v2/D4D12AQFJut85iuybcg/article-inline_image-shrink_1500_2232/B4DaKSkNBWKYAQ-/0/1797755294335?e=1799280000&amp;v=beta&amp;t=imTIR1zkNaFfLmgoFGlGuCPGj5x52kYRny7r8FFDBgo"><figcaption></figcaption></figure><p><strong>Why do I call it domain knowledge?</strong></p><blockquote><p><strong>A tool can store an ontology. It cannot write one for you.</strong></p></blockquote><p>Does “available” mean on the books or on the shelf? Has a UPI payment that timed out at the till failed? These are not software decisions. They are domain knowledge, and that knowledge sits with the people who run the business.</p><p>In one of my earlier blogs I had written – </p><p><strong>“If you understand the business language, you cross the language barrier.”</strong> </p><blockquote><p><strong>An ontology is how we hand that business language to a machine.</strong></p></blockquote><p><strong>Ontology is all about domain knowledge.</strong></p><p><strong>How this season works</strong></p><ul><li><p>First, why an ontology matters so much now that AI agents act on our data.</p></li><li><p>Then the full ontology of Store 014 – everything it sells, moves and gets paid for, on one page.</p></li><li><p>Then the problems from Season 1, in retail, logistics and payments, and how the ontology solves each one.</p></li></ul><p>So in summary – an ontology is the language of a business that a machine can use: what exists, how it connects and which rules must hold. Drawn out, it is a graph of things and links. The tools to store it are ready. The language itself has to come from people who know the domain.</p><p>In my next blog, I will look at the 2026 evidence on why an ontology matters for AI.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p><p>&nbsp;</p></div>
+</body>
+</html>
