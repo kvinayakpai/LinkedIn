@@ -1,6 +1,6 @@
 # Business and strategy
 
-78 pages, newest share first. [Back to index](../README.md)
+79 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -55,6 +55,8 @@
 - [What is 'AI washing' and why is it a problem?](https://www.bbc.com/news/articles/c9xx8122893o) – bbc.com
   - Keywords: washing, problem, documentaries, technology, tech
   - My note: So when someone say they are using AI, how true is it? how do we validate? Thanks for sharing Kiran Chandranna
+- [iot-analytics.com: what ceos talked about in q2 2024](https://iot-analytics.com/what-ceos-talked-about-in-q2-2024/) – iot-analytics.com
+  - My note: 6 key questions that CEOs should ask themselves based on the insights in this article: 1) AI integration: How can we leverage AI to enhance our existing products and services, and what new opportunities can we explore…
 - [Consider - World Class Finance](https://www.consider.biz/digital-transformation-automation-or-augmentation/) – consider.biz
   - Keywords: consider, automation, transformation, human, role
   - My note: ....... “The Doorman Fallacy is what happens when your strategy becomes synonymous with cost-saving and efficiency; first you define a hotel doorman’s role as ‘opening the door’, then you replace his role with an…
@@ -215,7 +217,7 @@
   - Keywords: bangalore, india, city, destination, infrastructure
   - My note: Interesting to see that cities like Coimbatore and stated like Tripura are seeing increased IT activities
 - [South Korea launches first Internet of Things network](https://www.bbc.com/news/technology-36710667) – bbc.com
-  - Keywords: christmas, play, network, south, korea
+  - Keywords: play, christmas, network, south, korea
   - My note: IoT is here
 - [Tech in Asia - Connecting Asia's startup ecosystem](https://www.techinasia.com/flutura-indian-iot-startup-beating-ge) – techinasia.com
   - Keywords: asia, tech, connecting, startup, ecosystem

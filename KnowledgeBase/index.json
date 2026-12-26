@@ -98,10 +98,10 @@
   "site": "deshgujarat.com",
   "topic": "Other",
   "keywords": [
-   "gujarat",
    "distribution",
-   "stock",
    "ration",
+   "gujarat",
+   "stock",
    "modi"
   ],
   "unread": "",
@@ -1889,11 +1889,17 @@
  },
  {
   "url": "https://www.theregister.com/software/2025/01/20/aws-all-in-on-iceberg-until-customers-say-otherwise/1423609",
-  "title": "theregister.com: software 2025 01 20 aws all in on iceberg until customers say otherwise 1423609",
+  "title": "AWS all in on Iceberg until customers say otherwise",
   "site": "theregister.com",
   "topic": "Cloud, software and architecture",
-  "keywords": [],
-  "unread": "site does not allow automated reading",
+  "keywords": [
+   "iceberg",
+   "aws",
+   "data",
+   "ago",
+   "analytics"
+  ],
+  "unread": "",
   "last_shared": "2025-01-21"
  },
  {
@@ -1957,9 +1963,9 @@
   "topic": "AI agents",
   "keywords": [
    "agents",
-   "agent",
    "map",
    "landscape",
+   "december",
    "agentic"
   ],
   "unread": "",
@@ -2223,11 +2229,17 @@
  },
  {
   "url": "https://www.theregister.com/on-prem/2024/07/25/generative-ai-is-helping-ibms-mainframes-to-grow/1388009",
-  "title": "theregister.com: on prem 2024 07 25 generative ai is helping ibms mainframes to grow 1388009",
+  "title": "Generative AI is helping IBM’s mainframes to grow",
   "site": "theregister.com",
   "topic": "Generative AI and LLMs",
-  "keywords": [],
-  "unread": "site does not allow automated reading",
+  "keywords": [
+   "ibm",
+   "ago",
+   "days",
+   "revenue",
+   "percent"
+  ],
+  "unread": "",
   "last_shared": "2024-07-25"
  },
  {
@@ -2336,17 +2348,11 @@
  },
  {
   "url": "https://iot-analytics.com/what-ceos-talked-about-in-q2-2024/",
-  "title": "What CEOs talked about in Q2 2024: AI, data centers, and up-and-coming LLMs",
+  "title": "iot-analytics.com: what ceos talked about in q2 2024",
   "site": "iot-analytics.com",
-  "topic": "Generative AI and LLMs",
-  "keywords": [
-   "data",
-   "islands",
-   "calls",
-   "republic",
-   "iot"
-  ],
-  "unread": "",
+  "topic": "Business and strategy",
+  "keywords": [],
+  "unread": "could not be read (RemoteDisconnected)",
   "last_shared": "2024-06-30"
  },
  {
@@ -2617,14 +2623,11 @@
  },
  {
   "url": "https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3",
-  "title": "PrestoCon Day 2024",
+  "title": "web.cvent.com: event e4603a8d 4318 458f ae74 2b8afb85907c",
   "site": "web.cvent.com",
-  "topic": "Other",
-  "keywords": [
-   "prestocon",
-   "day"
-  ],
-  "unread": "",
+  "topic": "Data engineering and platforms",
+  "keywords": [],
+  "unread": "could not be read (HTTPError)",
   "last_shared": "2024-05-19"
  },
  {
@@ -4139,7 +4142,7 @@
   "site": "okt.to",
   "topic": "Business and strategy",
   "keywords": [],
-  "unread": "could not be read (TimeoutError)",
+  "unread": "too little readable text",
   "last_shared": "2020-11-27"
  },
  {
@@ -4553,7 +4556,7 @@
   "site": "okt.to",
   "topic": "Business and strategy",
   "keywords": [],
-  "unread": "could not be read (URLError)",
+  "unread": "too little readable text",
   "last_shared": "2020-05-07"
  },
  {
@@ -4792,7 +4795,7 @@
   "site": "okt.to",
   "topic": "Careers, learning and leadership",
   "keywords": [],
-  "unread": "could not be read (URLError)",
+  "unread": "too little readable text",
   "last_shared": "2020-01-09"
  },
  {
@@ -4828,7 +4831,7 @@
   "site": "okt.to",
   "topic": "Careers, learning and leadership",
   "keywords": [],
-  "unread": "could not be read (URLError)",
+  "unread": "too little readable text",
   "last_shared": "2020-01-09"
  },
  {
@@ -5885,11 +5888,17 @@
  },
  {
   "url": "https://www.theregister.com/on-prem/2017/10/09/cisco-sells-data-virtualization-unit-to-tibco/1478108",
-  "title": "theregister.com: on prem 2017 10 09 cisco sells data virtualization unit to tibco 1478108",
+  "title": "Cisco sells data virtualization unit to Tibco",
   "site": "theregister.com",
-  "topic": "Other",
-  "keywords": [],
-  "unread": "site does not allow automated reading",
+  "topic": "Cloud, software and architecture",
+  "keywords": [
+   "ago",
+   "days",
+   "data",
+   "cisco",
+   "tibco"
+  ],
+  "unread": "",
   "last_shared": "2017-10-12"
  },
  {
@@ -6682,39 +6691,27 @@
    "orignal",
    "vortex",
    "community",
-   "purple"
+   "mode"
   ],
   "unread": "",
   "last_shared": "2016-09-10"
  },
  {
   "url": "https://www.amazon.in/dp/8126562811",
-  "title": "Buy Big Data in Practice : How 45 Successful Companies Used Big Data Analytics to Deliver Extraordinary Results Book Online at Low Prices in India | Big Data in Practice : How 45 Successful Companies Used Big Data Analytics to Deliver Extraordinary Results Reviews & Ratings - Amazon.in",
+  "title": "amazon.in: dp 8126562811",
   "site": "amazon.in",
   "topic": "Data engineering and platforms",
-  "keywords": [
-   "report",
-   "data",
-   "big",
-   "feedback",
-   "review"
-  ],
-  "unread": "",
+  "keywords": [],
+  "unread": "could not be read (HTTPError)",
   "last_shared": "2016-09-10"
  },
  {
   "url": "https://www.amazon.in/dp/1454908270",
-  "title": "Buy The Human Face of Big Data Book Online at Low Prices in India | The Human Face of Big Data Reviews & Ratings - Amazon.in",
+  "title": "amazon.in: dp 1454908270",
   "site": "amazon.in",
   "topic": "Data engineering and platforms",
-  "keywords": [
-   "book",
-   "amazon",
-   "report",
-   "brief",
-   "visible"
-  ],
-  "unread": "",
+  "keywords": [],
+  "unread": "could not be read (HTTPError)",
   "last_shared": "2016-09-10"
  },
  {
@@ -6912,8 +6909,8 @@
   "site": "bbc.com",
   "topic": "Business and strategy",
   "keywords": [
-   "christmas",
    "play",
+   "christmas",
    "network",
    "south",
    "korea"
