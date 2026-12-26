@@ -18,10 +18,10 @@ Notes:
 ## Checking links
 
 `tools/check_links.py` checks every distinct URL and writes `Links/data/link_status.csv`
-with a status for each: `ok`, `redirect`, `blocked` (401/403/429, which often means the site blocks bots, not that the page is gone), `broken` (other HTTP errors such as 404 or 410), or `error` (no connection). Run it on a machine with internet access:
+with a status for each: `ok`, `redirect`, `blocked` (401/403/429, which often means the site blocks bots, not that the page is gone), `broken` (other HTTP errors such as 404 or 410), or `error` (no connection). For `lnkd.in` links it reads the destination from LinkedIn's warning page, records it in `lnkd_destination` and reports the status of that destination; `unverified` means no destination could be read. Run it on a machine with internet access:
 
     python3 tools/check_links.py --write-clean
 
 `--write-clean` also writes `Links/data/unique_links_working.csv`, which leaves out broken and errored links. The original `unique_links.csv` is not changed, so nothing is lost.
 
-Status has not been recorded yet: the check could not run from the environment this list was built in, because outbound requests to these sites were blocked.
+The "Check links" workflow on GitHub Actions runs this and commits the results.
