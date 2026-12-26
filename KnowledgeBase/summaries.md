@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 26 of 555 pages.
+Progress: 40 of 555 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -81,3 +81,45 @@ NVIDIA's NemoClaw adds its models and a sandboxed runtime to OpenClaw with a sin
 
 ## [Project Sid: many-agent simulations](https://arxiv.org/abs/2411.00114)
 This 2024 paper studies societies of 10 to more than 1,000 AI agents in Minecraft. The authors report that agents took on specialised roles, followed and changed rules, and passed on cultural practices, and they call the results preliminary.
+
+## [OpenClaw history](https://www.taskade.com/blog/moltbook-clawdbot-openclaw-history)
+Taskade traces OpenClaw from its launch as Clawdbot through two renamings to its move under a foundation, along with the rise of Moltbook and a run of security problems. Taskade sells a competing agent platform, so read its framing with care; only the first part of this long page was read.
+
+## [Moltbook flaw exposed AI chats and keys](https://securitybrief.news/story/moltbook-vibe-coded-flaw-exposed-ai-chats-keys)
+Wiz researchers found Moltbook's database open to anyone, exposing private agent chats, email addresses and a large number of access keys. The flaw was fixed after they reported it, and the case became a warning about shipping AI-written code without security review.
+
+## [Project Sid: full paper](https://arxiv.org/html/2411.00114v1)
+The full text of Project Sid describes an agent design whose parts run in parallel but are coordinated so that words and actions match. In Minecraft, agents formed relationships, took on roles, followed voted rules and spread ideas. The authors note limits in vision, spatial reasoning and truly new social invention.
+
+## [Fundamental Research Labs: research](https://fundamentalresearchlabs.com/research)
+This company builds AI tools for investment professionals, centred on its Shortcut product. The page presents its work on forecasting company events and earnings, and a benchmark for agents doing investment research; the results are the company's own claims.
+
+## [Project Sid repository](https://github.com/altera-al/project-sid)
+This repository holds the Project Sid technical report on societies of AI agents simulated in Minecraft, with a link to the arXiv paper and citation details.
+
+## [Nvidia's version of OpenClaw and security](https://techcrunch.com/2026/03/16/nvidias-version-of-openclaw-could-solve-its-biggest-problem-security/)
+TechCrunch reports on NemoClaw, Nvidia's enterprise platform built on OpenClaw with added security and privacy controls. Nvidia describes it as an early version, and the article places it in a wider race to offer companies governed agent platforms.
+
+## [OpenClaw on Wikipedia](https://en.wikipedia.org/wiki/OpenClaw)
+The article covers OpenClaw, a free agent created by Peter Steinberger and used mainly through messaging apps. It records the project's renamings, its quick spread and its handover to a foundation, and sets out security concerns arising from the broad access the agent needs.
+
+## [NVIDIA investor release on NemoClaw](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-NemoClaw-for-the-OpenClaw-Community/default.aspx)
+The investor-relations copy of NVIDIA's NemoClaw announcement: a one-command stack that adds a sandbox and privacy guardrails to OpenClaw, running local or cloud models. It carries the usual caution that features and timing may change.
+
+## [Did Moltbook need humans after all?](https://www.dailywire.com/news/did-ai-social-network-moltbook-need-humans-after-all)
+Daily Wire reports that a security researcher registered a huge number of Moltbook accounts and found the site could not tell agents from people running scripts. That casts doubt on how much of the viral activity was really AI, and the outlet says it could not verify the more dramatic claims.
+
+## [On recursive self-improvement, part I](https://www.hyperdimensional.co/p/on-recursive-self-improvement-part)
+Dean Ball argues that AI labs are already automating much of their own research and engineering and that this will speed up. He weighs slowing returns from scale against fast gains in algorithms, and says the change is serious enough to warrant targeted policy.
+
+## [On recursive self-improvement, part II](https://www.hyperdimensional.co/p/on-recursive-self-improvement-part-d9b?r=521&triedRedirect=true)
+Ball proposes independent private bodies that would check whether AI labs live up to their own safety claims, somewhat like financial auditors. He acknowledges risks of industry capture, barriers to newcomers and box-ticking.
+
+## [Dremio report on data unification and AI readiness](https://hello.dremio.com/wp-the-state-of-data-unification-ai-readiness-and-governance-in-2025-reg.html)
+A sign-up page for Dremio's 2025 survey of 101 data leaders. It says most plan to prioritise bringing their data together and see owning their metadata as important for governance; the full report sits behind registration.
+
+## [Confucius Code Agent](https://www.marktechpost.com/2026/01/09/meta-and-harvard-researchers-introduce-the-confucius-code-agent-cca-a-software-engineering-agent-that-can-operate-at-large-scale-codebases/)
+Meta and Harvard researchers released an open-source coding agent for large codebases, with condensed memory, reusable notes and a meta agent that tunes it. Their results suggest the scaffolding around a model can matter as much as the model itself.
+
+## [Instructed Retriever](https://www.databricks.com/blog/instructed-retriever-unlocking-system-level-reasoning-search-agents)
+Databricks describes a search design that carries the user's instructions and the data's structure into every retrieval step, so conditions such as recency or exclusions are not lost. It reports clear gains over standard retrieval in its own tests.
