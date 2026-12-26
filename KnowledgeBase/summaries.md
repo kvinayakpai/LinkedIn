@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 40 of 555 pages.
+Progress: 58 of 555 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -123,3 +123,57 @@ Meta and Harvard researchers released an open-source coding agent for large code
 
 ## [Instructed Retriever](https://www.databricks.com/blog/instructed-retriever-unlocking-system-level-reasoning-search-agents)
 Databricks describes a search design that carries the user's instructions and the data's structure into every retrieval step, so conditions such as recency or exclusions are not lost. It reports clear gains over standard retrieval in its own tests.
+
+## [Survey of memory for AI agents](https://arxiv.org/abs/2512.13564)
+This paper surveys how agents built on large models remember things, a field it finds fragmented in its terms and testing. It organises the work by the form memory takes, what it is for and how it changes over time, and points to open directions including trustworthiness.
+
+## [Stack Overflow Developer Survey 2025](https://survey.stackoverflow.co/2025/)
+The survey of more than 49,000 developers finds AI tool use still rising while trust and enthusiasm have fallen. The main complaint is output that is nearly right and then needs debugging, and most respondents do not yet use AI agents.
+
+## [The exploited labor behind AI](https://www.noemamag.com/the-exploited-labor-behind-artificial-intelligence/)
+Adrienne Williams, Milagros Miceli and Timnit Gebru argue that much of what is called AI rests on poorly paid human workers, from data labellers to moderators and warehouse staff. They want AI ethics to put labour conditions and worker organising at its centre.
+
+## [Denodo resource library](https://www.denodo.com/en/resources)
+A vendor library of reports, webinars, podcasts, demos and customer stories on logical data management and data virtualisation, filterable by topic and industry.
+
+## [Introducing ambient agents](https://www.langchain.com/blog/introducing-ambient-agents)
+LangChain proposes agents that react to events in the background instead of waiting for a chat prompt. They involve people by notifying, asking or seeking approval, and the post presents LangChain's own tools and an email assistant as examples.
+
+## [Wikipedia, humans and bots](https://www.ibm.com/think/news/wikimedia-humans-and-bots)
+IBM describes the strain that automated scraping puts on Wikipedia, which relies on human editors and donations. Wikimedia offers paid access for large users, wants AI companies to give credit and aims to keep people central to the content.
+
+## [A small number of samples can poison language models](https://www.anthropic.com/research/small-samples-poison?trk=feed_main-feed-card_reshare_feed-article-content)
+Anthropic, the UK AI Security Institute and the Alan Turing Institute found that about 250 malicious documents could plant a backdoor in models of the sizes tested, however much other training data there was. The test behaviour was harmless, and it is unclear whether this holds for larger models.
+
+## [Detecting and countering misuse of AI, August 2025](https://www.anthropic.com/news/detecting-countering-misuse-aug-2025?mkt_tok=Mjk4LVJTRS02NTAAAAGc3P5xlTWzWCE2Aluq3XNZAde655pU0jccyA5hPvLPD-aFBxejnBDIdmM5J3wmx0yh77Paz04WgQv68RJ35f2ahHIVRWvsej2GknYMu6xVB_FGG7ScjbM)
+Anthropic's threat report describes criminals using Claude to carry out parts of cyber attacks and extortion, to help North Korean workers obtain remote jobs, and to build ransomware they sold. The company says it banned the accounts and strengthened detection.
+
+## [TIME100 AI: Mitesh Khapra](https://time.com/collections/time100-ai-2025/7305866/mitesh-khapra/)
+TIME profiles the IIT Madras researcher whose AI4Bharat lab gathers data for India's official languages. Its open datasets and models support many Indian voice products and government uses.
+
+## [TIME100 AI: Navrina Singh](https://time.com/collections/time100-ai-2025/7305855/navrina-singh/)
+TIME profiles the founder of Credo AI, a platform that helps companies find compliance, security and bias problems in their AI. She argues that good governance is needed for AI to scale.
+
+## [TIME100 AI: Priya Donti](https://time.com/collections/time100-ai-2025/7305884/priya-donti/)
+TIME profiles an MIT professor who applies machine learning to running power grids with more renewable energy. She also co-founded Climate Change AI and urges faster use of methods that already exist.
+
+## [TIME100 AI: Abhishek Singh](https://time.com/collections/time100-ai-2025/7305885/abhishek-singh/)
+TIME profiles the civil servant leading the IndiaAI Mission, which supports computing access and applications in areas such as farming and health, including voice services for people who are offline.
+
+## [How onsemi used its data for AI](https://www.cio.com/article/4030594/how-onsemi-leveraged-their-data-to-successfully-redefine-ai.html)
+This piece, sponsored by LTIMindtree, describes onsemi's AI work, including an engineering support assistant whose accuracy improved once data quality and review improved. Results are reported by the sponsor.
+
+## [L&T and the ITER cryostat](https://www.larsentoubro.com/corporate/iter-cryostat)
+L&T's page on manufacturing and installing the cryostat, the large vacuum chamber of the ITER fusion reactor in France, for which India's ITER agency chose the company.
+
+## [AI and the flattening org chart](https://fortune.com/2025/08/07/ai-corporate-org-chart-workplace-agents-flattening/)
+Fortune reports that companies are removing management layers and merging functions as AI agents take on routine work. Experts disagree on what becomes of middle managers, while senior leaders look less exposed.
+
+## [LTM BlueVerse](https://www.ltm.com/services/blueverse)
+LTM's page for its enterprise AI offering, covering agent-building tools, ready-made agents and advisory services, with security and governance built in. It is a company description of its own product.
+
+## [Credly badge: watsonx.data Technical Sales Intermediate](https://www.credly.com/badges/63fd1f26-006c-4881-bf6a-a782ed345573/linked_in?t=t4h0h4)
+An IBM badge issued to me for working knowledge of watsonx.data and the ability to explain and demonstrate it to clients. The page marks it as expired.
+
+## [Credly badge: watsonx Agentic AI Bootcamp, Level 2](https://www.credly.com/badges/b9c8b78d-4677-46ba-bbdc-42e6220db41b/linked_in?t=sxogwk)
+An IBM badge issued to me for advancing my knowledge of watsonx Agentic AI and building and deploying a prototype for an enterprise use case.
