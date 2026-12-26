@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 77 of 555 pages.
+Progress: 76 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -195,9 +195,6 @@ The author argues that the catalog is the hardest part of a lakehouse to keep po
 
 ## [Tracing the thoughts of a language model](https://www.anthropic.com/research/tracing-thoughts-language-model)
 Anthropic's interpretability work looks inside Claude and finds shared concepts across languages, planning ahead in rhymes, and explanations that do not always match what the model actually did. The authors say the method captures only part of the computation.
-
-## det.life: this address has changed (`https://det.life/`)
-When read in December 2026, this address showed a review site for crypto casinos, which is unlikely to be what I shared. Treat the link as dead and do not rely on it.
 
 ## [Ray](https://www.ray.io/)
 The home page of Ray, an open-source Python framework for scaling AI and machine learning workloads, with a managed version offered by Anyscale.

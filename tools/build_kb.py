@@ -161,6 +161,10 @@ def without_tracking(url):
     return urllib.parse.urlunsplit(p._replace(query=urllib.parse.urlencode(q)))
 
 
+# Addresses left out because they no longer show what was shared.
+EXCLUDE_HOSTS = {"det.life"}
+
+
 def rows(path):
     with open(path, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
@@ -181,6 +185,9 @@ def main():
         working += 1
         final = r["final_url_or_error"] if r["status"] == "redirect" else (r["lnkd_destination"] or r["url"])
         final = without_tracking(final)
+        if urllib.parse.urlsplit(final).netloc.removeprefix("www.") in EXCLUDE_HOSTS:
+            working -= 1
+            continue
         it = items.setdefault(final, {"url": final, "shares": []})
         it["shares"] += shared[r["url"]]
 
