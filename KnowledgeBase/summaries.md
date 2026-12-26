@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 167 of 554 pages.
+Progress: 184 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -504,3 +504,54 @@ A beginner learning path on cloud models, benefits and service types for the AZ-
 
 ## [Scoro home page](https://www.scoro.com/)
 The home page of software for services firms that combines projects, resourcing, time tracking, billing and reporting.
+
+## [12 financial KPIs to track](https://www.accountingdepartment.com/blog/12-key-performance-indicators-you-should-be-tracking)
+Bill Gerber lists cash flow, liquidity, turnover, budget and customer measures, and warns that poorly chosen indicators mislead.
+
+## [Google's ALBERT model](https://www.infoq.com/news/2020/01/google-albert-ai-nlp/)
+InfoQ reports on a much smaller version of BERT that Google open-sourced, with only a slight loss of accuracy in the base model.
+
+## [The future of MongoDB](https://www.techtarget.com/news/Future-of-MongoDB-could-be-brighter-than-other-NoSQL-engines/845153/)
+An opinion that NoSQL hype has faded and competition is strong, but MongoDB can still lead if it keeps innovating.
+
+## [AWS data lakes and warehouses](https://www.techtarget.com/news/AWS-data-lake-and-data-warehouse-options-for-the-cloud/865036/)
+A 2019 article saying the two complement each other, and comparing S3, Redshift, Athena, Glue and Lake Formation.
+
+## [IANA root zone database](http://www.iana.org/domains/root/db)
+The official list of top-level internet domains, with each one's type, status and manager.
+
+## [TechTarget home page](https://www.techtarget.com/)
+The home page of an enterprise IT news site, with current articles on AI, security, data and infrastructure.
+
+## [Qlik Talend Cloud](https://www.qlik.com/us/di/products/qlik-talend-cloud?type=productspage)
+Qlik's product page for its data integration, quality and governance platform.
+
+## [eFinancialCareers news](https://www.efinancialcareers.com:443/news)
+The news page of a finance careers site, with articles on banking, technology roles and pay.
+
+## [Graphcore chips on Azure](https://www.graphcore.ai/posts/microsoft-and-graphcore-collaborate-to-accelerate-artificial-intelligence)
+Graphcore announces a preview of its AI processors on Microsoft Azure. The speed figures are the company's own.
+
+## [Preparing for Azure Solutions Architect](https://learn.microsoft.com/en-us/archive/technet-wiki/53173.learning-azure-solutions-architect-expert)
+An archived wiki post listing the exams and study resources for the certification at that time.
+
+## [Data Science at the Command Line](https://datascienceatthecommandline.com/index.html)
+The site for Jeroen Janssens' book on using command-line tools to get, clean, explore and model data.
+
+## [LandingAI home page](https://landing.ai/)
+A company page offering tools that turn documents into structured data, traceable to the source page.
+
+## [Metamaven home page](https://www.metamaven.com/)
+An organisation saying it funds AI safety, independent research, alternative education and community resilience.
+
+## [A plastic chip that detects odour](https://spectrum.ieee.org/flexible-plastic-armpit-sniffer-chips-will-be-powered-by-machine-learning)
+IEEE Spectrum describes a research project to build a cheap flexible chip with a very simple machine-learning classifier.
+
+## [AWSome Day Online](https://aws.amazon.com/events/awsome-day/awsome-day-online/)
+An AWS page for a free introductory cloud training event.
+
+## [Cloudera and Hortonworks merger](https://www.cnbc.com/2018/10/03/cloudera-and-hortonworks-announce-all-stock-merger.html)
+CNBC reports the two Hadoop companies agreeing an all-stock merger in 2018.
+
+## [A Titanic notebook on Kaggle](https://www.kaggle.com/code/hariselvarajan/titanic-datascience-myfirst-using-one-hot-encoding)
+A notebook applying one-hot encoding to the Titanic practice dataset. Based on the title and page details only.
