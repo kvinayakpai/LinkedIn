@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 92 of 554 pages.
+Progress: 111 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -279,3 +279,60 @@ Starburst's chief describes an open lakehouse built on the Trino query engine an
 
 ## [Automation or augmentation?](https://www.consider.biz/digital-transformation-automation-or-augmentation/)
 The article advises mapping processes first and then deciding what people and machines should each do. It warns that cutting a role to its most visible task can destroy hidden value.
+
+## [IBM Think 2024 keynote: The future of AI is open](https://www.ibm.com/think/videos/think-keynotes/future-of-ai)
+A video page for Darío Gil's talk, which argues that cost, trust, energy and data security concerns in enterprise AI are best met through an open community and a clear business strategy.
+
+## [Apache XTable](https://xtable.apache.org/)
+An incubating Apache project that translates table metadata between Hudi, Iceberg and Delta Lake, so one set of data can be read in several formats. Some table features are not yet supported.
+
+## [IBM Think 2024 opening highlights](https://siliconangle.com/2024/05/21/ibm-ceo-arvind-krishna-kicks-off-ibm-think-2024-highlights/)
+SiliconANGLE reports Arvind Krishna's keynote, which named skills, data complexity and trust as barriers to AI adoption and announced open Granite models, assistants and partnerships.
+
+## [PrestoCon Day 2024 event page](https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3)
+An old listing for a 2024 virtual event. The page now says it no longer exists, so there is no agenda to summarise.
+
+## [Populating data lakehouses with DataStage](https://community.ibm.com/community/user/blogs/caroline-garay/2024/04/17/populate-data-lakehouses-easier-than-ever-with-dat)
+An IBM Community post announcing that DataStage can load data into Iceberg and Delta Lake tables, presented as a way to get dependable data for AI.
+
+## [LTIMindtree and IBM generative AI centre](https://newsroom.ibm.com/2024-05-07-LTIMindtree-and-IBM-Collaborate-on-watsonx-Center-of-Excellence-for-Generative-AI)
+The two companies announced a joint centre in India in May 2024, covering AI governance, data warehouse modernisation and application modernisation on watsonx.
+
+## [Building IBM watsonx](https://stackoverflow.blog/2023/12/06/behind-the-scenes-building-ibm-watsonx-an-ai-and-data-platform/)
+A sponsored article by IBM on how it built watsonx: its parts for models, data and governance, its use of open-source tools, and its own models and inference server.
+
+## [Agents 101 guide](https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/resources/agents_101_guide.md)
+An introduction to AI agents built on language models, covering their core, memory, tools and planning, multi-agent setups and ways to evaluate them.
+
+## [Credly badge: IBM watsonx.data Technical Essentials](https://www.credly.com/badges/df81c691-e3bd-43a1-8913-a3ed2e0117b7/linked_in?t=sc8imu)
+An IBM badge issued to me for understanding data's role in AI, the lakehouse approach and what watsonx.data offers.
+
+## [IBM Champion spotlight: Venugopal Potlacheruvu](https://community.ibm.com/community/user/blogs/namitha-k/2024/03/20/ibm-champion-spotlightpotlacheruvu-venugopal)
+A short community profile of an LTIMindtree engineer and IBM Champion, covering his favourite products, his wish to help others and a few personal preferences.
+
+## [Arvind Krishna on working with AI](https://fortune.com/2023/04/20/ibm-ceo-work-ai-artificial-intelligence-careers-tech-arvind-krishna/?_gl=1%2Adkwtt0%2A_ga%2AZ2FtX09Dc2pvLWh3ZnAzSEVfZ1QyN3dRdndtaWFVUTU0Q0dSMnBNbnhiZzlhSnpuNVlHM0ltUjRuS0RZT2ZUSg..%2A_ga_T498R2CHRG%2AMTcxMTA3MzIyMS4xLjEuMTcxMTA3MzIyMS4wLjAuMA..)
+In this 2023 opinion piece IBM's chief argues that most employees will need to work alongside AI, gives examples from IBM and clients, and stresses trust and the removal of bias.
+
+## [IBM's stock high and AI replacing roles](https://fortune.com/2024/03/20/ibm-stock-high-ceo-replacing-workers-ai/)
+Fortune reports IBM's share price near a record while its chief openly expects AI to replace many back-office jobs, with analysts unsure how much of the AI revenue is new.
+
+## [Sam Altman on AI and marketing work](https://www.marketingaiinstitute.com/blog/sam-altman-ai-agi-marketing)
+The article reports Altman predicting that AI will take over most marketing work now done by agencies and creatives. The author argues disruption has already begun.
+
+## [AI Stories for the GRAMMY Awards](https://newsroom.ibm.com/2024-01-25-IBM-Unveils-AI-Stories-with-watsonx-to-Enhance-the-Digital-Fan-Experience-for-66th-Annual-GRAMMY-Awards-R)
+IBM's release on a watsonx-based tool that helps the Recording Academy's editors produce content about nominees at scale.
+
+## [Sevilla FC's Scout Advisor](https://newsroom.ibm.com/2024-01-23-Sevilla-FC-Transforms-the-Player-Recruitment-Process-with-the-Power-of-IBM-watsonx-Generative-AI)
+IBM and Sevilla FC describe a tool that lets scouts search in plain language across player statistics and many written scouting reports.
+
+## [Velox research paper](https://research.facebook.com/publications/velox-metas-unified-execution-engine/)
+Meta's paper listing for Velox, a shared C++ library of data processing components meant to be reused across query engines and other data systems.
+
+## [Velox: Meta's open-source execution engine](https://engineering.fb.com/2023/03/09/open-source/velox-open-source-execution-engine/)
+Meta's engineering post explains how Velox consolidates the heavy parts of query engines into one library, is being built into Presto and Spark, and sped up workloads in Meta's tests.
+
+## [Emerging architectures for modern data infrastructure](https://a16z.com/emerging-architectures-for-modern-data-infrastructure/)
+The a16z authors update their reference designs for analytics, multimodal processing and machine learning, finding the core systems stable and the supporting tools multiplying.
+
+## [IBM to acquire StreamSets and webMethods](https://newsroom.ibm.com/2023-12-18-IBM-to-Acquire-StreamSets-and-webMethods-Platforms-from-Software-AG)
+IBM announced in December 2023 that it would buy these two integration platforms from Software AG for €2.13 billion to strengthen its AI and hybrid cloud offerings.
