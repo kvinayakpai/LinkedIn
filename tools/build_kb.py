@@ -154,6 +154,13 @@ def keywords(title, text):
     return [w for w, n in collections.Counter(words).most_common(5) if n > 1]
 
 
+def without_tracking(url):
+    p = urllib.parse.urlsplit(url)
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+         if not (k.startswith("utm_") or k in ("si", "feature", "fbclid", "gclid"))]
+    return urllib.parse.urlunsplit(p._replace(query=urllib.parse.urlencode(q)))
+
+
 def rows(path):
     with open(path, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
@@ -173,6 +180,7 @@ def main():
             continue
         working += 1
         final = r["final_url_or_error"] if r["status"] == "redirect" else (r["lnkd_destination"] or r["url"])
+        final = without_tracking(final)
         it = items.setdefault(final, {"url": final, "shares": []})
         it["shares"] += shared[r["url"]]
 
@@ -205,7 +213,7 @@ def main():
     videos = sum(x["unread"] == VIDEO_ONLY for x in all_items)
     lines = ["# Knowledge base", "",
              f"Built from {working} working links, which lead to {len(all_items)} different pages. "
-             f"The content of {read_count} pages was read to get titles, keywords and topics; the other "
+             f"The content of {read_count} pages was read to get titles, keywords and topics. "
              f"For {videos} videos only the title and channel were read, and the other "
              f"{len(all_items) - read_count - videos} pages are listed from their address or title and my note.",
              "", "Topics are assigned automatically by keyword, so some entries may be misfiled. Article text is not copied here.",
