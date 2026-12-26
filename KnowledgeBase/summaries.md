@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 76 of 554 pages.
+Progress: 92 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -231,3 +231,51 @@ Researchers in Osaka used brain scans with an image generator to reconstruct wha
 
 ## [Credly badge: IBM watsonx.ai Technical Essentials](https://www.credly.com/badges/4575ab2d-1f10-4224-8e83-c41906871b39/linked_in?t=slcnh8)
 An IBM badge issued to me for understanding the watsonx platform and its components, the basics of generative AI and how to write prompts.
+
+## [watsonx.data adds dbt, Airflow and VS Code support](https://www.ibm.com/new/announcements/watsonx-data-introduces-support-for-a-suite-of-modern-data-tools)
+IBM announces that data teams can build pipelines on watsonx.data with familiar tools: dbt for transformations in SQL, Airflow for scheduling and VS Code for development.
+
+## [Claude's constitution](https://www.anthropic.com/news/claudes-constitution)
+Anthropic explains its approach of giving Claude written principles, which the model uses to critique and improve its own answers instead of relying only on human ratings. The page notes that a newer constitution was published in January 2026.
+
+## [Databricks vs Snowflake is not zero-sum](https://siliconangle.com/2024/07/27/databricks-vs-snowflake-not-zero-sum-game/)
+The article finds that many customers run both platforms, with Snowflake seen as the safer choice on governance and Databricks as stronger for AI. It points to governance catalogs as the new point of competition.
+
+## [watsonx.data price performance announcement](https://www.ibm.com/new/announcements/delivering-superior-price-performance-and-enhanced-data-management-for-ai-with-ibm-watsonx-data)
+IBM's May 2024 announcement claims better price performance for its query engine based on its own tests, and previews wider data integrations, a semantic layer, a data product hub and vector database support.
+
+## [Data broker shares Germans' location data](https://therecord.media/germany-geolocation-us-data-broker)
+The Record reports that a journalist obtained billions of phone location points as a free sample from a data broker. Reporters could trace the movements of security and military staff, showing how easily such data is sold.
+
+## [Internet of Agents](https://arxiv.org/abs/2407.07061v2)
+This paper proposes a way for agents from different sources to find each other, form teams and collaborate through something like instant messaging. The authors report better results than earlier methods.
+
+## [A brief history of the modern data stack](https://www.dataengineeringweekly.com/p/a-brief-history-of-modern-data-stack)
+The author traces how cloud warehouses and many specialised tools grew into the modern data stack, then lost favour through cost and poor integration. He proposes a successor built on open standards and efficiency.
+
+## [What CEOs talked about, Q2 2024](https://iot-analytics.com/what-ceos-talked-about-in-q2-2024/)
+IoT Analytics finds AI and data centres rising sharply in earnings calls, while worries about the economy and mentions of sustainability declined.
+
+## [AI data infrastructure](https://www.felicis.com/blog/ai-data-infrastructure)
+Felicis argues that the data layer is the next big infrastructure opportunity for generative AI, mapping the flow from sources through storage to training and use.
+
+## [OpenAI acquires Rockset: SingleStore's view](https://www.singlestore.com/blog/openai-acquires-rockset/)
+SingleStore, a database vendor, reads the deal as a sign that AI needs better access to company data, and argues that a real-time SQL database suits this better than a vector store alone.
+
+## [Delta Lake 3.0](https://www.databricks.com/blog/announcing-delta-lake-30-new-universal-format-and-liquid-clustering)
+Databricks announces a preview that lets Iceberg and Hudi tools read Delta tables, simplifies building connectors and introduces liquid clustering in place of fixed partitions.
+
+## [Liquid clustering documentation](https://docs.databricks.com/aws/en/tables/clustering)
+Databricks documentation on a way of laying out table data that replaces partitioning and can change keys without rewriting existing data, with guidance on choosing keys and its limits.
+
+## [Mapping the mind of a language model](https://www.anthropic.com/research/mapping-mind-language-model)
+Anthropic reports finding millions of concepts represented inside a Claude model, and shows that turning them up or down changes behaviour. The researchers call the work an early step towards safety.
+
+## [Delta Lake UniForm generally available](https://www.databricks.com/blog/delta-lake-universal-format-uniform-iceberg-compatibility-now-ga)
+Databricks says one copy of data can now be read as Delta or Iceberg, with no duplication. Its performance comparisons are the company's own.
+
+## [What is the Icehouse?](https://www.starburst.io/blog/what-is-the-icehouse/)
+Starburst's chief describes an open lakehouse built on the Trino query engine and Apache Iceberg tables, offered as an escape from proprietary warehouses, with Starburst's service as one option.
+
+## [Automation or augmentation?](https://www.consider.biz/digital-transformation-automation-or-augmentation/)
+The article advises mapping processes first and then deciding what people and machines should each do. It warns that cutting a role to its most visible task can destroy hidden value.
