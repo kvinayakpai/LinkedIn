@@ -37,7 +37,7 @@ TOPICS = {
     "Careers, learning and leadership": r"careers?|jobs?|skills?|leader\w*|learning path|hiring|talent|workplace|team\w*|manager|habits?|mindset|courses?",
 }
 PATTERNS = {k: re.compile(r"\b(?:%s)\b" % v, re.I) for k, v in TOPICS.items()}
-STOP = set("""a about above after again all also am an and any are as at be because been before being below between both but by can could did do does doing down during each even few for from further get had has have having he her here hers him his how however i if in into is it its just like make many may me more most much must my new no nor not now of off on once one only or other our ours out over own same she should so some such than that the their them then there these they this those through to too two under until up us use used using very was way we well were what when where which while who whom why will with would you your one three first year years time people work need needs things thing want see know says said read share sign subscribe cookies cookie privacy policy email free article content page click video watch based help helps different really going take makes made still back around every another within without across may might""".split())
+STOP = set("""youtube reply a about above after again all also am an and any are as at be because been before being below between both but by can could did do does doing down during each even few for from further get had has have having he her here hers him his how however i if in into is it its just like make many may me more most much must my new no nor not now of off on once one only or other our ours out over own same she should so some such than that the their them then there these they this those through to too two under until up us use used using very was way we well were what when where which while who whom why will with would you your one three first year years time people work need needs things thing want see know says said read share sign subscribe cookies cookie privacy policy email free article content page click video watch based help helps different really going take makes made still back around every another within without across may might""".split())
 
 
 class Page(HTMLParser):
@@ -97,8 +97,24 @@ def allowed(url):
     return rp.can_fetch(UA, url)
 
 
+VIDEO_ONLY = "video: only the title and channel were read"
+
+
+def read_youtube(url):
+    api = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe="")
+    try:
+        with open_url(api) as r:
+            d = json.load(r)
+        return f"{d['title']} ({d['author_name']})", "", VIDEO_ONLY
+    except Exception as e:
+        return "", "", f"video title could not be read ({type(e).__name__})"
+
+
 def read(url):
     """Return (title, text, reason). reason is empty when the page was read."""
+    host = urllib.parse.urlsplit(url).netloc.removeprefix("www.").removeprefix("m.")
+    if host in ("youtube.com", "youtu.be"):
+        return read_youtube(url)
     try:
         if not allowed(url):
             return "", "", "site does not allow automated reading"
@@ -170,7 +186,7 @@ def main():
             host = urllib.parse.urlsplit(it["url"]).netloc.removeprefix("www.")
             if reason:
                 topic = classify(f"{title} {slug} {note}", "")
-                words = []
+                words = keywords(title, "") if reason == VIDEO_ONLY else []
             else:
                 topic = classify(f"{title} {slug}", f"{text[:20000]} {note}")
                 words = keywords(title, text)
@@ -186,10 +202,12 @@ def main():
     for x in all_items:
         by_topic[x["topic"]].append(x)
     read_count = sum(not x["unread"] for x in all_items)
+    videos = sum(x["unread"] == VIDEO_ONLY for x in all_items)
     lines = ["# Knowledge base", "",
              f"Built from {working} working links, which lead to {len(all_items)} different pages. "
              f"The content of {read_count} pages was read to get titles, keywords and topics; the other "
-             f"{len(all_items) - read_count} are listed from their address and my note.",
+             f"For {videos} videos only the title and channel were read, and the other "
+             f"{len(all_items) - read_count - videos} pages are listed from their address or title and my note.",
              "", "Topics are assigned automatically by keyword, so some entries may be misfiled. Article text is not copied here.",
              "", "| Topic | Pages | Common keywords |", "|---|---|---|"]
     for topic, group in sorted(by_topic.items(), key=lambda kv: (kv[0] == "Other", -len(kv[1]))):
@@ -213,7 +231,7 @@ def main():
             f.write("\n".join(body) + "\n")
     with open(os.path.join(OUT, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("working", working, "pages", len(all_items), "read", read_count)
+    print("working", working, "pages", len(all_items), "read", read_count, "videos", videos)
     print(collections.Counter(x["unread"] for x in all_items).most_common())
 
 
