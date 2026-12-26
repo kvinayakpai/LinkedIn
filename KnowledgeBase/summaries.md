@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 129 of 554 pages.
+Progress: 149 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -390,3 +390,63 @@ Paul Andrew sorts technical debt into review fixes, deliberate shortcuts and cha
 
 ## [What is a data product?](https://mrpaulandrew.com/2022/05/05/building-a-data-mesh-architecture-in-azure-part-8-what-is-a-data-product/)
 Paul Andrew places a data product where technical capability, business need and data requirements overlap, and treats it as a status a dataset earns over time.
+
+## [Andon boards](https://www.erp-information.com/andon-board.html)
+An andon board shows a production line's status in colour so problems are seen as they happen. The idea comes from Toyota, and its value depends on someone responding quickly.
+
+## [Plan your time or someone else will](https://www.nirandfar.com/plan-your-time-or-someone-else-will/)
+Nir Eyal argues that time deserves the same care as money, and that a values-based schedule with set time blocks works better than a to-do list.
+
+## [Give and Take, summarised](https://www.njlifehacks.com/give-and-take-adam-grant-summary/)
+A summary of Adam Grant's book on givers, takers and matchers. Givers can do best, provided they also protect their own interests.
+
+## [Databricks in Gartner's 2021 database report](https://www.databricks.com/blog/2021/12/16/databricks-named-a-leader-in-2021-gartner-magic-quadrant-for-cloud-database-management-systems.html)
+Databricks announces that Gartner named it a Leader for cloud databases, and credits its single platform for data and AI.
+
+## [Databricks vs AWS EMR](https://www.confessionsofadataguy.com/databricks-vs-aws-emr-theory-and-real-life/)
+A practitioner's view that Databricks is ahead mainly because it is much easier to set up, run and debug than EMR.
+
+## [A risk-based approach to cybersecurity](https://www.careersinfosecurity.com/blogs/cybersecurity-taking-risk-based-approach-p-3152#.YbG5kduWuIY.linkedin)
+The piece argues for starting from critical business processes rather than compliance checklists, and for putting a money value on cyber risk.
+
+## [Data + AI World Tour](https://www.databricks.com/dataaisummit/worldtour)
+Databricks' page for its free one-day events in many cities, with sessions, workshops and past videos.
+
+## [The 2021 data and AI landscape](https://www.mattturck.com/data2021/)
+Matt Turck's yearly survey, covering record funding, cloud warehouses and lakehouses, data mesh, real-time streaming and early generative AI.
+
+## [Databricks acquires 8080 Labs](https://www.databricks.com/blog/2021/10/06/bringing-lakehouse-to-the-citizen-data-scientist-announcing-the-acquisition-of-8080-labs.html)
+Databricks announces it has bought the maker of bamboolib, a point-and-click tool that writes Python for data analysis.
+
+## [Beyond platform, beyond purpose](https://witopia.in/beyond-platform-beyond-purpose/)
+Kalyan Banerjee recalls working with Subroto Bagchi from Wipro to MindTree, and the openness, teaching and personal care he saw in him.
+
+## [Delta Live Tables launch](https://www.databricks.com/blog/2021/05/27/announcing-the-launch-of-delta-live-tables-reliable-data-engineering-made-easy.html)
+Databricks announces a way to declare data pipelines in SQL or Python and have dependencies, quality checks and error handling managed for you.
+
+## [Delta Sharing launch](https://www.databricks.com/blog/2021/05/26/introducing-delta-sharing-an-open-protocol-for-secure-data-sharing.html)
+Databricks introduces an open protocol that lets organisations share live data without copying it or requiring the recipient to use the same platform.
+
+## [David Kelley: creative confidence](https://www.ted.com/talks/david_kelley_how_to_build_your_creative_confidence#t-10113)
+A TED talk arguing that creativity is not reserved for a few. Based on the talk's description only.
+
+## [Jon Levy: what makes us influential](https://www.ted.com/talks/jon_levy_what_makes_us_influential)
+A TED talk by a behavioural scientist on influence and the dinners where he connects people. Based on the talk's description only.
+
+## [We need data engineers, not data scientists](https://www.mihaileric.com/posts/we-need-data-engineers-not-data-scientists/)
+Mihail Eric's look at Y Combinator job postings from late 2020 found more engineering roles than data science ones, and he advises learning engineering skills.
+
+## [From data mess to data mesh](https://www.deloitte.com/nl/nl/services/consulting/research/from-data-mess-to-a-data-mesh.html?id=nl%3A2sm%3A3li%3A4dcom_share%3A5awa%3A6dcom%3Astrategy%2C_analytics_and_m&a=)
+A Deloitte Netherlands page in Dutch on why domain ownership of data is gaining ground, what it offers and what makes it hard.
+
+## [Analytics engineering with dbt and Databricks](https://www.getdbt.com/blog/analyticsengineeringwithdbtanddatabricks)
+dbt Labs announces dbt Cloud support for Spark through Databricks, so that SQL-focused analysts can use it.
+
+## [Changes to Azure data and AI certifications](https://techcommunity.microsoft.com/blog/skills-hub-blog/we%E2%80%99re-taking-azure-certifications-for-data-and-ai-to-the-next-level/1868370)
+Microsoft announces new exams for AI engineers and data engineers in 2021, with free online renewal.
+
+## [Newton School's all-women tech course](https://www.thenewsminute.com/article/bengaluru-based-newton-school-introduces-all-women-tech-program-141346)
+A news report on an online coding course for women, including those returning after a career break, with payment after placement.
+
+## [LAMBDA in Excel](https://techcommunity.microsoft.com/blog/excelblog/announcing-lambda-turn-excel-formulas-into-custom-functions/1925546)
+Microsoft announces LAMBDA, which turns Excel formulas into custom functions. Based on the post's title and description only.
