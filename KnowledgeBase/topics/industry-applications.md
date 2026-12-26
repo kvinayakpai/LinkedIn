@@ -1,6 +1,6 @@
 # Industry applications
 
-23 pages, newest share first. [Back to index](../README.md)
+22 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -24,9 +24,6 @@
 
 ## 2025
 
-- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=W0aJC7l19VdTPr7N) – youtube.com
-  - Keywords: andrej, karpathy, summoning, ghosts, building
-  - My note: This one is close to my heart as this section deals with Education for AI and AI for Education This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is…
 - [TIME100 AI 2025: Abhishek Singh](https://time.com/collections/time100-ai-2025/7305885/abhishek-singh/) – time.com
   - Keywords: singh, abhishek, india, government, project
   - My note: The project has already supported the development of 30 applications across agriculture, health, climate, governance, and learning disabilities, including tools to diagnose autism, offer healthcare advice, and predict…

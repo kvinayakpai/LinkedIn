@@ -1,11 +1,11 @@
 # AI risk, ethics and governance
 
-28 pages, newest share first. [Back to index](../README.md)
+27 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
 
-- [How AI Is Reshaping Financial Services with Paresh Ashara (LUXHAMMER)](https://www.youtube.com/watch?v=g4qgsW3kTlc&si=l4iPxirQArvxAeIa) – youtube.com
+- [How AI Is Reshaping Financial Services with Paresh Ashara (LUXHAMMER)](https://www.youtube.com/watch?v=g4qgsW3kTlc) – youtube.com
   - Keywords: reshaping, financial, services, paresh, ashara
   - My note: I just finished watching a fantastic episode of the AI Speed podcast featuring Paresh Ashara (VP of Data &amp; AI at Quint Financial Technologies), and it was a masterclass in the realities of vertical AI integration.…
 - [NVIDIA Announces NemoClaw for the OpenClaw Community](https://nvidianews.nvidia.com/news/nvidia-announces-nemoclaw) – nvidianews.nvidia.com
@@ -26,10 +26,10 @@
 
 ## 2025
 
-- [The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy (The Diary Of A CEO)](https://www.youtube.com/watch?v=UclrVWafRAI&si=w5DaqqmQvaLe-suy) – youtube.com
+- [The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy (The Diary Of A CEO)](https://www.youtube.com/watch?v=UclrVWafRAI) – youtube.com
   - Keywords: safety, expert, jobs, remain, roman
   - My note: Must listen if you are an AI enthusiast. Summary created with help from Gemini This might be the most important (and terrifying) conversation you listen to this year. We often hear about AI making our lives easier, but…
-- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=OrUsbbxH7FC5tEUT) – youtube.com
+- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY) – youtube.com
   - Keywords: andrej, karpathy, summoning, ghosts, building
   - My note: This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is part of a series of 10 posts about this video covering 10 of the topics that got discussed.…
 - [The Exploited Labor Behind Artificial Intelligence / NOEMA](https://www.noemamag.com/the-exploited-labor-behind-artificial-intelligence/) – noemamag.com
@@ -38,10 +38,10 @@
 - [TIME100 AI 2025: Navrina Singh](https://time.com/collections/time100-ai-2025/7305855/navrina-singh/) – time.com
   - Keywords: singh, navrina, artificial, intelligence, booth
   - My note: While governance is sometimes viewed as an obstruction to innovation by developers, Navrina Singh says managing the risks of generative AI is the only way the tech can be scaled. It’s “all about oversight, control, and…
-- [Elevate your Career / 7 Timeless Principles for Professional Success (Mahatria Ra)](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&si=EI13UKwHbr6R9i5-) – youtube.com
+- [Elevate your Career / 7 Timeless Principles for Professional Success (Mahatria Ra)](https://www.youtube.com/watch?v=Kqk5L0N3Ctk) – youtube.com
   - Keywords: elevate, career, timeless, principles, professional
   - My note: The Story of the Cardio Physician’s Faith and Prayer: When my mother was fighting for life in Apollo, and one of the most respected cardio physicians in the country, honorary physician to the President of India, and…
-- [linkedin.com: signup cold join](https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Ffeed%2Fupdate%2Furn%3Ali%3Aactivity%3A7353003515293655064%3Futm_source%3Dshare%26utm_medium%3Dmember_desktop%26rcm%3DACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ) – linkedin.com
+- [linkedin.com: signup cold join](https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fupdate%2Furn%3Ali%3Aactivity%3A7353003515293655064%3Futm_source%3Dshare%26utm_medium%3Dmember_desktop%26rcm%3DACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ) – linkedin.com
   - My note: Very nicely articulated by Vindya Sampath true psychological safety begins with relationships and leaders who walk the talk. It’s not enough to offer helplines and workshops. Employees need to feel seen, heard, and…
 
 ## 2024
@@ -49,12 +49,9 @@
 - [US company's geolocation data transaction draws intense scrutiny in Germany](https://therecord.media/germany-geolocation-us-data-broker) – therecord.media
   - Keywords: data, reported, december, group, company
   - My note: Interesting to see how our privacy sells in the market despite regulations. This would get into a long drawn legal battle around provisions of the law and loopholes, while business as usual continues
-- [2343: LTIMindtree - How Is Digital Transformation Shaping Our Future? (Neil C. Hughes)](https://www.youtube.com/watch?v=Mk1knWANFHo&si=6UEMzrH42arkSg5h) – youtube.com
+- [2343: LTIMindtree - How Is Digital Transformation Shaping Our Future? (Neil C. Hughes)](https://www.youtube.com/watch?v=Mk1knWANFHo) – youtube.com
   - Keywords: ltimindtree, digital, transformation, shaping, future
   - My note: I asked CoPilot on Edge - What are the 4 things that Sudhir mentions in the first few minutes of the video and it gave the answer below. In the first few minutes of the video, Sudhir mentions four primary concerns about…
-- [2343: LTIMindtree - How Is Digital Transformation Shaping Our Future? (Neil C. Hughes)](https://www.youtube.com/watch?v=Mk1knWANFHo&si=9kl9gO4ioW9zIhD-) – youtube.com
-  - Keywords: ltimindtree, digital, transformation, shaping, future
-  - My note: Great listening to Sudhir talking about Trust, Explainability,Risk and cost as the 4 focus areas for AI, how AI is impacting the lives of two million refugees, how AI, Quantum and Robotics are the three exciting…
 
 ## 2021
 
@@ -82,7 +79,7 @@
 
 ## 2018
 
-- [Platformization of Technology and what it means for Security? (DSCI IN)](https://www.youtube.com/watch?v=QqeoofTu5nQ&feature=share) – youtube.com
+- [Platformization of Technology and what it means for Security? (DSCI IN)](https://www.youtube.com/watch?v=QqeoofTu5nQ) – youtube.com
   - Keywords: platformization, technology, means, security, dsci
   - My note: Manoj Karanth talking about Platformization of Technology
 - [What is explainable AI?](https://www.techtarget.com/news/explainable-AI-XAI/872379/) – techtarget.com

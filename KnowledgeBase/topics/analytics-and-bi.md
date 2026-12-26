@@ -30,7 +30,7 @@
 
 ## 2018
 
-- [tableau sep demo (Super AI)](https://www.youtube.com/watch?v=j3cZYxCWWwk&feature=share) – youtube.com
+- [tableau sep demo (Super AI)](https://www.youtube.com/watch?v=j3cZYxCWWwk) – youtube.com
   - Keywords: tableau, sep, demo, super
   - My note: Future of Data Analysis - Talk to a bot and it talks back with data on a dashboard
 - [Supercharging Visualization with Apache Arrow - KDnuggets](https://www.kdnuggets.com/2018/01/supercharging-visualization-apache-arrow.html#.WlBkL3fWFnI.linkedin) – kdnuggets.com

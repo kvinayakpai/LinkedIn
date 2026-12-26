@@ -1,6 +1,6 @@
 # Other
 
-64 pages, newest share first. [Back to index](../README.md)
+63 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -8,7 +8,7 @@
 - [Stock Available but No Distribution: Server Issue Hits Ration Supply in Gujarat - DeshGujarat](https://deshgujarat.com/2026/05/05/stock-available-but-no-distribution-server-issue-hits-ration-supply-in-gujarat/) – deshgujarat.com
   - Keywords: gujarat, distribution, stock, ration, modi
   - My note: What happens when a failing IT system causes disruption of food grain supply to hundreds of thousands of households?
-- [linkedin.com: posts ltm larsenandtoubrocompany ltm itstimetooutcreate activity 7470366422326665217 H 3n](https://www.linkedin.com/posts/ltm-larsenandtoubrocompany_ltm-itstimetooutcreate-activity-7470366422326665217-H-3n?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ&utm_campaign=share_via) – linkedin.com
+- [linkedin.com: posts ltm larsenandtoubrocompany ltm itstimetooutcreate activity 7470366422326665217 H 3n](https://www.linkedin.com/posts/ltm-larsenandtoubrocompany_ltm-itstimetooutcreate-activity-7470366422326665217-H-3n?rcm=ACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ) – linkedin.com
   - My note: Outcome based pricing is how we Outcreate
 - [Uber's COO says it's getting harder to justify the money spent on AI tokenmaxxing](https://www.businessinsider.com/uber-coo-andrew-macdonald-ai-token-spending-harder-justify-2026-5) – businessinsider.com
   - Keywords: uber, harder, justify, getting, tokenmaxxing
@@ -19,7 +19,7 @@
 - [watsonx.data Technical Sales Intermediate (Expired) was issued by IBM to Vinayak Pai.](https://www.credly.com/badges/63fd1f26-006c-4881-bf6a-a782ed345573/linked_in?t=t4h0h4) – credly.com
   - Keywords: watsonx, data, ibm, technical, sales
   - My note: View my verified achievement from IBM.
-- [Do You Still Need to Learn Python in the Age of AI? (MIT OpenCourseWare)](https://www.youtube.com/watch?v=hl2IeK4Ogl0&si=zEGNL4W8gNIRjP9l) – youtube.com
+- [Do You Still Need to Learn Python in the Age of AI? (MIT OpenCourseWare)](https://www.youtube.com/watch?v=hl2IeK4Ogl0) – youtube.com
   - Keywords: learn, python, age, mit, opencourseware
   - My note: While the answer is obvious to some of us, most of the folks think otherwise 😃
 - [Trends – Artificial Intelligence (May ’25) / BOND](https://www.bondcap.com/reports/tai/) – bondcap.com
@@ -32,7 +32,7 @@
 - [Lamini-Memory-Tuning/research-paper.pdf at main · lamini-ai/Lamini-Memory-Tuning](https://github.com/lamini-ai/Lamini-Memory-Tuning/blob/main/research-paper.pdf) – github.com
   - Keywords: lamini-memory-tuning, research-paper, pdf, main, lamini-ai
   - My note: Anything that can bring down hallucinations is worth exploring
-- [GPUs: Explained (IBM Technology)](https://www.youtube.com/watch?v=LfdK-v0SbGI&si=9KRWH5ulVtsk_anr) – youtube.com
+- [GPUs: Explained (IBM Technology)](https://www.youtube.com/watch?v=LfdK-v0SbGI) – youtube.com
   - Keywords: gpus, explained, ibm, technology
   - My note: Simple, yet effective explanation about GPU
 - [Definition of Doherty threshold](https://www.pcmag.com/encyclopedia/term/doherty-threshold) – pcmag.com
@@ -42,12 +42,12 @@
   - Keywords: prestocon, day
   - My note: Waiting for the unveiling of one of the most promising open source SQL engines
 - [x.com: balajivis status 1791525727558578397](https://x.com/balajivis/status/1791525727558578397) – x.com
-- [The most important AI trends in 2024 (IBM Technology)](https://www.youtube.com/watch?v=sGZ6AlAnULc&si=rTiVdXCfLDXzKWGY) – youtube.com
+- [The most important AI trends in 2024 (IBM Technology)](https://www.youtube.com/watch?v=sGZ6AlAnULc) – youtube.com
   - Keywords: important, trends, ibm, technology
   - My note: Shadow AI 😔
 - [linkedin.com: posts patrick w miller data ai dataquality activity 7171909402944335873 sdvl](https://www.linkedin.com/posts/patrick-w-miller_data-ai-dataquality-activity-7171909402944335873-sdvl) – linkedin.com
   - My note: Interesting thoughts
-- [Ep 283: The Forgotten Greatness of PV Narasimha Rao (The Seen and the Unseen)](https://www.youtube.com/watch?si=V7uzIJymjmsuDaKz&v=kGxucyjgcUo&feature=youtu.be) – youtube.com
+- [Ep 283: The Forgotten Greatness of PV Narasimha Rao (The Seen and the Unseen)](https://www.youtube.com/watch?v=kGxucyjgcUo) – youtube.com
   - Keywords: forgotten, greatness, narasimha, rao, seen
   - My note: Nice to see Jit's wish has come true, though years later. If you are interested in reading books about this great man, Jit has suggested some books, but if you are into podcasts, then you might like this
 
@@ -57,7 +57,7 @@
   - My note: It feels good when we see passion in one's work and here is an example of that Shaibaz Mulla 🙏
 - [res.cloudinary.com: endjin image upload f auto q 80 assets images blog 2023 05 microsoft fabric wardley map data driven business png](https://res.cloudinary.com/endjin/image/upload/f_auto/q_80/assets/images/blog/2023/05/microsoft-fabric-wardley-map-data-driven-business.png) – res.cloudinary.com
   - My note: Interesting times ahead. Liked this representation as well -
-- [youtube.com: watch](https://www.youtube.com/watch?v=Ardo9Il3GG8&feature=youtu.be) – youtube.com
+- [youtube.com: watch](https://www.youtube.com/watch?v=Ardo9Il3GG8) – youtube.com
   - My note: Transform curiosity into limitless insights #ltimindtree #fosfor #lumin
 
 ## 2022
@@ -66,7 +66,7 @@
   - My note: Next time you get an image or video claiming something to be a hoax - like the moon landing in 1969, see if it is an AI generated image or video
 - [ccr.sigcomm.org: online files p83 keshavA pdf](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf) – ccr.sigcomm.org
   - My note: While doing research on any topic, we end up reading research papers. Here are some tips for approaching this process systematically
-- [youtube.com: watch](https://www.youtube.com/watch?v=KvWrVz8ASVQ&feature=youtu.be) – youtube.com
+- [youtube.com: watch](https://www.youtube.com/watch?v=KvWrVz8ASVQ) – youtube.com
   - My note: While it's interesting to learn about history of building Aadhaar, it's also interesting to listen about benefits like Aadhaar enabled payment system enabling over 100 million transactions per month. What I liked most…
 - [linkedin.com: company ltimindtree](https://www.linkedin.com/company/ltimindtree) – linkedin.com
   - My note: Bringing our strengths together! We are all set to get businesses to the future faster - together! #WeareLTIMindtree #FutureFasterTogether
@@ -77,19 +77,19 @@
   - My note: Different world view. Proud of you Raghavendra Pai
 - [resources.magappzine.com: feeds production comboapp 1126 media 189567 3f0a4b77 1b98 4974 88bf 04c6267ee2f1 html](http://resources.magappzine.com/feeds/production/comboapp/1126/media/189567/3f0a4b77-1b98-4974-88bf-04c6267ee2f1.html) – resources.magappzine.com
   - My note: Do I have Imposter syndrome? I think I do, curious to know what you think
-- [If You Don’t Plan Your Time, Someone Else Will](https://www.nirandfar.com/plan-your-time-or-someone-else-will/?utm_source=linkedin&utm_medium=social&utm_campaign=SocialWarfare) – nirandfar.com
+- [If You Don’t Plan Your Time, Someone Else Will](https://www.nirandfar.com/plan-your-time-or-someone-else-will/) – nirandfar.com
   - Keywords: values, schedule, don, plan, traction
   - My note: Headline is catchy, point of view interesting...
 
 ## 2021
 
-- [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI (DeepLearningAI)](https://www.youtube.com/watch?v=06-AZXmwHjo&feature=youtu.be) – youtube.com
+- [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI (DeepLearningAI)](https://www.youtube.com/watch?v=06-AZXmwHjo) – youtube.com
   - Keywords: chat, andrew, mlops, model-centric, data-centric
   - My note: Finally managed to get uninterrupted time to complete listening to this. Totally worth spending an hour #datacentricai #machinelearning #ai #deeplearning #mlops
-- [What makes us influential?](https://www.ted.com/talks/jon_levy_what_makes_us_influential?utm_source=linkedin.com&utm_medium=social&utm_campaign=tedspread) – ted.com
+- [What makes us influential?](https://www.ted.com/talks/jon_levy_what_makes_us_influential) – ted.com
   - Keywords: influential, talk, related, levy, power
   - My note: Are you an influencer? Should you become one? Novel thoughts :)
-- [youtube.com: watch](https://www.youtube.com/watch?v=eHTCR1BDhhA&feature=share) – youtube.com
+- [youtube.com: watch](https://www.youtube.com/watch?v=eHTCR1BDhhA) – youtube.com
   - My note: The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC #data
 
 ## 2020
@@ -139,7 +139,7 @@
   - My note: Are organizations set up for the rapid, iterative and open-ended experimentation required to succeed with #AI? Here’s the #MakeAIPervasive report on how to harness Artificial Intelligence. Download: #AIreport
 - [okt.to: RVT0rM](https://okt.to/RVT0rM) – okt.to
   - My note: Did you know that only 13% smaller organizations focus on the business impact of #AI. Download the #MakeAIPervasive report and know how data is the key to building an AI-led organization. Click here: #AIreport #Mindtree
-- [Why CDS? (Marc Schweigert)](https://www.youtube.com/watch?v=cg6skJ2Eez0&feature=youtu.be) – youtube.com
+- [Why CDS? (Marc Schweigert)](https://www.youtube.com/watch?v=cg6skJ2Eez0) – youtube.com
   - Keywords: cds, marc, schweigert
   - My note: Interesting technology for future
 - [cdn-images-1.medium.com: v2 resize:fit:1600 1P4nj9fJjSeJ9 c0rwSZqlg png](https://cdn-images-1.medium.com/v2/resize:fit:1600/1*P4nj9fJjSeJ9-c0rwSZqlg.png) – cdn-images-1.medium.com
@@ -161,12 +161,12 @@
 
 ## 2016
 
-- [What makes a good life? Lessons from the longest study on happiness](https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness?utm_source=linkedin.com&utm_medium=social&utm_campaign=tedspread) – ted.com
+- [What makes a good life? Lessons from the longest study on happiness](https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness) – ted.com
   - Keywords: life, happiness, lessons, study, good
   - My note: Worth the 12 minutes
 - [reprints.forrester.com: home page](https://reprints.forrester.com/?aliId=75485732#/assets) – reprints.forrester.com
   - My note: Very insightful report to understand 7 top vendors in data management, integration and insights space
-- [BBC on Bitcoin &amp; The Blockchain (Satoshi Nakamoto)](https://www.youtube.com/watch?v=2ky3mDUoh74&feature=youtu.be) – youtube.com
+- [BBC on Bitcoin &amp; The Blockchain (Satoshi Nakamoto)](https://www.youtube.com/watch?v=2ky3mDUoh74) – youtube.com
   - Keywords: bbc, bitcoin, blockchain, satoshi, nakamoto
   - My note: A nice video attempting to explain Blockchain and Bitcoin
 - [Markov Chains explained visually](https://setosa.io/ev/markov-chains/) – setosa.io
@@ -181,10 +181,7 @@
 - [Burden of Dreams - Mindtree Kalinga (Mindtree Ltd.)](https://www.youtube.com/watch?v=cDtk2WCCAP4) – youtube.com
   - Keywords: mindtree, burden, dreams, kalinga, ltd
   - My note: Mindtree Kalinga - Mindtree's own fully residential training facility
-- [Burden of Dreams - Mindtree Kalinga (Mindtree Ltd.)](https://www.youtube.com/watch?v=cDtk2WCCAP4&feature=share) – youtube.com
-  - Keywords: mindtree, burden, dreams, kalinga, ltd
-  - My note: Mindtree Kalinga - Mindtree's own fully residential training facility
-- [Apex Concept (Anantha C P)](https://www.youtube.com/watch?v=GgVTZxF4KY0&feature=youtu.be) – youtube.com
+- [Apex Concept (Anantha C P)](https://www.youtube.com/watch?v=GgVTZxF4KY0) – youtube.com
   - Keywords: apex, concept, anantha
   - My note: Mindtree's APEX platform
 - [mashable.com: archive smart cities europe brandspeak](https://mashable.com/archive/smart-cities-europe-brandspeak) – mashable.com

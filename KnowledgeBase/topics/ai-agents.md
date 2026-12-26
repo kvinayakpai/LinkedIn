@@ -1,6 +1,6 @@
 # AI agents
 
-48 pages, newest share first. [Back to index](../README.md)
+46 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -19,7 +19,7 @@
 - [The agents have jumped the fence: AI faces its Jurassic Park moment - The Economic Times](https://economictimes.indiatimes.com/news/science/the-agents-have-jumped-the-fence-ai-faces-its-jurassic-park-moment/articleshow/132792305.cms?from=mdr) – economictimes.indiatimes.com
   - Keywords: agents, economic, times, jumped, fence
   - My note: While the Jurassic park moment , in the title caught my attention, the author used it for anology only and stuck to real content throughout. One of the most mature coverage of the topic
-- [Lamis Mukta - Learning while you sleep: Beyond memory to dreaming - AI Native DevCon June 2026 (AI Native Dev)](https://www.youtube.com/watch?v=tTcxVv8HHNw&si=oYbgheMdGnngo-Oi) – youtube.com
+- [Lamis Mukta - Learning while you sleep: Beyond memory to dreaming - AI Native DevCon June 2026 (AI Native Dev)](https://www.youtube.com/watch?v=tTcxVv8HHNw) – youtube.com
   - Keywords: native, lamis, mukta, learning, sleep
   - My note: I just listened to a talk by Lamis Mukta (an engineer at Anthropic) about how they build memory for AI agents. Created by Gemini except for the instructions.md that I have been using extensively We often talk about how…
 - [Introducing Omnigent: A Meta-Harness to Combine, Control and Share Your Agents](https://www.databricks.com/blog/introducing-omnigent-meta-harness-combine-control-and-share-your-agents) – databricks.com
@@ -72,7 +72,7 @@
 - [Instructed Retriever: Unlocking System-Level Reasoning in Search Agents](https://www.databricks.com/blog/instructed-retriever-unlocking-system-level-reasoning-search-agents) – databricks.com
   - Keywords: instructed, retriever, query, retrieval, search
   - My note: Amazing innovation from Databricks, Small Language Model and Metadata Reasoning coming together. What I liked most was the benchmarking approach that they followed Learner friendly summary created by Gemini Headline:…
-- [linkedin.com: posts kvinayakpai most teams talk about memory like it is activity 7412534499332423680 5rnH](https://www.linkedin.com/posts/kvinayakpai_most-teams-talk-about-memory-like-it-is-activity-7412534499332423680-5rnH?utm_source=share&utm_medium=member_android&rcm=ACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ) – linkedin.com
+- [linkedin.com: posts kvinayakpai most teams talk about memory like it is activity 7412534499332423680 5rnH](https://www.linkedin.com/posts/kvinayakpai_most-teams-talk-about-memory-like-it-is-activity-7412534499332423680-5rnH?rcm=ACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ) – linkedin.com
   - My note: There are very few papers that have captured my focus till the end and this one is an absolute winner. I am a visual learner and this has beautiful visuals for all key concepts. Looking forward to work with a solution…
 - [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564) – arxiv.org
   - Keywords: memory, age, agents, arxiv, arxivlabs
@@ -80,13 +80,7 @@
 
 ## 2025
 
-- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=dx5xSCIEQQIS5tC-) – youtube.com
-  - Keywords: andrej, karpathy, summoning, ghosts, building
-  - My note: This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is part of a series of 10 posts about this video covering 10 of the topics that got discussed.…
-- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=cx54gNPhMc5GuAdr) – youtube.com
-  - Keywords: andrej, karpathy, summoning, ghosts, building
-  - My note: This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is part of a series of 10 posts about this video covering 10 of the topics that got discussed.…
-- [Context Engineering for AI Agents with LangChain and Manus (LangChain)](https://www.youtube.com/watch?v=6_BcCthVvb8&si=nTQG5_uRZv526Eku) – youtube.com
+- [Context Engineering for AI Agents with LangChain and Manus (LangChain)](https://www.youtube.com/watch?v=6_BcCthVvb8) – youtube.com
   - Keywords: langchain, context, engineering, agents, manus
   - My note: Just finished listening to this webinar on Context Engineering. Sharing some keywords that I learnt with help from Gemini  Context Explosion: The rapid, unwanted growth of the agent's message history.  Context Rot:…
 - [Introducing ambient agents](https://www.langchain.com/blog/introducing-ambient-agents) – langchain.com
@@ -101,32 +95,32 @@
 - [watsonx Agentic AI Bootcamp - Level 2 was issued by IBM to Vinayak Pai.](https://www.credly.com/badges/b9c8b78d-4677-46ba-bbdc-42e6220db41b/linked_in?t=sxogwk) – credly.com
   - Keywords: agentic, watsonx, bootcamp, level, issued
   - My note: Happy to share that I got this badge from IBM Thanks Sreekanth Kakaraparthy,Priya Vasudevan, Manoj Jahgirdar, ShwetKetu Rai, Suyash Gupte 🙏
-- [Andrew Ng: State of AI Agents / LangChain Interrupt (LangChain)](https://www.youtube.com/watch?v=4pYzYmSdSH4&si=e34HQN4ewI-YQiC9) – youtube.com
+- [Andrew Ng: State of AI Agents / LangChain Interrupt (LangChain)](https://www.youtube.com/watch?v=4pYzYmSdSH4) – youtube.com
   - Keywords: langchain, andrew, state, agents, interrupt
   - My note: The quote I liked most Over the last year a few people have been advising others to not learn to code on the basis that Al will automate coding I think we look back at some of the worst career advice ever given My…
 - [arxiv.org: pdf 2505 10468](https://arxiv.org/pdf/2505.10468) – arxiv.org
   - My note: The title AI Agents vs. Agentic AI interested me and got me reading. I believe this is a must read for AI enthusiasts. You could start with the images, pasted one below and more in comments Then read the review - Part1…
-- [Expert Talk on DisruptiveTech in Fintech Paresh Ashara (chayarishika)](https://www.youtube.com/watch?v=dZsJwh--U4A&si=vjLX92Q-PCNmjoQT) – youtube.com
+- [Expert Talk on DisruptiveTech in Fintech Paresh Ashara (chayarishika)](https://www.youtube.com/watch?v=dZsJwh--U4A) – youtube.com
   - Keywords: expert, talk, disruptivetech, fintech, paresh
   - My note: If you are interested in the Fintech space and are interested in learning about the impact of Agentic AI in Banking, this 20 minutes would be worth investing. Nice one from Paresh Ashara, CFP®
 
 ## 2024
 
-- [youtube.com: watch](https://www.youtube.com/watch?v=ak7e81mEeoI&feature=shared) – youtube.com
+- [youtube.com: watch](https://www.youtube.com/watch?v=ak7e81mEeoI) – youtube.com
   - My note: LTIMindtree will help clients integrate Voicing.AI with their custom tools, knowledge bases - both structured or unstructured, CRM systems, and leading call management platforms and systems. This Agentic AI technology…
 - [AI Agents Landscape &amp; Ecosystem (December 2026): Complete Interactive Map](https://aiagentsdirectory.com/landscape) – aiagentsdirectory.com
   - Keywords: agents, agent, map, landscape, agentic
   - My note: Agent, Agent, everywhere
-- [Microsoft Launches 10 NEW AI Agents (Sam Witteveen)](https://www.youtube.com/watch?v=pcWKJ_yvf1M&si=ct7QGPZ_e1PpKZjr) – youtube.com
+- [Microsoft Launches 10 NEW AI Agents (Sam Witteveen)](https://www.youtube.com/watch?v=pcWKJ_yvf1M) – youtube.com
   - Keywords: microsoft, launches, agents, sam, witteveen
   - My note: One of the best videos that I have seen which explains what agents are and what they can do for layman, in this case sales folks So what are agents? automation scripts, RPA bots?
 - [A Taxonomy of AgentOps for Enabling Observability of Foundation Model based Agents](https://arxiv.org/html/2411.05285v1) – arxiv.org
   - Keywords: agent, agentops, agents, observability, tools
   - My note: Wow! Agents are here, and we need observability and traceability.... AgentOps, by Liming Dong and colleagues at CSIRO, shifts the conversation to observability and accountability. With tools to trace every agent…
-- [LLMs as Operating Systems: Agent Memory, a new course based on the MemGPT approach (DeepLearningAI)](https://www.youtube.com/watch?v=RQ5HzSAx27I&si=PbZkzzmcuJbLmdYc) – youtube.com
+- [LLMs as Operating Systems: Agent Memory, a new course based on the MemGPT approach (DeepLearningAI)](https://www.youtube.com/watch?v=RQ5HzSAx27I) – youtube.com
   - Keywords: llms, operating, systems, agent, memory
   - My note: As we get comfortable with the concept of Agents, we realise that we need more than just agents, and then comes LLMs as operating system: Agent Memory - exciting times ahead
-- [What are AI Agents? (IBM Technology)](https://www.youtube.com/watch?v=F8NKVhkZZWI&si=mwMU-acY-NwCOZ5C) – youtube.com
+- [What are AI Agents? (IBM Technology)](https://www.youtube.com/watch?v=F8NKVhkZZWI) – youtube.com
   - Keywords: agents, ibm, technology
   - My note: Very nice explanation of AI Agents and what they can do
 - [Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](https://arxiv.org/abs/2407.07061v2) – arxiv.org
@@ -135,7 +129,7 @@
 - [awesome-generative-ai-guide/resources/agents_101_guide.md at main · aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/resources/agents_101_guide.md) – github.com
   - Keywords: agents, agent, model, awesome-generative-ai-guide, harness
   - My note: Nice post and article on LLM Agents
-- [What's next for AI agentic workflows ft. Andrew Ng of AI Fund (Sequoia Capital)](https://www.youtube.com/watch?v=sal78ACtGTc&si=H0Q3qM2SM_d6BAEG) – youtube.com
+- [What's next for AI agentic workflows ft. Andrew Ng of AI Fund (Sequoia Capital)](https://www.youtube.com/watch?v=sal78ACtGTc) – youtube.com
   - Keywords: next, agentic, workflows, andrew, fund
   - My note: Can GPT3.5 give better results than GPT4?
 

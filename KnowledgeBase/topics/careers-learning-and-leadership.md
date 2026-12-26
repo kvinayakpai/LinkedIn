@@ -5,10 +5,10 @@
 
 ## 2026
 
-- [Data Leadership Forum Context Intelligence (LTM)](https://www.youtube.com/watch?v=5HBEchQzQ5A&feature=youtu.be) – youtube.com
+- [Data Leadership Forum Context Intelligence (LTM)](https://www.youtube.com/watch?v=5HBEchQzQ5A) – youtube.com
   - Keywords: data, leadership, forum, context, intelligence
   - My note: Confirmatory bias, this is something that keeps presenting itself to me and this is the latest instance. I have been running experiments across different datasets from different domains to see what does it take to get…
-- [Full: Andrew Ng On AI Job Fears, ChatGPT's Learning Risks, Big Tech's AI Hype &amp; Agentic AI (NDTV Profit)](https://www.youtube.com/watch?v=GQoz_guxxWE&si=qBJCFK1q7gw9rB-W) – youtube.com
+- [Full: Andrew Ng On AI Job Fears, ChatGPT's Learning Risks, Big Tech's AI Hype &amp; Agentic AI (NDTV Profit)](https://www.youtube.com/watch?v=GQoz_guxxWE) – youtube.com
   - Keywords: full, andrew, job, fears, chatgpt
   - My note: Finally completed listening to Andrew Ng’s fireside at the NDTV World Summit ( Notes created by Gemini) With so much noise about AI taking away everyone's jobs, his perspective is practical, honest, and grounded in…
 - [Indians in Silicon Valley: caught between Donald Trump and AI](https://www.thehindu.com/society/indians-in-silicon-valley-politics-donald-trump-jobs-artificial-intelligence/article70473686.ece) – thehindu.com
@@ -23,7 +23,7 @@
 - [AI is already changing the corporate org chart / Fortune](https://fortune.com/2025/08/07/ai-corporate-org-chart-workplace-agents-flattening/) – fortune.com
   - Keywords: roles, fortune, middle, company, management
   - My note: Must read article for mid- level managers This doesn’t mean that entire jobs will be replaced, but it could mean employees’ roles become more diverse and take on tasks outside their normal scope of duties, or even their…
-- [Andrew Ng: Building Faster with AI (Y Combinator)](https://www.youtube.com/watch?v=RNJCfif1dPY&si=TAViNv2a1iv2nMyx) – youtube.com
+- [Andrew Ng: Building Faster with AI (Y Combinator)](https://www.youtube.com/watch?v=RNJCfif1dPY) – youtube.com
   - Keywords: andrew, building, faster, combinator
   - My note: Some of the lines I liked, compiled with help from NoteGPT , some screen grabs in comments 1. Speed of execution is the ultimate currency for startup success in the AI era. 2. Concrete ideas spark rapid progress; vague…
 - [Someone Experimented With a 1997 Processor and Showed That Only 128 MB of Ram Were Needed to Run a Modern AI](https://indiandefencereview.com/someone-experimented-with-a-1997-processor-and-showed-that-only-128-mb-of-ram-were-needed-to-run-a-modern-ai/) – indiandefencereview.com
@@ -38,7 +38,7 @@
 
 ## 2024
 
-- [2024 Commencement Address by Roger Federer at Dartmouth (Dartmouth)](https://www.youtube.com/watch?v=pqWUuYTcG-o&si=kvAnMIb3QXnWajtW) – youtube.com
+- [2024 Commencement Address by Roger Federer at Dartmouth (Dartmouth)](https://www.youtube.com/watch?v=pqWUuYTcG-o) – youtube.com
   - Keywords: dartmouth, commencement, address, roger, federer
   - My note: Very nicely articulated his life lessons Summary created by Copilot on Edge Video summary Roger Federer delivers a commencement speech to the Dartmouth College Class of 2024, sharing his experiences and lessons learned…
 - [Elon Musk fired 80% of Twitter, and Silicon Valley companies adopted the practice, finds report / Company Business News](https://www.livemint.com/companies/news/elon-musk-fired-80-percent-of-twitter-x-silicon-valley-companies-meta-amazon-google-microsoft-adopted-practice-report/amp-11718252374022.html) – livemint.com
@@ -47,10 +47,10 @@
 
 ## 2023
 
-- ['2nd Fastest Enrollment of Gen AI Course From India', Says Andrew NG, Co-Founder, Coursera (moneycontrol)](https://www.youtube.com/watch?v=Bvj-I7ouCQM&si=eBT99mQbGJjYVcsg) – youtube.com
+- ['2nd Fastest Enrollment of Gen AI Course From India', Says Andrew NG, Co-Founder, Coursera (moneycontrol)](https://www.youtube.com/watch?v=Bvj-I7ouCQM) – youtube.com
   - Keywords: fastest, enrollment, gen, course, india
   - My note: India accounted for 20,000 of the total 90,000 learners on Generative AI for everyone course in Coursera , in the first month of Launch. As per a research India has the highest AI skill penetration globally Regulations…
-- [coursera.org: account accomplishments verify 5Q69DMXLGMG4](https://www.coursera.org/account/accomplishments/verify/5Q69DMXLGMG4?utm_source=ln&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course) – coursera.org
+- [coursera.org: account accomplishments verify 5Q69DMXLGMG4](https://www.coursera.org/account/accomplishments/verify/5Q69DMXLGMG4) – coursera.org
   - My note: It was a great experience learning from the master, needless to say it was a great experience 🙏 Learnt that Indians accounted for 20,000 of the 90,000 that enrolled for this course in the first month of Launch For those…
 
 ## 2022
@@ -143,7 +143,7 @@
 - [How to Fill in Job Application Forms and When to Apply – Dataquest](https://www.dataquest.io/blog/career-guide-data-science-application-forms/) – dataquest.io
   - Keywords: data, job, application, science, apply
   - My note: Very nice and detailed explanation of the need for a data engineer and the types of a data engineer
-- [7 lessons about finding the work you were meant to do](https://www.ted.com/ideas/7-lessons-about-finding-the-work-you-were-meant-to-do/?utm_=&utm_campaign=social&utm_medium=referral&utm_source=facebook.com&utm_content=ideas-blog) – ted.com
+- [7 lessons about finding the work you were meant to do](https://www.ted.com/ideas/7-lessons-about-finding-the-work-you-were-meant-to-do/) – ted.com
   - Keywords: calling, isay, humans, often, find
   - My note: Many times we speak of passion, calling or purpose, here's a take on how to find it
 
