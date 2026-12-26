@@ -4,6 +4,8 @@ Built from 779 working links, which lead to 555 different pages. The content of 
 
 Topics are assigned automatically by keyword, so some entries may be misfiled. Article text is not copied here.
 
+[Page summaries](summaries.md), written page by page (in progress).
+
 | Topic | Pages | Common keywords |
 |---|---|---|
 | [Data engineering and platforms](topics/data-engineering-and-platforms.md) | 80 | data, databricks, spark, ibm, delta, snowflake |

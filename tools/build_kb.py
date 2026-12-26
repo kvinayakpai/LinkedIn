@@ -217,6 +217,7 @@ def main():
              f"For {videos} videos only the title and channel were read, and the other "
              f"{len(all_items) - read_count - videos} pages are listed from their address or title and my note.",
              "", "Topics are assigned automatically by keyword, so some entries may be misfiled. Article text is not copied here.",
+             "", "[Page summaries](summaries.md), written page by page (in progress).",
              "", "| Topic | Pages | Common keywords |", "|---|---|---|"]
     for topic, group in sorted(by_topic.items(), key=lambda kv: (kv[0] == "Other", -len(kv[1]))):
         name = re.sub(r"[^a-z]+", "-", topic.lower()).strip("-") + ".md"
