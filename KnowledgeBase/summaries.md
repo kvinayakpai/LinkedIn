@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 149 of 554 pages.
+Progress: 167 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -450,3 +450,57 @@ A news report on an online coding course for women, including those returning af
 
 ## [LAMBDA in Excel](https://techcommunity.microsoft.com/blog/excelblog/announcing-lambda-turn-excel-formulas-into-custom-functions/1925546)
 Microsoft announces LAMBDA, which turns Excel formulas into custom functions. Based on the post's title and description only.
+
+## [Google's SMITH algorithm](https://www.searchenginejournal.com/google-smith-algorithm/391929/)
+Roger Montti explains a research model that matches long documents better than BERT. Whether Google Search uses it was not confirmed.
+
+## [Azure Synapse SQL architecture](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/overview-architecture)
+Microsoft explains how storage and compute are separated, and how tables are spread across distributions by hash, round-robin or replication.
+
+## [Cloud data warehouse benchmark](https://www.fivetran.com/blog/warehouse-benchmark)
+Fivetran finds five warehouses close on price and performance, and advises choosing on usability and design trade-offs.
+
+## [AWS re:Invent 2020, week one](https://www.techtarget.com/news/ReInvent-recap-Week-1/863216/)
+A recap of announcements across containers, serverless, hybrid cloud, databases and operations.
+
+## [Snowflake's Snowsight](https://www.techtarget.com/news/Snowflake-to-offer-BI-capabilities-with-Snowsight/844562/)
+A news report on Snowflake adding basic built-in charts and dashboards, not meant to replace full BI tools.
+
+## [LTM home page](https://www.ltm.com/)
+The home page of LTM, formerly LTIMindtree, presenting its services, industries, news and client stories.
+
+## [Four types of AI](https://bernardmarr.com/what-are-the-four-types-of-ai/)
+Bernard Marr describes reactive, limited-memory, theory-of-mind and self-aware AI. Only the first two exist in full.
+
+## [AI accountability and third-party risk](https://www.informationweek.com/machine-learning-ai/ai-accountability-proceed-at-your-own-risk)
+Drawing on a Forrester report, the article advises vetting AI suppliers, documenting data and models and sharing accountability.
+
+## [BigQuery support in Databricks](https://www.databricks.com/blog/2020/07/31/announcing-support-for-google-bigquery-in-databricks-runtime-7-1.html)
+Databricks announces that its runtime 7.1 can read and write BigQuery data.
+
+## [How GPT-3 works](https://jalammar.github.io/how-gpt3-works-visualizations-animations/)
+Jay Alammar uses animations to show how the model learns to predict the next word and then generates text one token at a time.
+
+## [Inside Science archive](https://www.aip.org/inside-science)
+The archive of a science news service run by the American Institute of Physics, which has ended.
+
+## [When the pandemic confused AI models](https://www.technologyreview.com/2020/05/11/1001563/covid-pandemic-broken-ai-machine-learning-amazon-retail-fraud-humans-in-the-loop/)
+MIT Technology Review reports how sudden changes in buying and behaviour upset models trained on normal times, showing the need for human oversight.
+
+## [Open source in the cloud is hard](https://www.computerweekly.com/blog/Open-Source-Insider/Databricks-CEO-Managing-open-source-in-the-cloud-is-hard)
+A guest post by Databricks' Ali Ghodsi: the hard part is running a good cloud service, and restrictive licences are a mistake.
+
+## [MOSIP on GitHub](https://github.com/mosip)
+The code home of an open-source platform that countries can use to build digital identity systems.
+
+## [Delta Lake's transaction log](https://www.databricks.com/blog/2019/08/21/diving-into-delta-lake-unpacking-the-transaction-log.html)
+Databricks explains how an ordered log of commits gives Delta tables atomic changes, concurrency control and time travel.
+
+## [Cutting through CDP hype](https://www.cmswire.com/digital-experience/8-tips-for-cutting-through-the-customer-data-platform-hype/)
+Advice to start from business use cases, check data readiness, test with your own data and expand in steps.
+
+## [Azure fundamentals: cloud concepts](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/)
+A beginner learning path on cloud models, benefits and service types for the AZ-900 exam.
+
+## [Scoro home page](https://www.scoro.com/)
+The home page of software for services firms that combines projects, resourcing, time tracking, billing and reporting.
