@@ -1,6 +1,6 @@
 # Industry applications
 
-22 pages, newest share first. [Back to index](../README.md)
+21 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -30,9 +30,6 @@
 - [ITER CRYOSTAT / JUST LEAP / LARSEN &amp; TOUBRO](https://www.larsentoubro.com/corporate/iter-cryostat) – larsentoubro.com
   - Keywords: iter, cryostat, project, larsen, toubro
   - My note: Proud to be part of L&amp;T group What is the Cryostat? The Cryostat, a key part of the ITER fusion reactor facility, is the World’s largest Vacuum application Stainless Steel vessel. A fully welded cylindrical…
-- [Crypto Casinos Instant Withdrawal - Best BTC Casinos Ranked](https://det.life/) – det.life
-  - Keywords: crypto, casino, casinos, cashback, match
-  - My note: Are we looking at the tip of the Iceberg? What are the big challenges that are hidden underneath the simplicity? how do we overcome those challenges? How do we learn from the past? Timely and Powerful article
 
 ## 2022
 

@@ -1843,21 +1843,6 @@
   "last_shared": "2025-03-22"
  },
  {
-  "url": "https://det.life/",
-  "title": "Crypto Casinos Instant Withdrawal - Best BTC Casinos Ranked",
-  "site": "det.life",
-  "topic": "Industry applications",
-  "keywords": [
-   "crypto",
-   "casino",
-   "casinos",
-   "cashback",
-   "match"
-  ],
-  "unread": "",
-  "last_shared": "2025-03-19"
- },
- {
   "url": "https://www.ray.io/",
   "title": "Scale Machine Learning & AI Computing | Ray by Anyscale",
   "site": "ray.io",
@@ -1889,17 +1874,11 @@
  },
  {
   "url": "https://www.theregister.com/software/2025/01/20/aws-all-in-on-iceberg-until-customers-say-otherwise/1423609",
-  "title": "AWS all in on Iceberg until customers say otherwise",
+  "title": "theregister.com: software 2025 01 20 aws all in on iceberg until customers say otherwise 1423609",
   "site": "theregister.com",
   "topic": "Cloud, software and architecture",
-  "keywords": [
-   "iceberg",
-   "aws",
-   "data",
-   "ago",
-   "analytics"
-  ],
-  "unread": "",
+  "keywords": [],
+  "unread": "site does not allow automated reading",
   "last_shared": "2025-01-21"
  },
  {
@@ -1963,9 +1942,9 @@
   "topic": "AI agents",
   "keywords": [
    "agents",
+   "agent",
    "map",
    "landscape",
-   "december",
    "agentic"
   ],
   "unread": "",
@@ -2229,17 +2208,11 @@
  },
  {
   "url": "https://www.theregister.com/on-prem/2024/07/25/generative-ai-is-helping-ibms-mainframes-to-grow/1388009",
-  "title": "Generative AI is helping IBM’s mainframes to grow",
+  "title": "theregister.com: on prem 2024 07 25 generative ai is helping ibms mainframes to grow 1388009",
   "site": "theregister.com",
   "topic": "Generative AI and LLMs",
-  "keywords": [
-   "ibm",
-   "ago",
-   "days",
-   "revenue",
-   "percent"
-  ],
-  "unread": "",
+  "keywords": [],
+  "unread": "site does not allow automated reading",
   "last_shared": "2024-07-25"
  },
  {
@@ -2348,11 +2321,17 @@
  },
  {
   "url": "https://iot-analytics.com/what-ceos-talked-about-in-q2-2024/",
-  "title": "iot-analytics.com: what ceos talked about in q2 2024",
+  "title": "What CEOs talked about in Q2 2024: AI, data centers, and up-and-coming LLMs",
   "site": "iot-analytics.com",
-  "topic": "Business and strategy",
-  "keywords": [],
-  "unread": "could not be read (RemoteDisconnected)",
+  "topic": "Generative AI and LLMs",
+  "keywords": [
+   "data",
+   "islands",
+   "calls",
+   "republic",
+   "iot"
+  ],
+  "unread": "",
   "last_shared": "2024-06-30"
  },
  {
@@ -2623,11 +2602,14 @@
  },
  {
   "url": "https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3",
-  "title": "web.cvent.com: event e4603a8d 4318 458f ae74 2b8afb85907c",
+  "title": "PrestoCon Day 2024",
   "site": "web.cvent.com",
-  "topic": "Data engineering and platforms",
-  "keywords": [],
-  "unread": "could not be read (HTTPError)",
+  "topic": "Other",
+  "keywords": [
+   "prestocon",
+   "day"
+  ],
+  "unread": "",
   "last_shared": "2024-05-19"
  },
  {
@@ -4211,7 +4193,7 @@
   "site": "okt.to",
   "topic": "Data engineering and platforms",
   "keywords": [],
-  "unread": "too little readable text",
+  "unread": "could not be read (URLError)",
   "last_shared": "2020-10-17"
  },
  {
@@ -5058,7 +5040,7 @@
   "site": "okt.to",
   "topic": "Business and strategy",
   "keywords": [],
-  "unread": "too little readable text",
+  "unread": "could not be read (URLError)",
   "last_shared": "2019-12-01"
  },
  {
@@ -5250,7 +5232,7 @@
   "site": "okt.to",
   "topic": "Careers, learning and leadership",
   "keywords": [],
-  "unread": "too little readable text",
+  "unread": "could not be read (TimeoutError)",
   "last_shared": "2019-09-15"
  },
  {
@@ -5888,17 +5870,11 @@
  },
  {
   "url": "https://www.theregister.com/on-prem/2017/10/09/cisco-sells-data-virtualization-unit-to-tibco/1478108",
-  "title": "Cisco sells data virtualization unit to Tibco",
+  "title": "theregister.com: on prem 2017 10 09 cisco sells data virtualization unit to tibco 1478108",
   "site": "theregister.com",
-  "topic": "Cloud, software and architecture",
-  "keywords": [
-   "ago",
-   "days",
-   "data",
-   "cisco",
-   "tibco"
-  ],
-  "unread": "",
+  "topic": "Other",
+  "keywords": [],
+  "unread": "site does not allow automated reading",
   "last_shared": "2017-10-12"
  },
  {
@@ -6044,11 +6020,17 @@
  },
  {
   "url": "https://labs.google/",
-  "title": "labs.google: home page",
+  "title": "Google Labs: Google's home for AI experiments",
   "site": "labs.google",
-  "topic": "Machine learning and data science",
-  "keywords": [],
-  "unread": "too little readable text",
+  "topic": "Generative AI and LLMs",
+  "keywords": [
+   "google",
+   "experiments",
+   "music",
+   "labs",
+   "flow"
+  ],
+  "unread": "",
   "last_shared": "2017-07-28"
  },
  {
@@ -6691,27 +6673,27 @@
    "orignal",
    "vortex",
    "community",
-   "mode"
+   "purple"
   ],
   "unread": "",
   "last_shared": "2016-09-10"
  },
  {
   "url": "https://www.amazon.in/dp/8126562811",
-  "title": "amazon.in: dp 8126562811",
+  "title": "Amazon.in",
   "site": "amazon.in",
   "topic": "Data engineering and platforms",
   "keywords": [],
-  "unread": "could not be read (HTTPError)",
+  "unread": "too little readable text",
   "last_shared": "2016-09-10"
  },
  {
   "url": "https://www.amazon.in/dp/1454908270",
-  "title": "amazon.in: dp 1454908270",
+  "title": "Amazon.in",
   "site": "amazon.in",
   "topic": "Data engineering and platforms",
   "keywords": [],
-  "unread": "could not be read (HTTPError)",
+  "unread": "too little readable text",
   "last_shared": "2016-09-10"
  },
  {

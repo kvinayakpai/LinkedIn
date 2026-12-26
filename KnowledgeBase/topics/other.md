@@ -1,6 +1,6 @@
 # Other
 
-61 pages, newest share first. [Back to index](../README.md)
+63 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -38,6 +38,9 @@
 - [Definition of Doherty threshold](https://www.pcmag.com/encyclopedia/term/doherty-threshold) – pcmag.com
   - Keywords: doherty, threshold, response, definition, encyclopedia
   - My note: Doherty threshold A response time that does not exceed 400 milliseconds (4/10ths of a second). Conceived by Walter Doherty and Ahrvind Thadani, the Doherty threshold is an objective for keeping the user thoroughly…
+- [PrestoCon Day 2024](https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3) – web.cvent.com
+  - Keywords: prestocon, day
+  - My note: Waiting for the unveiling of one of the most promising open source SQL engines
 - [x.com: balajivis status 1791525727558578397](https://x.com/balajivis/status/1791525727558578397) – x.com
 - [The most important AI trends in 2024 (IBM Technology)](https://www.youtube.com/watch?v=sGZ6AlAnULc) – youtube.com
   - Keywords: important, trends, ibm, technology
@@ -150,6 +153,8 @@
 
 ## 2017
 
+- [theregister.com: on prem 2017 10 09 cisco sells data virtualization unit to tibco 1478108](https://www.theregister.com/on-prem/2017/10/09/cisco-sells-data-virtualization-unit-to-tibco/1478108) – theregister.com
+  - My note: Composite now part of Tibco
 - [Sign In - Udacity](https://auth.udacity.com/sign-in) – auth.udacity.com
   - Keywords: udacity, account
   - My note: If you are interested in learning the statistical algorithms used for Data Science and know a bit iof Python, then a very nice series on Udacity

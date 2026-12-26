@@ -109,7 +109,7 @@
 - [youtube.com: watch](https://www.youtube.com/watch?v=ak7e81mEeoI) – youtube.com
   - My note: LTIMindtree will help clients integrate Voicing.AI with their custom tools, knowledge bases - both structured or unstructured, CRM systems, and leading call management platforms and systems. This Agentic AI technology…
 - [AI Agents Landscape &amp; Ecosystem (December 2026): Complete Interactive Map](https://aiagentsdirectory.com/landscape) – aiagentsdirectory.com
-  - Keywords: agents, map, landscape, december, agentic
+  - Keywords: agents, agent, map, landscape, agentic
   - My note: Agent, Agent, everywhere
 - [Microsoft Launches 10 NEW AI Agents (Sam Witteveen)](https://www.youtube.com/watch?v=pcWKJ_yvf1M) – youtube.com
   - Keywords: microsoft, launches, agents, sam, witteveen

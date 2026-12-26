@@ -1,6 +1,6 @@
 # Cloud, software and architecture
 
-57 pages, newest share first. [Back to index](../README.md)
+56 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -35,8 +35,7 @@
 - [Technology / 2024 Stack Overflow Developer SurveyAll RespondentsProfessional DevelopersLearning to CodeOther CodersAll…](https://survey.stackoverflow.co/2024/technology) – survey.stackoverflow.co
   - Keywords: respondentsprofessional, developerslearning, codeother, codersall, admireddesired
   - My note: Found this to be very insightful. top 3 learning , PostegreSQL is the most popular database, AWS is the most used cloud and 22% of Microsoft Azure users and 24% of AWS users would like to use Google Cloud next year . So…
-- [AWS all in on Iceberg until customers say otherwise](https://www.theregister.com/software/2025/01/20/aws-all-in-on-iceberg-until-customers-say-otherwise/1423609) – theregister.com
-  - Keywords: iceberg, aws, data, ago, analytics
+- [theregister.com: software 2025 01 20 aws all in on iceberg until customers say otherwise 1423609](https://www.theregister.com/software/2025/01/20/aws-all-in-on-iceberg-until-customers-say-otherwise/1423609) – theregister.com
   - My note: Iceberg growing from strength to strength
 
 ## 2024
@@ -168,9 +167,6 @@
 
 ## 2017
 
-- [Cisco sells data virtualization unit to Tibco](https://www.theregister.com/on-prem/2017/10/09/cisco-sells-data-virtualization-unit-to-tibco/1478108) – theregister.com
-  - Keywords: ago, days, data, cisco, tibco
-  - My note: Composite now part of Tibco
 - [Trends in Cloud Computing: Who Uses AWS, Who Uses Azure? - Stack Overflow](https://stackoverflow.blog/2017/07/21/trends-cloud-computing-uses-aws-uses-azure) – stackoverflow.blog
   - Keywords: azure, questions, cloud, developers, aws
   - My note: Interesting article about cloud usage from stack overflow perspective

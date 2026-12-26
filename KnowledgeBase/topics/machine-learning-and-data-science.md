@@ -1,6 +1,6 @@
 # Machine learning and data science
 
-58 pages, newest share first. [Back to index](../README.md)
+57 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -110,8 +110,6 @@
 - [Every single Machine Learning course on the internet, ranked by your reviews](https://www.freecodecamp.org/news/every-single-machine-learning-course-on-the-internet-ranked-by-your-reviews-3c4a7b8026c0) – freecodecamp.org
   - Keywords: learning, machine, course, reviews, courses
   - My note: Nice artilce
-- [labs.google: home page](https://labs.google/) – labs.google
-  - My note: Found this interesting link which is at the intersection of Machine Learning &amp; Visualization
 - [AI²: an AI-driven predictive cybersecurity platform (MIT CSAIL)](https://www.youtube.com/watch?v=b6Hf1O_vpwQ) – youtube.com
   - Keywords: ai-driven, predictive, cybersecurity, platform, mit
   - My note: How AI can help Cyber Security and become a powerful aid to human analysts

@@ -1,6 +1,6 @@
 # Data engineering and platforms
 
-81 pages, newest share first. [Back to index](../README.md)
+80 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -67,8 +67,6 @@
 - [Apache XTable™ (Incubating)](https://xtable.apache.org/) – xtable.apache.org
   - Keywords: apache, xtable, table, delta, format
   - My note: OpenTable is now XTable
-- [web.cvent.com: event e4603a8d 4318 458f ae74 2b8afb85907c](https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3) – web.cvent.com
-  - My note: Waiting for the unveiling of one of the most promising open source SQL engines
 - [Populate data lakehouses easier than ever with DataStage support for Iceberg and Delta Lake table formats](https://community.ibm.com/community/user/blogs/caroline-garay/2024/04/17/populate-data-lakehouses-easier-than-ever-with-dat) – community.ibm.com
   - Keywords: data, formats, datastage, table, iceberg
   - My note: IBM's Watsonx.data is an open lakehouse now becomes more powerful with the addition of DataStage connectivity, it becomes easier to move data from any source on to Watsonx.data
@@ -243,11 +241,11 @@
   - Keywords: data, athena, queries, amazon, query
   - My note: I had written a blog that SQL is the tool most used in Data Science - so obviously thrilled to read this
 - [lightshow.lol: community](https://lightshow.lol/community/) – lightshow.lol
-  - Keywords: bulbs, orignal, vortex, community, mode
+  - Keywords: bulbs, orignal, vortex, community, purple
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
-- [amazon.in: dp 8126562811](https://www.amazon.in/dp/8126562811) – amazon.in
+- [Amazon.in](https://www.amazon.in/dp/8126562811) – amazon.in
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
-- [amazon.in: dp 1454908270](https://www.amazon.in/dp/1454908270) – amazon.in
+- [Amazon.in](https://www.amazon.in/dp/1454908270) – amazon.in
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
 - [Big data's biggest problem: It's too hard to get the data in - ZDNET](https://www.zdnet.com/article/big-datas-biggest-problem-its-too-hard-to-get-the-data-in/) – zdnet.com
   - Keywords: data, big, problem, zdnet, biggest
