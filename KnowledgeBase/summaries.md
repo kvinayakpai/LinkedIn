@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 111 of 554 pages.
+Progress: 129 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -336,3 +336,57 @@ The a16z authors update their reference designs for analytics, multimodal proces
 
 ## [IBM to acquire StreamSets and webMethods](https://newsroom.ibm.com/2023-12-18-IBM-to-Acquire-StreamSets-and-webMethods-Platforms-from-Software-AG)
 IBM announced in December 2023 that it would buy these two integration platforms from Software AG for €2.13 billion to strengthen its AI and hybrid cloud offerings.
+
+## [Fitting AI models in your pocket with quantization](https://stackoverflow.blog/2023/08/23/fitting-ai-models-in-your-pocket-with-quantization/)
+A Qualcomm-sponsored article explaining how storing a model's numbers at lower precision lets generative AI run on a phone, saving memory and power at some risk to accuracy.
+
+## [On-device AI and scaling generative AI](https://www.qualcomm.com/news/onq/2023/05/how-on-device-ai-is-enabling-generative-ai-to-scale)
+Qualcomm argues that splitting AI work between the cloud and devices is needed to control cost, and that it can also help speed and privacy.
+
+## [CNBC interview with IBM's Arvind Krishna](https://www.cnbc.com/2023/12/07/ibm-ceo-arvind-krishna-cnbc-interview.html#amp_tf=From%20%251%24s&aoh=17021067125698&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.cnbc.com%2F2023%2F12%2F07%2Fibm-ceo-arvind-krishna-cnbc-interview.html)
+The article describes IBM's bet on enterprise AI through watsonx, and Krishna's views on regulating by use and risk, job changes and what he sees as overhyped fears.
+
+## [Onetable: one dataset, several table formats](https://www.onehouse.ai/blog/onetable-hudi-delta-iceberg)
+Onehouse announces a feature that lets a Hudi table also be read as Iceberg or Delta without copying data, to reduce lock-in. At the time it was available only to its customers.
+
+## [Databricks: State of Data and AI](https://www.databricks.com/discover/state-of-data-ai)
+Databricks reports from its own customers that many more models are reaching production, that companies are tailoring language models with their own data and that smaller open models are popular.
+
+## [Informatica change data capture with Databricks](https://www.informatica.com/blogs/how-to-modernize-your-data-architecture-with-databricks-and-informatica-change-data-capture.html)
+A promotional post arguing that capturing only changed data keeps a lakehouse current more cheaply than repeated full copies.
+
+## [Moving from PowerCenter to the cloud](https://www.informatica.com/blogs/how-to-move-from-powercenter-to-the-cloud-faster-with-self-service-capabilities.html)
+Informatica describes a way to run existing PowerCenter workloads in the cloud, with a self-service tool that automates much of the migration.
+
+## [Data analytics in Indian tax administration](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1911271&reg=48&lang=2)
+A government press release saying analytics and AI are used in customs and tax work to flag risk, find evasion and prompt taxpayers to correct mismatches.
+
+## [Data gravity in the clouds](https://datagravitas.com/2010/12/07/data-gravity-in-the-clouds/)
+This 2010 post proposes that large bodies of data pull applications and services towards them, and reads Salesforce's database launch in that light.
+
+## [Data Product Canvas](https://www.datamesh-architecture.com/data-product-canvas)
+A worksheet for designing one data product at a time, covering its owning domain, users, data contract, sources, design and shared terms.
+
+## [State of AI Report 2022](https://www.stateof.ai/2022)
+Nathan Benaich and Ian Hogarth's annual review from just before ChatGPT, covering image generation, models that act, hardware, products, science, chip policy and safety.
+
+## [Data50: leading data startups](https://future.com/data50/)
+A list of 50 data startups with the authors' view that data management is among the fastest-growing areas of infrastructure spending.
+
+## [WebGPT](https://openai.com/index/webgpt/)
+OpenAI describes a model that browses the web and cites its sources, which improved factual answers. The authors note that citations can lend unearned authority.
+
+## [Oxipit ChestLink certification](https://oxipit.ai/news/first-autonomous-ai-medical-imaging-application/)
+Oxipit announces European certification for a tool that reports normal chest X-rays without a radiologist. The performance figures are the company's own.
+
+## [Data mesh architecture](https://www.datamesh-architecture.com/)
+A guide to giving data ownership to domain teams, treating data as a product, providing a self-serve platform and governing jointly. It stresses that this is mainly an organisational change.
+
+## [Data + AI Summit](https://www.databricks.com/dataaisummit)
+The home page of Databricks' conference, showing the next event, past speakers and sessions from 2026.
+
+## [Defining technical debt](https://mrpaulandrew.com/2022/01/27/defining-technical-debt/)
+Paul Andrew sorts technical debt into review fixes, deliberate shortcuts and changes forced by newer technology, and advises recording it honestly and planning to pay it down.
+
+## [What is a data product?](https://mrpaulandrew.com/2022/05/05/building-a-data-mesh-architecture-in-azure-part-8-what-is-a-data-product/)
+Paul Andrew places a data product where technical capability, business need and data requirements overlap, and treats it as a status a dataset earns over time.
