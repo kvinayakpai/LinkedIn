@@ -1,6 +1,6 @@
 # Machine learning and data science
 
-54 pages, newest share first. [Back to index](../README.md)
+63 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -11,8 +11,11 @@
 
 ## 2025
 
-- [- YouTube](https://www.youtube.com/watch?v=C3TqcUEFR58&si=rLgVRAfKkmwN1nbi) – youtube.com
-  - Keywords: youtube
+- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=a5q_nCj2wfyThSLn) – youtube.com
+  - Keywords: andrej, karpathy, summoning, ghosts, building
+  - My note: This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is part of a series of 10 posts about this video covering 10 of the topics that got discussed.…
+- [AI Snake Oil: What Artificial Intelligence Can Do, What It Can’t, and How to Tell the Difference (MIT Stone Center on Inequality &amp; Shaping…](https://www.youtube.com/watch?v=C3TqcUEFR58&si=rLgVRAfKkmwN1nbi) – youtube.com
+  - Keywords: snake, oil, artificial, intelligence, tell
   - My note: Currently reading this book AI SNAKE OIL What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference - by ARVIND NARAYANAN &amp; SAYASH KAPOOR So naturally I liked this video as it gives a glimpse of…
 - [TIME100 AI 2025: Priya Donti](https://time.com/collections/time100-ai-2025/7305884/priya-donti/) – time.com
   - Keywords: donti, power, priya, algorithms, grid
@@ -57,9 +60,19 @@
 - [The Apple Card Didn't 'See' Gender—and That's the Problem](https://www.wired.com/story/the-apple-card-didnt-see-genderand-thats-the-problem/) – wired.com
   - Keywords: gender, bias, apple, card, algorithm
   - My note: Should we use Gender and Race as part of algorithms? or shouldn't we? #algorithms #ai #ml #machinelearning #deeplearning #datascience #artificialintelligence
+- [Introducing the Next Generation Data Science Workspace / Keynote Spark + AI Summit 2020 (Databricks)](https://www.youtube.com/watch?v=HsfMmBfQtvI&feature=youtu.be) – youtube.com
+  - Keywords: introducing, next, generation, data, science
+  - My note: The next generation data science workspace
+- [Introducing the Next Generation Data Science Workspace / Keynote Spark + AI Summit 2020 (Databricks)](https://www.youtube.com/watch?v=HsfMmBfQtvI) – youtube.com
+  - Keywords: introducing, next, generation, data, science
+  - My note: The next generation data science workspace
 - [Our weird behavior during the pandemic is messing with AI models](https://www.technologyreview.com/2020/05/11/1001563/covid-pandemic-broken-ai-machine-learning-amazon-retail-fraud-humans-in-the-loop/) – technologyreview.com
   - Keywords: amazon, algorithms, behavior, buying, pandemic
   - My note: #aiml #ai #machinelearning #artificialintelligence #ml #datasciences #datascience #deeplearning #dataanalytics
+- [Get ready for TensorFlow Dev Summit 2020! (TensorFlow)](https://www.youtube.com/watch?v=pl_f83pvTGU&feature=youtu.be) – youtube.com
+  - Keywords: tensorflow, ready, dev, summit
+- [Get ready for TensorFlow Dev Summit 2020! (TensorFlow)](https://www.youtube.com/watch?v=pl_f83pvTGU) – youtube.com
+  - Keywords: tensorflow, ready, dev, summit
 
 ## 2019
 
@@ -93,6 +106,9 @@
 - [Transportation Planning &amp; Optimization Software / Mojro](https://www.mojro.com/) – mojro.com
   - Keywords: mojro, planning, logistics, plans, optimization
   - My note: Data Science Opportunity @ Mojro Role Senior Data Scientist Year of Experience 4 - 6 years Job Description We are looking for senior data scientist who will able to help us analyze large amount of data and build cutting…
+- [Adding a layer of AI to Threat Intelligence &amp; Hunting Operations (DSCI IN)](https://www.youtube.com/watch?v=TYUIQ-ziRqg) – youtube.com
+  - Keywords: adding, layer, threat, intelligence, hunting
+  - My note: Few weeks back I was at the Best Practices Meet of DSCI (Data Security Council of India – A NASSCOM body). I was part of a panel discussion on a topic mentioned in subject line I know it is a long video and you may not…
 - [Six years later, Coursera’s Andrew Ng returns with new Deep Learning courses](https://www.freecodecamp.org/news/six-years-later-courseras-andrew-ng-returns-with-new-deep-learning-courses-3c41b1e00647) – freecodecamp.org
   - Keywords: learning, courses, course, deep, coursera
   - My note: Andrew NG returns to coursera with a course on Deep Learning but at a cost of 3K per month. For serious learners, it's worth an investment. Beauty is no local installation required as Jupyter Notebook would be the front…
@@ -104,6 +120,12 @@
   - My note: Nice artilce
 - [labs.google: home page](https://labs.google/) – labs.google
   - My note: Found this interesting link which is at the intersection of Machine Learning &amp; Visualization
+- [AI²: an AI-driven predictive cybersecurity platform (MIT CSAIL)](https://www.youtube.com/watch?v=b6Hf1O_vpwQ) – youtube.com
+  - Keywords: ai-driven, predictive, cybersecurity, platform, mit
+  - My note: How AI can help Cyber Security and become a powerful aid to human analysts
+- [AI²: an AI-driven predictive cybersecurity platform (MIT CSAIL)](https://www.youtube.com/watch?v=b6Hf1O_vpwQ&feature=share) – youtube.com
+  - Keywords: ai-driven, predictive, cybersecurity, platform, mit
+  - My note: How AI can help Cyber Security and become a powerful aid to human analysts
 - [Models: From the Lab to the Factory - KDnuggets](https://www.kdnuggets.com/2017/04/models-from-lab-factory.html) – kdnuggets.com
   - Keywords: model, data, models, process, production
   - My note: Lab Vs Factory - Data Science perspective
@@ -119,6 +141,9 @@
 - [Alphabet's Eric Schmidt: Embrace Machine Learning](https://www.newsweek.com/2017/01/20/google-eric-schmidt-embrace-machine-learning-not-fear-it-540369.html) – newsweek.com
   - Keywords: learning, technology, machine, world, alphabet
   - My note: Though the title says Machine Learning - Its about change and not necessarily Machine Learning only - Technological advances to be more precise
+- [Data Science Lifecycle with Zeppelin and Spark (Spark Summit)](https://www.youtube.com/watch?v=J6Ei1RMG5Xo&feature=share) – youtube.com
+  - Keywords: spark, data, science, lifecycle, zeppelin
+  - My note: Data Science Notebooks is a fast evolving concept and Zeppelin supported by Apache foundation is a good bet
 - [Julia – A Fresh Approach to Numerical Computing](https://learn.microsoft.com/en-us/archive/blogs/machinelearning/julia-a-fresh-approach-to-numerical-computing) – learn.microsoft.com
   - Keywords: julia, computing, language, numerical, gpu
   - My note: Interesting article, got me to read more on - Data Science Notebook - Julia - Jupyter - Zeppelin

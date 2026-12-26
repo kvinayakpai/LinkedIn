@@ -1,12 +1,15 @@
 # Careers, learning and leadership
 
-46 pages, newest share first. [Back to index](../README.md)
+48 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
 
-- [- YouTube](https://www.youtube.com/watch?v=GQoz_guxxWE&si=qBJCFK1q7gw9rB-W) – youtube.com
-  - Keywords: youtube
+- [Data Leadership Forum Context Intelligence (LTM)](https://www.youtube.com/watch?v=5HBEchQzQ5A&feature=youtu.be) – youtube.com
+  - Keywords: data, leadership, forum, context, intelligence
+  - My note: Confirmatory bias, this is something that keeps presenting itself to me and this is the latest instance. I have been running experiments across different datasets from different domains to see what does it take to get…
+- [Full: Andrew Ng On AI Job Fears, ChatGPT's Learning Risks, Big Tech's AI Hype &amp; Agentic AI (NDTV Profit)](https://www.youtube.com/watch?v=GQoz_guxxWE&si=qBJCFK1q7gw9rB-W) – youtube.com
+  - Keywords: full, andrew, job, fears, chatgpt
   - My note: Finally completed listening to Andrew Ng’s fireside at the NDTV World Summit ( Notes created by Gemini) With so much noise about AI taking away everyone's jobs, his perspective is practical, honest, and grounded in…
 - [Indians in Silicon Valley: caught between Donald Trump and AI](https://www.thehindu.com/society/indians-in-silicon-valley-politics-donald-trump-jobs-artificial-intelligence/article70473686.ece) – thehindu.com
   - Keywords: valley, indians, silicon, agarwal, trump
@@ -20,11 +23,11 @@
 - [AI is already changing the corporate org chart / Fortune](https://fortune.com/2025/08/07/ai-corporate-org-chart-workplace-agents-flattening/) – fortune.com
   - Keywords: roles, fortune, middle, company, management
   - My note: Must read article for mid- level managers This doesn’t mean that entire jobs will be replaced, but it could mean employees’ roles become more diverse and take on tasks outside their normal scope of duties, or even their…
-- [- YouTube](https://www.youtube.com/watch?v=RNJCfif1dPY&si=TAViNv2a1iv2nMyx) – youtube.com
-  - Keywords: youtube
+- [Andrew Ng: Building Faster with AI (Y Combinator)](https://www.youtube.com/watch?v=RNJCfif1dPY&si=TAViNv2a1iv2nMyx) – youtube.com
+  - Keywords: andrew, building, faster, combinator
   - My note: Some of the lines I liked, compiled with help from NoteGPT , some screen grabs in comments 1. Speed of execution is the ultimate currency for startup success in the AI era. 2. Concrete ideas spark rapid progress; vague…
 - [Someone Experimented With a 1997 Processor and Showed That Only 128 MB of Ram Were Needed to Run a Modern AI](https://indiandefencereview.com/someone-experimented-with-a-1997-processor-and-showed-that-only-128-mb-of-ram-were-needed-to-run-a-modern-ai/) – indiandefencereview.com
-  - Keywords: run, modern, model, bitnet, reply
+  - Keywords: run, modern, model, bitnet, hardware
   - My note: Do you really need Modern hardware to run Modern AI?
 - [AI For Everyone](https://www.coursera.org/learn/ai-for-everyone) – coursera.org
   - Keywords: minutes, course, learning, week, machine
@@ -35,14 +38,17 @@
 
 ## 2024
 
+- [2024 Commencement Address by Roger Federer at Dartmouth (Dartmouth)](https://www.youtube.com/watch?v=pqWUuYTcG-o&si=kvAnMIb3QXnWajtW) – youtube.com
+  - Keywords: dartmouth, commencement, address, roger, federer
+  - My note: Very nicely articulated his life lessons Summary created by Copilot on Edge Video summary Roger Federer delivers a commencement speech to the Dartmouth College Class of 2024, sharing his experiences and lessons learned…
 - [Elon Musk fired 80% of Twitter, and Silicon Valley companies adopted the practice, finds report / Company Business News](https://www.livemint.com/companies/news/elon-musk-fired-80-percent-of-twitter-x-silicon-valley-companies-meta-amazon-google-microsoft-adopted-practice-report/amp-11718252374022.html) – livemint.com
   - Keywords: musk, news, twitter, price, elon
   - My note: .....Silicon Valley giants, from Meta to Google, Microsoft, and Amazon, combined have slashed scores of jobs — 165,269 in 2022, 263,180 in 2023, and 96,551 in 2024 (so far), according to data on layoffs. The bulk of the…
 
 ## 2023
 
-- [- YouTube](https://www.youtube.com/watch?v=Bvj-I7ouCQM&si=eBT99mQbGJjYVcsg) – youtube.com
-  - Keywords: youtube
+- ['2nd Fastest Enrollment of Gen AI Course From India', Says Andrew NG, Co-Founder, Coursera (moneycontrol)](https://www.youtube.com/watch?v=Bvj-I7ouCQM&si=eBT99mQbGJjYVcsg) – youtube.com
+  - Keywords: fastest, enrollment, gen, course, india
   - My note: India accounted for 20,000 of the total 90,000 learners on Generative AI for everyone course in Coursera , in the first month of Launch. As per a research India has the highest AI skill penetration globally Regulations…
 - [coursera.org: account accomplishments verify 5Q69DMXLGMG4](https://www.coursera.org/account/accomplishments/verify/5Q69DMXLGMG4?utm_source=ln&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course) – coursera.org
   - My note: It was a great experience learning from the master, needless to say it was a great experience 🙏 Learnt that Indians accounted for 20,000 of the 90,000 that enrolled for this course in the first month of Launch For those…
@@ -64,7 +70,7 @@
 - [okt.to: jDw9WC](https://okt.to/jDw9WC) – okt.to
   - My note: Mindtree builds upon its strong growth momentum with yet another outstanding quarter. For details, please visit: Maintains EBITDA margin at 20.5% while making aggressive investments in further expanding domain, digital…
 - [Beyond Platform, Beyond Purpose - Witopia](https://witopia.in/beyond-platform-beyond-purpose/) – witopia.in
-  - Keywords: reply, subroto, kalyan, sir, bagchi
+  - Keywords: subroto, kalyan, sir, bagchi, wipro
   - My note: The best leaders are experienced by those around them – and cannot be boxed into a category, which is what the best tools try to do. - Kalyan Banerjee Sir great write up. The image left me with two feelings, sadness…
 - [okt.to: T2tGvw](https://okt.to/T2tGvw) – okt.to
   - My note: What is the right mix of human and artificial intelligence? Our data &amp; intelligence team has the experience to help companies leverage #technology to build business resiliency. Learn how a solid #data-driven foundation…

@@ -1,6 +1,6 @@
 # Analytics and BI
 
-11 pages, newest share first. [Back to index](../README.md)
+12 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -30,6 +30,9 @@
 
 ## 2018
 
+- [tableau sep demo (Super AI)](https://www.youtube.com/watch?v=j3cZYxCWWwk&feature=share) – youtube.com
+  - Keywords: tableau, sep, demo, super
+  - My note: Future of Data Analysis - Talk to a bot and it talks back with data on a dashboard
 - [Supercharging Visualization with Apache Arrow - KDnuggets](https://www.kdnuggets.com/2018/01/supercharging-visualization-apache-arrow.html#.WlBkL3fWFnI.linkedin) – kdnuggets.com
   - Keywords: data, arrow, apache, web, visualization
   - My note: Future of visualization, Arrow, Java script, graphistry using the power of GPUS

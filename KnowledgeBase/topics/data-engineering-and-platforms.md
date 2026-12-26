@@ -1,6 +1,6 @@
 # Data engineering and platforms
 
-70 pages, newest share first. [Back to index](../README.md)
+81 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -12,11 +12,11 @@
 
 ## 2025
 
-- [- YouTube](https://www.youtube.com/watch?v=JD0Zo6LvUKo&si=S85sdYNPZOQZS9al) – youtube.com
-  - Keywords: youtube
+- [Embeddings, AI, and SQL Server 2025 with David Mauri, in Mr. Maeda's Cozy AI Kitchen (Microsoft Developer)](https://www.youtube.com/watch?v=JD0Zo6LvUKo&si=S85sdYNPZOQZS9al) – youtube.com
+  - Keywords: embeddings, sql, server, david, mauri
   - My note: Nowadays, when I listen to a video, instead of making manual notes, I rely on NoteGPT to generate the notes. Then I read through the notes from different angles, like free flowing text or bulletted points which aids in…
-- [- YouTube](https://www.youtube.com/watch?v=55YWp8CpjKw&si=umuuRXfXDhjWj2O8) – youtube.com
-  - Keywords: youtube
+- [Behind the Cape / Exploring Snowflake Cortex AI With Karthik Raman (Snowflake Developers)](https://www.youtube.com/watch?v=55YWp8CpjKw&si=umuuRXfXDhjWj2O8) – youtube.com
+  - Keywords: snowflake, behind, cape, exploring, cortex
   - My note: Nice interview with Karthik Raman Some of the lines I liked, compiled with help from NoteGPT 1. Snowflake Cortex AI turns raw data into actionable intelligence without moving a single byte outside the platform. 2.…
 - [Databricks to Acquire Neon in USD 1 Billion Deal to Power AI Agent Workflows with Serverless Postgres](https://india.entrepreneur.com/news-and-trends/databricks-to-acquire-neon-in-usd-1-billion-deal-to-power/491664) – india.entrepreneur.com
   - Keywords: databricks, neon, data, postgres, usd
@@ -43,6 +43,9 @@
   - My note: This article is a must read for you if you are a Data analytics enthusiast, it's immaterial if you are using Databricks or Snowflake, focusing on governance, security or QI, if you are interested in open table formats,…
 - [Delivering superior price-performance and enhanced data management for AI with IBM watsonx.data](https://www.ibm.com/new/announcements/delivering-superior-price-performance-and-enhanced-data-management-for-ai-with-ibm-watsonx-data) – ibm.com
   - Keywords: data, ibm, watsonx, query, enterprises
+  - My note: Three key Watsonx.data 2.0 release announcements at Prestocon 1) Optimizerplus that’s a setting part of IBM Watsonx.data is the secret sauce of IBM’s experience of improving query performance over past few decades It…
+- [Presto C++ and IBM watsonx.data for the Open Data Lakehouse (Presto Foundation)](https://www.youtube.com/watch?v=8Qa4kp1zjik&si=sUtXdR3u7fB4sYKN) – youtube.com
+  - Keywords: presto, data, ibm, watsonx, open
   - My note: Three key Watsonx.data 2.0 release announcements at Prestocon 1) Optimizerplus that’s a setting part of IBM Watsonx.data is the secret sauce of IBM’s experience of improving query performance over past few decades It…
 - [A Brief History of Modern Data Stack](https://www.dataengineeringweekly.com/p/a-brief-history-of-modern-data-stack) – dataengineeringweekly.com
   - Keywords: data, stack, modern, next-gen, infrastructure
@@ -76,15 +79,33 @@
 - [Velox: Meta’s Unified Execution Engine - Meta Research](https://research.facebook.com/publications/velox-metas-unified-execution-engine/) – research.facebook.com
   - Keywords: data, meta, velox, execution, engines
   - My note: Over the last few days, I have been on my learning journey on Presto, Prestissimo, Velox and Umbra. - I would recommend the reading and listening to the database geeks who want to understand what happens deep down.…
+- [Keynote: Presto at IBM - Leaning into Open Source for the Open Data Lakehouse - Vikram Murali, IBM (Presto Foundation)](https://www.youtube.com/watch?si=yqrQ4OyrW-fdMd7O&v=W4bGGFttAZc&feature=youtu.be) – youtube.com
+  - Keywords: presto, ibm, open, keynote, leaning
+  - My note: I feel that Prestissimo could revolutionize the data lakehouse market if these improvements continue at the same pace
+- [Vector Database Explained / What is Vector Database? (codebasics)](https://www.youtube.com/watch?v=72XgD322wZ8&si=SGmluN_ZYhiBX4kk) – youtube.com
+  - Keywords: vector, database, explained, codebasics
+  - My note: Very nicely explained
+- [Velox: An Open-source Unified Execution Engine (Deepak Majeti) (CMU Database Group)](https://www.youtube.com/watch?si=u_elEpwobbIDnhAT&v=WBvTHAUMLYU&feature=youtu.be) – youtube.com
+  - Keywords: velox, open-source, unified, execution, engine
+  - My note: Over the last few days, I have been on my learning journey on Presto, Prestissimo, Velox and Umbra. - I would recommend the reading and listening to the database geeks who want to understand what happens deep down.…
+- [Introduction to Prestissimo - Aditi Pandit, IBM (Ahana team) (Presto Foundation)](https://www.youtube.com/watch?si=TWDIruvvpL2wIPht&v=h3xQsfH_KdA&feature=youtu.be) – youtube.com
+  - Keywords: introduction, prestissimo, aditi, pandit, ibm
+  - My note: Over the last few days, I have been on my learning journey on Presto, Prestissimo, Velox and Umbra. - I would recommend the reading and listening to the database geeks who want to understand what happens deep down.…
 - [Emerging Architectures for Modern Data Infrastructure / Andreessen Horowitz](https://a16z.com/emerging-architectures-for-modern-data-infrastructure/) – a16z.com
   - Keywords: data, systems, platform, infrastructure, stack
   - My note: Very interesting compilation
+- [Data Lakehouse Architecture &amp; Use-Cases (IBM Technology)](https://www.youtube.com/watch?v=hB6olelYhr0&si=cGd-cIaJ-0KBc-LD) – youtube.com
+  - Keywords: data, lakehouse, architecture, use-cases, ibm
+  - My note: Watsonx.data - very nicely explained
 
 ## 2023
 
 - [Announcing Onetable](https://www.onehouse.ai/blog/onetable-hudi-delta-iceberg) – onehouse.ai
   - Keywords: data, hudi, table, onehouse, tables
   - My note: If you have two vendors supporting Delta, two supporting Iceberg and one supporting all three, it's going to be fun to watch what happens
+- [Fivetran Demo: Move Data between SAP and Snowflake Using Fivetran LDP (Fivetran)](https://www.youtube.com/watch?v=Pnf8BTnfhjs&feature=share) – youtube.com
+  - Keywords: fivetran, demo, move, data, sap
+  - My note: David Millman - Makes this appear simple. But anyone who has worked on getting data out of SAP would know what it takes
 - [How to Modernize Your Data Architecture With Databricks and Informatica Change Data Capture](https://www.informatica.com/blogs/how-to-modernize-your-data-architecture-with-databricks-and-informatica-change-data-capture.html) – informatica.com
   - Keywords: data, informatica, databricks, cdc, analytics
   - My note: Databricks and Informatica come together to enable real time analytics
@@ -94,6 +115,9 @@
 - [Data Mesh Architecture: Designing Data Products](https://www.datamesh-architecture.com/data-product-canvas) – datamesh-architecture.com
   - Keywords: data, product, products, canvas, domain
   - My note: Data Mesh is one of the most interesting concepts being discussed over past 3 years, would hit its prime in the next couple of years. This team has started implementing Data Mesh, and it is evident by the clearly…
+- [Data Mesh in Action – Building Data Mesh Architecture Pattern with LTI Canvas Alcazar (Databricks)](https://www.youtube.com/watch?v=qVbRx6717qY&feature=youtu.be) – youtube.com
+  - Keywords: data, mesh, action, building, architecture
+  - My note: Implementing Data Mesh on Databricks Lakehouse
 - [Data Mesh Architecture](https://www.datamesh-architecture.com/) – datamesh-architecture.com
   - Keywords: data, domain, team, teams, mesh
   - My note: One of the most interesting concepts being discussed over past 3 years, would hit its prime in the next couple of years
@@ -142,11 +166,14 @@
 - [Accelerating Queries and Reducing Data Transfer with Databricks’ New BigQuery Connector](https://www.databricks.com/blog/2020/07/31/announcing-support-for-google-bigquery-in-databricks-runtime-7-1.html) – databricks.com
   - Keywords: data, bigquery, databricks, google, transfer
   - My note: Interesting development for Databricks Enthusiasts working on GCP
-- [- YouTube](https://www.youtube.com/watch?v=g11y-kJHr3I&feature=share) – youtube.com
-  - Keywords: youtube
+- [Realizing the Vision of the Data Lakehouse / Ali Ghodsi / Keynote Spark + AI Summit 2020 (Databricks)](https://www.youtube.com/watch?v=g11y-kJHr3I&feature=share) – youtube.com
+  - Keywords: realizing, vision, data, lakehouse, ali
   - My note: Simple overview of how Data Lakehouse pattern developed from Data Warehouses, Data Lakes, the nine challenges that traditional data lakes had and how Delta Lake solves them. While This is something which all people…
-- [- YouTube](https://www.youtube.com/watch?v=p4PkA2huzVc&feature=share) – youtube.com
-  - Keywords: youtube
+- [Delta Engine: High Performance Query Engine for Delta Lake / Keynote Spark + AI Summit 2020 (Databricks)](https://www.youtube.com/watch?v=o54YMz8zvCY&feature=share) – youtube.com
+  - Keywords: delta, engine, high, performance, query
+  - My note: Amazing journey in to what is under the hood of the Delta Engine, a journey in to how CPUs continue to be bottleneck, How workloads have changed and genesis of Photon from a paper in 2005 around Hyper-Pipelining Query…
+- [Introducing Apache Spark 3.0 / Matei Zaharia and Brooke Wenig / Keynote Spark + AI Summit 2020 (Databricks)](https://www.youtube.com/watch?v=p4PkA2huzVc&feature=share) – youtube.com
+  - Keywords: spark, introducing, apache, matei, zaharia
   - My note: The journey of Spark narrated by the person who wrote it first, Matei Zaharia. Interesting things learnt 1) 68% of the commands on Databricks today are in Python, compared to 18% in SQL follwed by 11% in Scala and 3% in…
 - [okt.to: Jm5zcy](https://okt.to/Jm5zcy) – okt.to
   - My note: Join us for the #Cloud Data Lake event led by #Databricks. Our digital experts will walk through “how to make #AI Pervasive through Collaborative Intelligence and #Analytics”. Register Now: Virtual Workshop AWS Dev Day…
@@ -164,6 +191,12 @@
 - [AWS data lake and data warehouse options for the cloud](https://www.techtarget.com/news/AWS-data-lake-and-data-warehouse-options-for-the-cloud/865036/) – techtarget.com
   - Keywords: data, aws, lake, redshift, lakes
   - My note: Must read for Data Enthusiasts, working on AWS ecosystem - For continuous data ingestion workloads, Glue is a great extract, transform and load (ETL) framework. When the data ingestion is event-based and infrequent, it…
+
+## 2018
+
+- [Getting Started - Architecture &amp; Key Concepts (Snowflake Inc.)](https://www.youtube.com/watch?v=dZlBCLLL7UA&feature=share) – youtube.com
+  - Keywords: getting, started, architecture, key, concepts
+  - My note: Future of data warehouse is in the cloud and Snowflake is one of the three major players. This video explains the architecture in a simple illustrative manner in 6 minutes
 
 ## 2017
 
@@ -198,6 +231,9 @@
 - [R for Big Data / Xmind Template](https://templates.xmind.com/templates/r-for-big-data-lkf2) – templates.xmind.com
   - Keywords: data, template, big, xmind, packages
   - My note: Very nice graphical representation about R for big data
+- [Data Science Lifecycle with Zeppelin and Spark (Spark Summit)](https://www.youtube.com/watch?v=J6Ei1RMG5Xo) – youtube.com
+  - Keywords: spark, data, science, lifecycle, zeppelin
+  - My note: Zeppelin and Spark
 - [The Rise of the Data Engineer](https://www.freecodecamp.org/news/the-rise-of-the-data-engineer-91be18f1e603) – freecodecamp.org
   - Keywords: data, engineering, engineer, warehouse, engineers
   - My note: Interesting read - Data Engineer needs SQL, Database skills, Data Modeling and ETL skills - So DW/BI specialists, you must read this - You are already Data Engineers, now it is time to become aware of that
@@ -208,7 +244,7 @@
   - Keywords: data, athena, queries, amazon, query
   - My note: I had written a blog that SQL is the tool most used in Data Science - so obviously thrilled to read this
 - [lightshow.lol: community](https://lightshow.lol/community/) – lightshow.lol
-  - Keywords: bulbs, orignal, vortex, community, purple
+  - Keywords: bulbs, orignal, vortex, community, mode
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
 - [Amazon.in](https://www.amazon.in/dp/8126562811) – amazon.in
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…

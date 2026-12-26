@@ -1,6 +1,6 @@
 # Cloud, software and architecture
 
-50 pages, newest share first. [Back to index](../README.md)
+59 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -8,8 +8,8 @@
 - [IBM's Quantum Computer Completes in 19 Seconds What Could Take a Supercomputer a Century](https://www.sciencealert.com/ibms-quantum-computer-completes-in-19-seconds-what-could-take-a-supercomputer-a-century) – sciencealert.com
   - Keywords: quantum, computer, supercomputer, classical, processor
   - My note: You would need to read the article to understand what Super Computers can do, and then read the heading again IBM's Quantum Computer Completes in 19 Seconds What Could Take a Supercomputer a Century Quantum computing…
-- [- YouTube](https://www.youtube.com/watch?v=g-CD1d0q01I&si=JnMDZdMTY4Q9oNrU) – youtube.com
-  - Keywords: youtube
+- [Stanford CS Professor: AI Can Code. That’s Why You Should Learn / Chris Piech (EO)](https://www.youtube.com/watch?v=g-CD1d0q01I&si=JnMDZdMTY4Q9oNrU) – youtube.com
+  - Keywords: stanford, professor, code, learn, chris
   - My note: If you are starting your career now, or looking at starting in few years, or if you are using coding assistants z , there are key messages here Thanks Rahul Bhave for sharing Summary created by Gemini I recently…
 - [C++ creator says AI writes rubbish code, senior coders preferring retirement instead of dealing with it](https://www.indiatoday.in/technology/news/story/c-creator-says-ai-writes-rubbish-code-senior-coders-preferring-retirement-instead-of-dealing-with-it-2914417-2026-05-20) – indiatoday.in
   - Keywords: code, senior, creator, coders, coding
@@ -17,8 +17,8 @@
 - [On Recursive Self-Improvement (Part I)](https://www.hyperdimensional.co/p/on-recursive-self-improvement-part) – hyperdimensional.co
   - Keywords: research, automation, researchers, engineering, automated
   - My note: Thanks Bablu Lawrence for sharing this insightful series write-up created with help from Gemini Headline: When AI builds AI, who holds the blueprint? We are witnessing a quiet but monumental shift in the frontier AI…
-- [- YouTube](https://www.youtube.com/watch?v=n1E9IZfvGMA&si=FB33vVdq_jU1gC4e) – youtube.com
-  - Keywords: youtube
+- [Dario Amodei — “We are near the end of the exponential” (Dwarkesh Patel)](https://www.youtube.com/watch?v=n1E9IZfvGMA&si=FB33vVdq_jU1gC4e) – youtube.com
+  - Keywords: dario, amodei, near, end, exponential
   - My note: If you want to develop a better understanding of the AI space, do spend 150 minutes Used Gemini to create a summary  The End of the Exponential: Amodei argues that we are approaching the final stages of the current…
 
 ## 2025
@@ -26,11 +26,11 @@
 - [2025 Stack Overflow Developer SurveyAll RespondentsAll RespondentsAll RespondentsDesired and AdmiredAll RespondentsAll RespondentsAll…](https://survey.stackoverflow.co/2025/) – survey.stackoverflow.co
   - Keywords: respondentsall, developers, tools, stack, overflow
   - My note: Very interesting Survey. Here are few things I liked noted AI everywhere, but it is not yet completely trusted Python has become more popular, but not #1 as expected, and behind SQL, which is also not #1 😊 More people…
-- [- YouTube](https://www.youtube.com/watch?v=-HWNc-Hd90U&si=2AlpME4wQL3U87QS) – youtube.com
-  - Keywords: youtube
+- [The AI Blueprint for the Next Decade / BUILD 2025 Luminary Conversation (Snowflake Inc.)](https://www.youtube.com/watch?v=-HWNc-Hd90U&si=2AlpME4wQL3U87QS) – youtube.com
+  - Keywords: blueprint, next, decade, build, luminary
   - My note: Just finished listening to this interesting conversation and used Gemini to pick my favourite quotes This one is my favourite  the best model is your business model — Swami Sivasubramanian And here are some more  I…
-- [- YouTube](https://www.youtube.com/watch?v=lXUZvyajciY&si=cod-s3hdZqoN2A6y) – youtube.com
-  - Keywords: youtube
+- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=cod-s3hdZqoN2A6y) – youtube.com
+  - Keywords: andrej, karpathy, summoning, ghosts, building
   - My note: This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is part of a series of 10 posts about this video covering 10 of the topics that got discussed.…
 - [Resources](https://www.denodo.com/en/resources) – denodo.com
   - Keywords: denodo, data, resources, solution, brief
@@ -49,11 +49,17 @@
 - [A First Look at S3 (Iceberg) Tables](https://meltware.com/2024/12/04/s3-tables.html) – meltware.com
   - Keywords: iceberg, table, tables, catalog, aws
   - My note: Very interesting article around S3 tables, Iceberg Compaction and catalog
-- [- YouTube](https://www.youtube.com/watch?v=2e29cIe8y5A&si=mTxRS_-_qa435Tbt) – youtube.com
-  - Keywords: youtube
+- [Diving into Presto 2 0 benchmark internals at IBM – Presto C++ and Query Optimizer results (Presto Foundation)](https://www.youtube.com/watch?v=2e29cIe8y5A&si=mTxRS_-_qa435Tbt) – youtube.com
+  - Keywords: presto, diving, benchmark, internals, ibm
   - My note: Details of the benchmarking results that I was waiting for a long time. Thanks Ashok Kumar Vandit Dholakia, Sabarikannan Chinnaguruswamy, Sivagnanam Kumaravel,sivasailam vellaisamy Video highlights generated by Copilot…
+- [TSC Keynote (Presto Foundation)](https://www.youtube.com/watch?v=1KKqIAp5XHk&si=WadjvkZ23eE__Obu) – youtube.com
+  - Keywords: tsc, keynote, presto, foundation
+  - My note: Part I liked most is the analysis of MAD Landscape Summary generated by Co-Pilot on Edge PART 1Video summary This video is a keynote presentation at Presto Con Day by Timyan, the TSC chair of the Presto project. He…
 - [MSN](https://www.msn.com/en-in/news/other/microsoft-ceo-satya-nadella-doesn-t-like-the-word-ai-here-s-why/ar-BB1od4IU?ocid=socialshare) – msn.com
   - My note: Now it's not AI anymore - says Satya Nadella 😊 Interesting times..... Furthermore, Satya Nadella also explained that the capabilities displayed by AI software do not have the potential to be equivalent to human…
+- [ELI5: Velox (Meta Open Source)](https://www.youtube.com/watch?v=T9NMWN7vuSc&si=Ja94R6eVvP2U9uac) – youtube.com
+  - Keywords: eli, velox, meta, open, source
+  - My note: The Execution Engine underneath Presto 2.0 performance
 - [IBM Champion Spotlight: Potlacheruvu Venugopal](https://community.ibm.com/community/user/blogs/namitha-k/2024/03/20/ibm-champion-spotlightpotlacheruvu-venugopal) – community.ibm.com
   - Keywords: ibm, community, champion, potlacheruvu, venugopal
   - My note: Congratulations Venu Gopal Potlacheruvu 👏👏👏. This is inspirational
@@ -108,6 +114,9 @@
   - My note: News Flash! Mindtree has been named Leader for providing Public #Cloud Consulting and Transformation #Services and Managed Public Cloud Services for the U.S in ISG Provider Lens. Its strategic partnership with…
 - [okt.to: VBY0vZ](https://okt.to/VBY0vZ) – okt.to
   - My note: News Flash! Mindtree has been named Leader for providing Public #Cloud Consulting and Transformation #Services and Managed Public Cloud Services for the U.S in ISG Provider Lens. Its strategic partnership with…
+- [Dean Paron shows the impact of the new Azure Stack Edge Rugged Series (Microsoft Bay Area)](https://www.youtube.com/watch?v=ciSkeL7nZ8U&feature=share) – youtube.com
+  - Keywords: dean, paron, shows, impact, azure
+  - My note: Amazes me every time I see this. AI on the edge is going to be a reality soon for everyone #AI #edgecomputing #AIonEdge
 - [Databricks CEO: Managing open source in the cloud is hard](https://www.computerweekly.com/blog/Open-Source-Insider/Databricks-CEO-Managing-open-source-in-the-cloud-is-hard) – computerweekly.com
   - Keywords: open, source, cloud, software, data
   - My note: Open Source and cloud - Two of the hottest topics in the market.
@@ -116,6 +125,12 @@
 - [Modular Open Source Identity Platform](https://github.com/mosip) – github.com
   - Keywords: mosip, data, repository, public, registration
   - My note: Easy to fix bugs listed to encourage participation
+- [MOSIP Open Source Day (IIIT-Bangalore)](https://www.youtube.com/watch?v=cd2NkVEFajk&feature=youtu.be) – youtube.com
+  - Keywords: mosip, open, source, day, iiit-bangalore
+  - My note: MOSIP 1.0 launch
+- [MOSIP Open Source Day (IIIT-Bangalore)](https://www.youtube.com/watch?v=cd2NkVEFajk) – youtube.com
+  - Keywords: mosip, open, source, day, iiit-bangalore
+  - My note: MOSIP 1.0 launch
 - [Introduction to Cloud Infrastructure: Describe Cloud Concepts - Training](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/) – learn.microsoft.com
   - Keywords: cloud, azure, infrastructure, concepts, describe
   - My note: One of the simplest explanations of VM Vs Container Vs Serverless #continouslearning
@@ -140,12 +155,24 @@
 
 - [awsome-day-online](https://aws.amazon.com/events/awsome-day/awsome-day-online/) – aws.amazon.com
   - Keywords: cloud, aws, awsome, day, online
+- [Snehal Zaveri, Computer World S.P.C &amp; Manoj Karanth, Mindtree / AWS Summit Bahrain (SiliconANGLE theCUBE)](https://www.youtube.com/watch?v=sX2a5WSdGio&feature=share) – youtube.com
+  - Keywords: snehal, zaveri, computer, world, manoj
+  - My note: Manoj Karanth - Interview as part of AWS Summit in Baharain, What does this mean to the region? Will this help them leapfrog their tech journey? Will Cloud Native solutions be the norm? How does GDPR play a role
+- [Introduction To Exin Cloud Computing / Exin Cloud Computing Foundation / Simplilearn (Simplilearn)](https://www.youtube.com/watch?v=A8_9hwC4jO4&feature=share) – youtube.com
+  - Keywords: exin, cloud, computing, simplilearn, introduction
+  - My note: If you want to learn about cloud computing from scratch and have 45 minutes, this is worth the time
+- [Cloud Computing : An Inspiring True Story (TechThali)](https://www.youtube.com/watch?v=eCv7EA9UpxY&feature=share) – youtube.com
+  - Keywords: cloud, computing, inspiring, true, story
+  - My note: An interesting story, 150 years of data, moved to cloud in 24 hours at a cost of $240
 - [Azure AI Apps and Agents / Microsoft Azure](https://azure.microsoft.com/en-us/solutions/ai/) – azure.microsoft.com
   - Keywords: azure, microsoft, agents, agent, foundry
   - My note: Sort out the trends and topics that will have lasting value to you as a data scientist—including an assessment of the opportunities and pitfalls of various technologies and a projection of which ones will have the…
 - [Cloud computing to pave the way for Saudi’s digital transformation](https://saudigazette.com.sa/article/527742/BUSINESS/Cloud-computing-to-pave-the-way-for-Saudis-digital-transformation) – saudigazette.com.sa
   - Keywords: saudi, cloud, computing, pave, digital
   - My note: Digital economy will be worth over $100 trillion globally by 2025,
+- [The Illustrated Children's Guide to Kubernetes (Deis, Inc.)](https://www.youtube.com/watch?v=4ht22ReBjno) – youtube.com
+  - Keywords: illustrated, children, guide, kubernetes, deis
+  - My note: Learn about Kubernetes in 10 minutes Either read it or watch it
 
 ## 2017
 

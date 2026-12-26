@@ -1,6 +1,6 @@
 # Business and strategy
 
-77 pages, newest share first. [Back to index](../README.md)
+79 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -11,6 +11,9 @@
 - [Blinkit leads India’s quick commerce race in product availability, beats Flipkart minutes: Bernstein - BusinessToday](https://www.businesstoday.in/india/story/blinkit-leads-indias-quick-commerce-race-in-product-availability-beats-flipkart-minutes-bernstein-560865-2026-10-11) – businesstoday.in
   - Keywords: availability, india, blinkit, quick, commerce
   - My note: How does stock out impact indian quick commerce? End users like me don't really care if a product is not available with one player, we open the other app and get what we want. How often do you pick an app because it has…
+- [The AI Dilemma: Should We Embrace It or Fear It? / Tejasvi Surya Podcast (Tejasvi Surya)](https://www.youtube.com/watch?v=94pddy_bijM&si=Y_tYjN2VXYYOVezm) – youtube.com
+  - Keywords: tejasvi, surya, dilemma, embrace, fear
+  - My note: Should we embrace AI or fear it? That was the question on a recent podcast where Tejasvi Surya was in conversation with Dr. Prathosh AP, AI researcher at IISc. A few points hit home for me as a Data &amp; AI professional.…
 - [forms.cloud.microsoft: Pages ResponsePage aspx](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=iVI1_x5y102mY6_sYqudVJwVorzGJY5EoD4Ye7kAcy5UQjkxQTA0UkI0SU9ZWEdIODQ0R1pIOFgxOS4u) – forms.cloud.microsoft
   - My note: From innovation hubs to enterprise-scale solutions, Coimbatore is steadily emerging as a vibrant centre for Data &amp; AI. LTM, in collaboration with Databricks, is excited to bring the Databricks Community Event to…
 - [Microsoft commits $2.5 billion and 6,000 employees to new AI implementation unit](https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html) – cnbc.com
@@ -19,6 +22,9 @@
 - [Jensen Huang says some CEOs have a 'God complex' when it comes to AI apocalypse warnings, which can create shortages of critical workers /…](https://fortune.com/2026/05/02/jensen-huang-nvdia-ceo-god-complex-ai-apocalypse-warnings-shortages-critical-jobs/) – fortune.com
   - Keywords: huang, fortune, ceos, apocalypse, jensen
   - My note: Two snippets I liked most In software engineering, for example, the task is coding, but the purpose is innovation, problem-solving, connecting disparate ideas, and identifying new needs. That also speaks to the…
+- [The Thinking Game / Full documentary / Tribeca Film Festival official selection (Google DeepMind)](https://www.youtube.com/watch?si=xfsyIHwDvFNJH_Mw&v=d95J8yzvjbQ&feature=youtu.be) – youtube.com
+  - Keywords: thinking, game, full, documentary, tribeca
+  - My note: Created by Gemini I just finished watching The Thinking Game, the incredible documentary featuring Google DeepMind, and it is a powerful reminder of how far we’ve come in the field of Artificial Intelligence. The film…
 - [Anthropic CEO Dario Amodei says AI will kill more than 50% of jobs right now; but inside, one of his own top executives says the AI company…](https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-says-ai-will-kill-more-than-50-of-jobs-right-now-but-inside-one-of-his-own-top-executives-says-the-ai-company-cant/amp_articleshow/130112905.cms) – timesofindia.indiatimes.com
   - Keywords: ceo, company, jobs, india, view
   - My note: AI exposure is key to ride the wave The profile of the most AI-exposed worker is surprising. Anthropic's data shows they earn 47% more than the least exposed group, are 16 percentage points more likely to be female, and…
@@ -31,14 +37,14 @@
 
 ## 2025
 
-- [- YouTube](https://www.youtube.com/watch?v=lXUZvyajciY&si=60wTTW_H447tRqfC) – youtube.com
-  - Keywords: youtube
+- [Andrej Karpathy — “We’re summoning ghosts, not building animals” (Dwarkesh Patel)](https://www.youtube.com/watch?v=lXUZvyajciY&si=60wTTW_H447tRqfC) – youtube.com
+  - Keywords: andrej, karpathy, summoning, ghosts, building
   - My note: This is an attempt to summarise what I listened to in this long video and share for the benefit of fellow learners 😊 This is part of a series of 10 posts about this video covering 10 of the topics that got discussed.…
 - [Can humans and bots share the Internet? Wikipedia thinks so. / IBM](https://www.ibm.com/think/news/wikimedia-humans-and-bots) – ibm.com
   - Keywords: wikipedia, ibm, models, wikimedia, knowledge
   - My note: What happens when free content becomes slow to access to humans because of AI that would want to serve humans 😅
-- [- YouTube](https://www.youtube.com/watch?v=7jwYA3ZxOms&si=gBzLj7ITC_aTiKSn) – youtube.com
-  - Keywords: youtube
+- [LTIMindtree Sheba Fernando on Agentic AI in Industry (Microsoft Diffusion AI Podcast)](https://www.youtube.com/watch?v=7jwYA3ZxOms&si=gBzLj7ITC_aTiKSn) – youtube.com
+  - Keywords: ltimindtree, sheba, fernando, agentic, industry
   - My note: Wonderful session with Sheba Fernando Attempted to capture two stories that she shared with help from Gemini. Would recommend listening to the full interview to get an overview of the fast evolving Agentic AI ecosystem,…
 - [How onsemi leveraged their data to successfully redefine AI](https://www.cio.com/article/4030594/how-onsemi-leveraged-their-data-to-successfully-redefine-ai.html) – cio.com
   - Keywords: data, onsemi, digital, business, transformation

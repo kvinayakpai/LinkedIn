@@ -43,5 +43,5 @@
 ## 2016
 
 - [What's the Best Data Source? Retailer Direct or Syndicated Nielsen/IRI Data?](http://www.cpgdatainsights.com/get-started-with-nielsen-iri/data-source-retailer-syndicated/) – cpgdatainsights.com
-  - Keywords: data, iri, retailer, nielsen, reply
+  - Keywords: data, iri, retailer, nielsen, syndicated
   - My note: Very nice artilce distinguishing between Retail Direct and Syndicated data like Nielson, IRI and SPINS
