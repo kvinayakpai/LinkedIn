@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 58 of 555 pages.
+Progress: 77 of 555 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -177,3 +177,60 @@ An IBM badge issued to me for working knowledge of watsonx.data and the ability 
 
 ## [Credly badge: watsonx Agentic AI Bootcamp, Level 2](https://www.credly.com/badges/b9c8b78d-4677-46ba-bbdc-42e6220db41b/linked_in?t=sxogwk)
 An IBM badge issued to me for advancing my knowledge of watsonx Agentic AI and building and deploying a prototype for an enterprise use case.
+
+## [Databricks to acquire Neon](https://india.entrepreneur.com/news-and-trends/databricks-to-acquire-neon-in-usd-1-billion-deal-to-power/491664)
+Databricks plans to buy Neon, a serverless Postgres company, in a deal reported at about $1 billion, to serve AI and agent applications. A striking figure in the report is that most databases on Neon were being created by agents rather than people.
+
+## [A language model on 1997-era hardware](https://indiandefencereview.com/someone-experimented-with-a-1997-processor-and-showed-that-only-128-mb-of-ram-were-needed-to-run-a-modern-ai/)
+EXO Labs ran small Llama models on an old Pentium II computer with 128 MB of memory. Only very small models ran at a usable speed, and some readers dispute details of the article.
+
+## [AI for Everyone (Coursera)](https://www.coursera.org/learn/ai-for-everyone)
+Andrew Ng's non-technical course explains basic AI terms, how to choose and run AI projects, how a company can adopt AI and what it means for society.
+
+## [Generative AI for Everyone (Coursera)](https://www.coursera.org/learn/generative-ai-for-everyone)
+Andrew Ng's beginner course covers how generative AI works and where it falls short, how projects are built, and the effects on work and society. No coding is needed.
+
+## [Towards composable data infrastructure](https://www.dataengineeringweekly.com/p/towards-composable-data-infrastructure)
+The author argues that the catalog is the hardest part of a lakehouse to keep portable. He proposes one primary catalog for writes, with read-only catalogs for each query engine kept in step with it.
+
+## [Tracing the thoughts of a language model](https://www.anthropic.com/research/tracing-thoughts-language-model)
+Anthropic's interpretability work looks inside Claude and finds shared concepts across languages, planning ahead in rhymes, and explanations that do not always match what the model actually did. The authors say the method captures only part of the computation.
+
+## det.life: this address has changed (`https://det.life/`)
+When read in December 2026, this address showed a review site for crypto casinos, which is unlikely to be what I shared. Treat the link as dead and do not rely on it.
+
+## [Ray](https://www.ray.io/)
+The home page of Ray, an open-source Python framework for scaling AI and machine learning workloads, with a managed version offered by Anyscale.
+
+## [Stack Overflow 2024 survey: technology](https://survey.stackoverflow.co/2024/technology)
+The 2024 results show JavaScript as the most used language, PostgreSQL leading databases, AWS leading cloud and ChatGPT the most used AI tool among respondents.
+
+## [AWS goes all in on Iceberg](https://www.theregister.com/software/2025/01/20/aws-all-in-on-iceberg-until-customers-say-otherwise/1423609)
+The Register reports AWS backing Apache Iceberg across its storage, analytics and machine learning services, citing customer demand. This raises questions for Delta Lake, the rival format from Databricks.
+
+## [What S3 Tables means for Iceberg](https://meltware.com/2024/12/04/s3-tables.html)
+The author welcomes AWS's S3 Tables for handling table maintenance, which makes it easier for other systems to write Iceberg. He also notes extra costs and awkward links to AWS analytics services.
+
+## [Data engineering trends of 2024](https://www.dataengineeringweekly.com/p/the-state-of-data-engineering-in)
+A year-end review covering generative AI moving into production data platforms, competition among table formats and catalogs, better handling of unstructured data, data quality and cost control.
+
+## [AI agents landscape](https://aiagentsdirectory.com/landscape)
+A directory that maps thousands of AI agents and tools into layers and categories. The listing changes often.
+
+## [A taxonomy of AgentOps](https://arxiv.org/html/2411.05285v1)
+Researchers at CSIRO's Data61 argue that AI agents need their own operations tooling. They set out what should be traced and evaluated across an agent's life, from creation and prompts to cost and errors.
+
+## [Snowflake Intelligence announcement](https://investors.snowflake.com/news/news-details/2024/Snowflake-Unveils-Snowflake-Intelligence-The-Future-of-Data-Agents-for-Enterprise-AI/default.aspx)
+Snowflake announced a platform, then heading to private preview, that lets business users question company data in plain language and build data agents that can also take action, under one governance layer.
+
+## [The unstructured data stack](https://www.felicis.com/blog/unstructured-data-stack)
+Felicis describes three layers for text, images, audio and video: extraction and ingestion, processing, and management. The author sees this stack as central to generative AI.
+
+## [lakeFS: State of Data Engineering 2024](https://lakefs.io/blog/the-state-of-data-engineering-2024/)
+lakeFS's annual survey sees generative AI reshaping the data stack, vendors moving into neighbouring areas, and table formats converging on Apache Iceberg.
+
+## [AI re-creates images from brain scans](https://www.scientificamerican.com/article/ai-can-re-create-what-you-see-from-a-brain-scan/)
+Researchers in Osaka used brain scans with an image generator to reconstruct what participants had seen. It needs long training on each person, is not mind reading and raises privacy questions.
+
+## [Credly badge: IBM watsonx.ai Technical Essentials](https://www.credly.com/badges/4575ab2d-1f10-4224-8e83-c41906871b39/linked_in?t=slcnh8)
+An IBM badge issued to me for understanding the watsonx platform and its components, the basics of generative AI and how to write prompts.
