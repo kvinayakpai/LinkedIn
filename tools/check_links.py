@@ -40,6 +40,8 @@ def check(url, timeout):
         return ("broken", e.code, url)
     except (urllib.error.URLError, socket.timeout, ssl.SSLError, ConnectionError, OSError) as e:
         return ("error", "", str(getattr(e, "reason", e))[:120])
+    except Exception as e:  # a malformed URL or reply must not stop the whole run
+        return ("error", "", f"{type(e).__name__}: {e}"[:120])
 
 
 def main():

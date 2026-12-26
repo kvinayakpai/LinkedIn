@@ -1,0 +1,28 @@
+name: Check links
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-links.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every distinct link
+        run: python3 tools/check_links.py --write-clean
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Links/data/link_status.csv Links/data/unique_links_working.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Record link check results"
+          git pull --rebase
+          git push
