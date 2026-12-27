@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 3 videos.
+Progress: 4 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -109,3 +109,30 @@ How I AI, hosted by Claire Vo, 18 May 2026, 36 minutes.
 - A plan can have its own comment or annotation tool whose output is pasted back to Claude.
 - Workflow: brainstorm in HTML, plan in HTML, build a mini editor for weak parts, keep the design system in HTML.
 - In closing he says he does not shout at Claude and prefers to be friendly.
+
+## [AI can code, so why learn to code (Stanford professor Chris Piech)](https://www.youtube.com/watch?v=g-CD1d0q01I)
+EO, 31 July 2026, 18 minutes.
+
+**Why still learn** ([0:00](https://www.youtube.com/watch?v=g-CD1d0q01I&t=0s))
+- Piech teaches at Stanford and runs Code in Place, a free online programming class with about 17,000 students and over 1,000 teachers. Enrolment roughly doubled after AI coding tools arrived.
+- He says we should not give up on the next generation being smart: learn to argue, reason about probability, write and program.
+- Uncertainty about jobs years ahead is causing more motivation problems.
+
+**AI tutors and human teachers** ([4:41](https://www.youtube.com/watch?v=g-CD1d0q01I&t=281s))
+- In Code in Place experiments, simply handing students a chatbot led to dropouts, though carefully placed AI help can work.
+- A 10-minute chat with a human teacher raised the chance of finishing by 10 percentage points, even though the AI's answers were correct and the humans' were not always.
+- He sees motivation and curiosity as the heart of teaching, and says current chatbots do little to spark them.
+
+**Jobs and over-reliance** ([8:57](https://www.youtube.com/watch?v=g-CD1d0q01I&t=537s))
+- Forecasts of jobs years ahead are usually wrong. He recalls that self-driving cars were expected to end truck driving, yet the profession kept growing.
+- Outsourcing thinking can erode skill. He relies on his own architecture knowledge to catch AI's poor design choices.
+
+**Coding and problem solving** ([11:56](https://www.youtube.com/watch?v=g-CD1d0q01I&t=716s))
+- Syntax matters less; breaking down problems matters more. Code gives fast feedback that shows when logic is wrong.
+- Time spent making things builds skill. He suggests prototyping with Claude Code and asking it to teach the important ideas used.
+- Lower barriers mean juniors can start practising early at choosing problems worth solving.
+
+**The axiom** ([14:31](https://www.youtube.com/watch?v=g-CD1d0q01I&t=871s))
+- Assume the next generation will be smarter than us. Then foundations cannot be skipped, as with multiplication despite calculators.
+- One of his students thrived by not worrying about AI's future and just staying curious.
+- AI is a tool that multiplies people. His advice: make things people use and aim to be smarter than yesterday.
