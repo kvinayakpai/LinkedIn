@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 78 videos.
+Progress: 79 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1570,3 +1570,11 @@ TechThali, 24 May 2014, 1.5 min. Notes made from YouTube's auto-generated transc
 **The solution and cost** ([0:40](https://www.youtube.com/watch?v=eCv7EA9UpxY&t=40s))
 - Developer Derek Gottfrid used open-source tools on 100 EC2 virtual machines, with 1.5 TB of output stored in S3.
 - The job took about 24 hours and cost roughly $240.
+
+## [Platformization of Technology and what it means for Security?](https://www.youtube.com/watch?v=QqeoofTu5nQ)
+DSCI panel, 27 July 2018, 65 min. No transcript or captions on YouTube, so notes are from the description only; the discussion itself is not covered
+
+**The panel** ([0:00](https://www.youtube.com/watch?v=QqeoofTu5nQ&t=0s))
+- Topic: what consolidation, systematisation, democratisation, coordination and openness in technology platforms mean for security.
+- Moderator: Vinayak Godse (Senior Director, DSCI).
+- Speakers: Vishal Salvi (CISO, Infosys), Vijay Navaluri (co-founder, TechForce.ai), Manoj Karanth (AVP, Mindtree).
