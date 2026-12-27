@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 80 videos.
+Progress: 81 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1595,3 +1595,14 @@ Deis, Inc.: Matt Butcher, illustrated by Bailey Beougher, 9 June 2016, 8 min. No
 - Service: a stable IP and port so others can find pods that come and go.
 - Volume: storage that appears in the container's file system, backed by local disk, Ceph, Gluster, block storage and others.
 - Namespace: groups related objects and isolates them from the rest of the cluster.
+
+## [Adding a layer of AI to Threat Intelligence & Hunting Operations](https://www.youtube.com/watch?v=TYUIQ-ziRqg)
+DSCI panel, 2 August 2017, 58 min. No transcript or captions on YouTube, so notes are from the description and the on-screen speaker slide; the discussion itself is not covered
+
+**The panel** ([0:00](https://www.youtube.com/watch?v=TYUIQ-ziRqg&t=0s))
+- Speakers on the slide (partly cut off): Amit Gadkari (Director, Khika), Vinayak Pai (Program Director, Advanced Analytics, Digital Business) and Bikash Barai (co-founder, FireCompass).
+
+**Theme, per the description** ([0:00](https://www.youtube.com/watch?v=TYUIQ-ziRqg&t=0s))
+- AI, machine learning and NLP are increasingly used to predict, prevent and detect attacks; working with analysts, they are reported to be faster and more accurate than traditional threat intelligence.
+- Drivers: the volume of security blogs and reports, and the cost of false positives (estimated at $1.3 million a year per organisation).
+- Aim: shorter detection and response times, including malware-family detection for threat hunting.
