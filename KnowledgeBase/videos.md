@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 65 videos.
+Progress: 66 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1317,3 +1317,18 @@ Databricks Data + AI Summit: Abhishek Patel (LTI), 19 July 2022, 40 min. Notes m
 ## [Video unavailable (private)](https://www.youtube.com/watch?v=eHTCR1BDhhA)
 Checked 27 December 2026
 - YouTube shows this video as private, so no notes could be made.
+
+## [Dean Paron shows the impact of the new Azure Stack Edge Rugged Series](https://www.youtube.com/watch?v=ciSkeL7nZ8U)
+Microsoft Bay Area: Dean Paron, 31 October 2019, 6 min. Notes made from YouTube's auto-generated transcript (the talk calls the product Azure Data Box Edge)
+
+**Edge computing** ([0:27](https://www.youtube.com/watch?v=ciSkeL7nZ8U&t=27s))
+- Bringing cloud capabilities such as machine learning to places with poor or no connectivity.
+
+**Ebola use case** ([1:13](https://www.youtube.com/watch?v=ciSkeL7nZ8U&t=73s))
+- A USAID team in Liberia had to sort scattered information by hand.
+
+**Offline search demo** ([1:56](https://www.youtube.com/watch?v=ciSkeL7nZ8U&t=116s))
+- OCR on images, French-to-English translation and handwriting recognition, all running disconnected.
+
+**Portable version** ([4:26](https://www.youtube.com/watch?v=ciSkeL7nZ8U&t=266s))
+- Ruggedised (810G), under 10 pounds with battery, fits in a backpack; aimed at disaster relief, research and search and rescue.
