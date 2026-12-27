@@ -434,13 +434,6 @@ Anthropic, August 2025. Brief notes made from a copy of the transcript in a publ
 - Defences are layered (model training, classifiers, monitoring, account signals, sharing indicators); defenders need AI too.
 - Dual use is hard, since defensive requests can look like attacks.
 
-## [AI Snake Oil: What AI Can Do, What It Can't, and How to Tell the Difference](https://www.youtube.com/watch?v=C3TqcUEFR58)
-Related material only: notes from the transcript of a March 2025 Princeton lecture with Arvind Narayanan and Melanie Mitchell, which may not be this video. https://blog.citp.princeton.edu/2025/04/02/a-guide-to-cutting-through-ai-hype-arvind-narayanan-and-melanie-mitchell-discuss-artificial-and-human-intelligence
-- Passing exams does not show a system can do a job; independent testing is needed.
-- Forecasts of job loss often measure narrow benchmarks and miss tacit, context-heavy work.
-- Chatbots lack self-monitoring and lasting memory; invented legal citations show the risk.
-- The industry is shifting from general models to specific products; adapting will take decades.
-
 ## [Ep 283: The Forgotten Greatness of PV Narasimha Rao (The Seen and the Unseen)](https://www.youtube.com/watch?v=kGxucyjgcUo)
 Amit Varma with Vinay Sitapati, June 2022, over 4 hours. PARTIAL: covers only about the first third of a third-party transcript: https://saket-choudhary.me/seenunseencap/283.html
 - Rao is presented as the compromise prime minister of 1991 who led the reforms and whose party now plays him down.
@@ -1674,3 +1667,33 @@ Anthropic, 27 March 2025, 3 min. Notes made from the video's transcript
 
 **Why it matters** ([2:08](https://www.youtube.com/watch?v=Bj9BD2D3DzA&t=128s))
 - Reading a model's thinking should help make models safer and more reliable, and check they do what was intended.
+
+## [AI Snake Oil: What AI Can Do, What It Can't, and How to Tell the Difference](https://www.youtube.com/watch?v=C3TqcUEFR58)
+MIT Stone Center: Arvind Narayanan with Daron Acemoglu, 22 April 2025, 57 min. Notes made from the video's transcript
+
+**Why the book** ([5:45](https://www.youtube.com/watch?v=C3TqcUEFR58&t=345s))
+- AI video-interview hiring tools claimed to judge job fit; no evidence has been released that they work, and small changes such as a bookshelf or glasses moved scores.
+
+**Predictive and generative AI** ([9:20](https://www.youtube.com/watch?v=C3TqcUEFR58&t=560s))
+- AI is an umbrella term. Predictive AI makes consequential decisions about people from guesses about their future; in criminal risk scoring accuracy is under 70% AUC.
+- Generative AI is useful to nearly every knowledge worker, but releases have been irresponsible: faulty AI books, nude-image apps, traumatic low-paid annotation work.
+
+**A frame for judging applications** ([19:57](https://www.youtube.com/watch?v=C3TqcUEFR58&t=1197s))
+- Ask both how well it works and how harmful it is: some things harm because they fail (cheating detectors), others because they work well (mass surveillance).
+- Reliable AI fades into the background and stops being called AI (spell check, autocomplete).
+- Fixes: do not deploy inherently harmful or overhyped uses, add guardrails, limit company power and share benefits.
+
+**AI as normal technology** ([24:56](https://www.youtube.com/watch?v=C3TqcUEFR58&t=1496s))
+- A follow-up paper: transformative effects that unfold over decades, between the utopia, doom and passing-fad narratives.
+
+**Fireside chat with Acemoglu** ([27:00](https://www.youtube.com/watch?v=C3TqcUEFR58&t=1620s))
+- The deeper objection to predictive AI is power exercised over individuals, even if accuracy improved.
+- Capable models are not yet reliable products; tacit knowledge has to be learned by deploying sector by sector, as self-driving cars did.
+- AGI timelines have been wrong for 70 years; real experiments, scale and ethics limit how fast new knowledge comes.
+- The market does not yet reward worker-helping AI; regulation or public-interest developers are needed.
+
+**Audience questions** ([43:45](https://www.youtube.com/watch?v=C3TqcUEFR58&t=2625s))
+- Use generative AI only where checking the answer is easier than doing the work yourself.
+- Algorithmic bias is mainly a problem of incentives, transparency and law, not code; a two-variable model (age, prior arrests) matches complex risk tools.
+- AI research herds; funding should back more diverse ideas.
+- Public fear is largely about capitalism and worker protection; communication should improve in both directions.
