@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 85 videos.
+Progress: 86 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1656,3 +1656,13 @@ Mindtree Ltd: Subroto Bagchi, 25 March 2015, 5 min. No transcript on YouTube; no
 **Partnering for meal impact** ([2:45](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=165s))
 
 **Building Mindtree's future** ([3:42](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=222s))
+
+## [Apex Concept](https://www.youtube.com/watch?v=GgVTZxF4KY0)
+Anantha C P (unlisted Mindtree concept animation), about 2014, 2 min. No transcript or description; notes are from the on-screen slides, sampled while playing
+
+**APEX: Assortment Planning Excellence** ([0:00](https://www.youtube.com/watch?v=GgVTZxF4KY0&t=0s))
+- Internal data (sales transactions, marketing and promotion) and external data feed a unified data mart.
+- Mindtree proprietary algorithms produce system-generated assortment recommendations: must sell, cross sell, out of stock.
+- A demand planner revises the recommended quantities (supply, target, business needs), which reach a mobile app showing what to sell, how much and when.
+- KPIs shown: sales performance, market share, sales patterns, marketing and promotion effectiveness, assortment planning compliance.
+- Closes on unified data mart, personalised recommendations and ease of use.
