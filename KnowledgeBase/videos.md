@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 28 videos.
+Progress: 29 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -639,3 +639,44 @@ Snowflake: Sridhar Ramaswamy with Andrew Ng and Swami Sivasubramanian (AWS), 10 
 Netflix India, 31 October 2025, 1 min 52 s. Notes from the video description, not a transcript
 - A film by Aranya Sahay: Nehma, an Adivasi woman from Jharkhand and a single mother, starts labelling data for AI.
 - The theme is raising a child and a machine at once, and how far both misunderstand her.
+
+## [Top 5 SEO Strategies for Omni Success with AI (DilSe Omni EP1)](https://www.youtube.com/watch?v=fGlJPvcZ_0w)
+Saurabh Agrawal with SEO consultant Amit Tiwari, 24 October 2025, 1 h 13 min. Notes made from YouTube's auto-generated transcript; figures are the speakers' own
+
+**The idea of SEO** ([2:33](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=153s))
+- You optimise for search engines, not the engines; trying to trick them harms sites.
+
+**Local SEO** ([9:29](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=569s))
+- A Google Business Profile with an hour or two of weekly care can beat idle competitors; it helps any local business and builds trust for small online shops.
+- Store locator pages are often the weakest; one page per store with ratings and reviews lifts "near me" discovery. Shark Tank brands often neglect this and rely on ads.
+
+**Ads, SEO and changing search** ([14:34](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=874s))
+- Ads are easy but costly; SEO is like a daily tonic and should be tied to revenue.
+- People search where they are: Google, Instagram, voice, local languages, longer phrases.
+- Bidding on your own brand name is a necessary evil; better experience builds recall.
+
+**AI and search** ([26:36](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=1596s))
+- His LinkedIn poll showed chatbot use mostly on desktop; he expects more total search, with AI complementing Google.
+- Zero-click results cannot be stopped; make the site worth visiting.
+- Mass AI-written pages get penalised, but avoiding AI altogether is also wrong. Customer needs have not changed.
+
+**Social and backlinks** ([36:14](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=2174s))
+- Social media is often the first touch, followed by a branded search, so your own site must appear.
+- Relevant backlinks still matter; bulk links and PR without links are wasted.
+
+**New D2C brands** ([42:05](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=2525s))
+- Bring your own traffic first through social, ads or offline; engagement signals then help rankings.
+
+**Measuring** ([44:30](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=2670s))
+- AI referrals show as UTM sources in Google Analytics; AI Overview traffic is not reported.
+- Watch branded and non-branded clicks and impressions in Search Console; write unique long-tail content. Good videos can also rank.
+
+**Careers and labels** ([50:00](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=3000s))
+- Good SEOs are scarce. He calls GEO old wine in a new bottle and says startups should not skip SEO.
+
+**Tools** ([57:30](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=3450s))
+- He pays for several assistants and praises Gemini's image editing, NotebookLM and Manus.
+- His n8n workflow uses Google's indexing and Search Console APIs to check and request indexing.
+
+**Books** ([1:08:51](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=4131s))
+- Product-Led SEO by Eli Schwartz; Mastering Disruption by K. Ganesh.
