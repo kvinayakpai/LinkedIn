@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 70 videos.
+Progress: 71 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1421,3 +1421,15 @@ Databricks: Matei Zaharia and Brooke Wenig, 24 June 2020, 29 min. Notes made fro
 
 **Next** ([25:11](https://www.youtube.com/watch?v=p4PkA2huzVc&t=1511s))
 - Project Zen for Python usability and clearer errors, more adaptive execution, more ANSI SQL.
+
+## [Get ready for TensorFlow Dev Summit 2020](https://www.youtube.com/watch?v=pl_f83pvTGU)
+TensorFlow: event promo, 19 February 2020, under 1 min. Notes made from the video's transcript
+
+**Announcement** ([0:03](https://www.youtube.com/watch?v=pl_f83pvTGU&t=3s))
+- The TensorFlow Dev Summit is on 11 March, covered on the TensorFlow YouTube channel.
+
+**Topics** ([0:08](https://www.youtube.com/watch?v=pl_f83pvTGU&t=8s))
+- Updates for researchers and developers, production scaling and platform improvements.
+
+**Join** ([0:20](https://www.youtube.com/watch?v=pl_f83pvTGU&t=20s))
+- Sign up on the summit website and use the #TFDevSummit hashtag.
