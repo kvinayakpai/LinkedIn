@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 29 videos.
+Progress: 30 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -680,3 +680,23 @@ Saurabh Agrawal with SEO consultant Amit Tiwari, 24 October 2025, 1 h 13 min. No
 
 **Books** ([1:08:51](https://www.youtube.com/watch?v=fGlJPvcZ_0w&t=4131s))
 - Product-Led SEO by Eli Schwartz; Mastering Disruption by K. Ganesh.
+
+## [ChatGPT Atlas, OpenAI's new web browser (Mixture of Experts, ep. 78)](https://www.youtube.com/watch?v=xawn4C43TWo)
+IBM Technology: Tim Hwang with Martin Keen, Aaron Baughman and Abraham Daniels, 24 October 2025, 45 min. Notes made from YouTube's auto-generated transcript
+
+**ChatGPT Atlas** ([2:05](https://www.youtube.com/watch?v=xawn4C43TWo&t=125s))
+- Panelists see the browser as a way for OpenAI to reach users and earn from them.
+- Keen's tests: page-aware questions worked well; the agent found a rare book but picked the UK edition until corrected.
+- Risks raised: privacy, hijacking through hidden prompts, less transparency. ChatGPT is edging towards an AI "operating system".
+
+**Karpathy's agent timeline** ([14:23](https://www.youtube.com/watch?v=xawn4C43TWo&t=863s))
+- Karpathy says agents fall short and need about a decade; he cites noisy training data and weaknesses of reinforcement learning.
+- Panelists: hype is real; keep a human in the loop, since even 1-2% errors matter at scale. Low-stakes agents work today, production ones need near-deterministic behaviour.
+
+**DeepSeek-OCR** ([23:52](https://www.youtube.com/watch?v=xawn4C43TWo&t=1432s))
+- The paper packs text into image tokens to fit more in the context window, with about 97% recovery at best.
+- Lower resolution works like fading human memory. One panelist notes Docling already does document extraction without a large model.
+
+**LLM brain rot** ([34:30](https://www.youtube.com/watch?v=xawn4C43TWo&t=2070s))
+- A paper finds that training on short or sensational social posts causes lasting declines in reasoning and long-context understanding, and worse personality traits.
+- Lesson: data quality matters more than quantity; change tone through context rather than by training on junk.
