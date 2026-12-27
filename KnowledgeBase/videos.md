@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 9 videos.
+Progress: 10 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -311,3 +311,45 @@ Dwarkesh Podcast, 13 February 2026, 142 minutes. Notes made from the transcript 
 - Principles can be shaped by internal revision, comparison between companies and public input.
 - Historians may miss how little outsiders understood and how rushed some big decisions were.
 - He spends about 40% of his time on culture and addresses roughly 2,500 staff every two weeks.
+
+## [Andrej Karpathy: "We're summoning ghosts, not building animals"](https://www.youtube.com/watch?v=lXUZvyajciY)
+Dwarkesh Podcast, October 2025, about 146 minutes. Notes made from the transcript published at https://dwarkesh.com/p/andrej-karpathy
+
+**Decade of agents** ([0:00](https://www.youtube.com/watch?v=lXUZvyajciY&t=0s))
+- Karpathy says agents are early: they lack intelligence, multimodality, computer use and memory. He expects about ten years to fix this.
+- Atari RL and web agents came too early; strong pretrained representations were needed first.
+
+**Animals and ghosts** ([7:02](https://www.youtube.com/watch?v=lXUZvyajciY&t=422s))
+- Animals are born with much built in by evolution; LLMs are "ghosts" made by imitating internet data.
+- He wants a "cognitive core" that reasons without memorising so many facts. Context works like working memory, weights like hazy recollection.
+- Missing pieces include something like the hippocampus, emotions and sleep-like consolidation.
+
+**Architectures and nanochat** ([24:02](https://www.youtube.com/watch?v=lXUZvyajciY&t=1442s))
+- He expects large neural nets and gradient descent to persist, with progress coming from data, hardware, kernels and algorithms together.
+- nanochat is about 8,000 lines. Coding agents helped little with its unusual code; autocomplete suited him best.
+
+**RL and learning** ([40:05](https://www.youtube.com/watch?v=lXUZvyajciY&t=2405s))
+- Reinforcing every step of a successful attempt is noisy, and LLM judges can be gamed by nonsense.
+- Model output clusters narrowly ("model collapse"), as with repeated jokes. Children's poor memory may help them generalise.
+- He guesses a billion-parameter core could hold a good conversation.
+
+**Work and jobs** ([1:06:25](https://www.youtube.com/watch?v=lXUZvyajciY&t=3985s))
+- Call centres are likely to be automated first; radiology did not vanish as predicted. Coding leads because it is text with existing tools.
+
+**Superintelligence and growth** ([1:17:36](https://www.youtube.com/watch?v=lXUZvyajciY&t=4656s))
+- His worry is gradual loss of understanding and control among many autonomous systems.
+- He expects AI to blend into the roughly 2% growth trend. Patel argues extra digital labour could change the growth regime.
+
+**Intelligence and culture** ([1:32:50](https://www.youtube.com/watch?v=lXUZvyajciY&t=5570s))
+- They discuss how recently intelligence evolved. Karpathy says LLMs lack culture and self-play.
+
+**Self-driving** ([1:42:55](https://www.youtube.com/watch?v=lXUZvyajciY&t=6175s))
+- Each extra "nine" of reliability takes similar work, so demos are far from products. He compares the compute build-out with railway and telecom booms.
+
+**Education: Eureka** ([1:56:20](https://www.youtube.com/watch?v=lXUZvyajciY&t=6980s))
+- He wants an elite "Starfleet Academy" style school with physical and digital tiers, starting with the LLM101N course.
+- A good human tutor is still beyond current LLMs. After AGI he expects learning to be like going to the gym.
+
+**Teaching** ([2:14:58](https://www.youtube.com/watch?v=lXUZvyajciY&t=8098s))
+- Start with simple first-order ideas, as in his 100-line micrograd; pose the problem before the solution.
+- Learn on demand through projects, and explain to others to find gaps.
