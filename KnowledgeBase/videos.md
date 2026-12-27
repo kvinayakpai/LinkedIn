@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 79 videos.
+Progress: 80 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1578,3 +1578,20 @@ DSCI panel, 27 July 2018, 65 min. No transcript or captions on YouTube, so notes
 - Topic: what consolidation, systematisation, democratisation, coordination and openness in technology platforms mean for security.
 - Moderator: Vinayak Godse (Senior Director, DSCI).
 - Speakers: Vishal Salvi (CISO, Infosys), Vijay Navaluri (co-founder, TechForce.ai), Manoj Karanth (AVP, Mindtree).
+
+## [The Illustrated Children's Guide to Kubernetes](https://www.youtube.com/watch?v=4ht22ReBjno)
+Deis, Inc.: Matt Butcher, illustrated by Bailey Beougher, 9 June 2016, 8 min. Notes made from YouTube's auto-generated transcript
+
+**What Kubernetes is** ([0:00](https://www.youtube.com/watch?v=4ht22ReBjno&t=0s))
+- Open-source orchestration for Docker containers: it schedules them onto cluster nodes and keeps the running state matching what the user declared.
+
+**Why containers need it** ([0:49](https://www.youtube.com/watch?v=4ht22ReBjno&t=49s))
+- Told as the story of Phippy, a small PHP app. A container isolates an app and its environment, but networking, shared storage, scheduling and load balancing still need handling.
+
+**Core concepts** ([2:44](https://www.youtube.com/watch?v=4ht22ReBjno&t=164s))
+- Labels: name tags that can be queried.
+- Pod: the basic runnable unit, usually one container, more if tightly coupled.
+- Replication controller: keeps any number of copies from a pod template, with scaling, rolling deployments and monitoring.
+- Service: a stable IP and port so others can find pods that come and go.
+- Volume: storage that appears in the container's file system, backed by local disk, Ceph, Gluster, block storage and others.
+- Namespace: groups related objects and isolates them from the rest of the cluster.
