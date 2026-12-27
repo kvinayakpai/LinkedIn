@@ -444,11 +444,6 @@ Amit Varma with Vinay Sitapati, June 2022, over 4 hours. PARTIAL: covers only ab
 - Rao played the hand he was dealt; the 1984 riots, when he was home minister, were his worst hour.
 - Later themes: contingency in history, journalism versus history, fading reform economists.
 
-## [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI](https://www.youtube.com/watch?v=06-AZXmwHjo)
-DeepLearning.AI, March 2021. Short note from Andrew Ng's companion letter, not the video's transcript: https://www.deeplearning.ai/the-batch/data-centric-ai-development-part-2-a-critical-shift-in-perspective/
-- AI development moves faster when the focus shifts from improving the model to systematically improving the data.
-- MLOps should make building and deploying models more systematic.
-
 ## [The AI Dilemma: Should We Embrace It or Fear It? (Tejasvi Surya Podcast)](https://www.youtube.com/watch?v=94pddy_bijM)
 Tejasvi Surya with Dr Pratosh A.P. (IISc), 18 October 2026, 1 h 42 min, Kannada-English. Notes made from YouTube's auto-generated transcript, which garbles some words
 
@@ -1717,3 +1712,28 @@ World Governments Summit, 15 February 2024, 20 min. Notes made from YouTube's au
 
 **Advice to the young** ([18:30](https://www.youtube.com/watch?v=cYklSPyE2dI&t=1110s))
 - It is the best time to come of age: use the tools, start companies, create.
+
+## [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI](https://www.youtube.com/watch?v=06-AZXmwHjo)
+DeepLearning.AI, Andrew Ng, streamed 24 March 2021, 60 min. Notes made from YouTube's auto-generated transcript
+
+**Code versus data** ([1:07](https://www.youtube.com/watch?v=06-AZXmwHjo&t=67s))
+- An AI system is code plus data; for many problems, holding the model fixed and systematically improving data pays more.
+- Steel defect case: baseline 76.2% against a 90% target; model work added nothing, data work added about 17 points in two weeks.
+
+**Data is food for AI** ([7:03](https://www.youtube.com/watch?v=06-AZXmwHjo&t=423s))
+- Preparing data is often said to be 80% of the work, yet 99 of 100 recent paper abstracts he skimmed were about models.
+
+**Consistent labels** ([11:09](https://www.youtube.com/watch?v=06-AZXmwHjo&t=669s))
+- Different but reasonable labelling conventions hurt when mixed: have two labellers label a sample, measure disagreement and revise the instructions.
+
+**Small data** ([24:00](https://www.youtube.com/watch?v=06-AZXmwHjo&t=1440s))
+- Clean labels matter most with small data sets, common outside consumer internet; with 500 examples and 12% noise, fixing 60 labels is worth about as much as 500 more examples.
+- Long tails make big data problems partly small data problems (search, self-driving, recommendations).
+
+**Life cycle and MLOps** ([32:07](https://www.youtube.com/watch?v=06-AZXmwHjo&t=1927s))
+- Use error analysis to decide which data to collect, augment or relabel; deployment is about halfway, since data drifts.
+- MLOps' main job is consistently high-quality data at every stage; move from big data to good data.
+
+**Questions** ([48:42](https://www.youtube.com/watch?v=06-AZXmwHjo&t=2922s))
+- Model work still matters; try simpler data fixes before synthetic data.
+- MLOps tools will often need to be industry-specific, and small teams can win with domain data.
