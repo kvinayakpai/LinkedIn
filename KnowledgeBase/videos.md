@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 42 videos.
+Progress: 43 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -889,3 +889,18 @@ Presto Foundation (PrestoCon Day): Ashok Kumar and Berthold Reinwald, IBM, 9 Jul
 - Java Presto to C++ gave about 2.6x, the optimizer a further 3.2x, and the data cache 1.2x: roughly ten times overall.
 - Average peak memory fell 3.5x, and peak memory footprint also dropped 2.1x.
 - They report also testing beyond 100 workers with stable scaling.
+
+## [Presto C++ and IBM watsonx.data for the Open Data Lakehouse](https://www.youtube.com/watch?v=8Qa4kp1zjik)
+Presto Foundation: IBM session (the description names Kevin), 9 July 2024, 5 min. Notes made from YouTube's auto-generated transcript
+
+**Presto C++ in watsonx.data 2.0** ([0:00](https://www.youtube.com/watch?v=8Qa4kp1zjik&t=0s))
+- IBM announced Presto C++ (with the Velox library, developed with Meta and Intel) as an engine, deployed from the UI by adding an engine component, paired with IBM's own query optimizer.
+
+**Optimizer demo** ([1:08](https://www.youtube.com/watch?v=8Qa4kp1zjik&t=68s))
+- One TPC-DS query took about 4.5 minutes with the optimizer off and about 52 seconds with it on, thanks to a simpler plan with fewer stages.
+
+**Mainframe data** ([2:14](https://www.youtube.com/watch?v=8Qa4kp1zjik&t=134s))
+- IBM Data Gate for watsonx synchronizes Db2 for z/OS, IMS and VSAM data into Iceberg tables and keeps them continuously updated: pick a target bucket, pair the instance, select tables.
+
+**Vector store** ([4:40](https://www.youtube.com/watch?v=8Qa4kp1zjik&t=280s))
+- The embedded Milvus vector database stores embeddings for RAG, grounding chatbots and other AI applications in your own data.
