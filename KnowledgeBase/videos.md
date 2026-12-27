@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 38 videos.
+Progress: 39 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -833,3 +833,20 @@ IBM Technology: Cedric Clyburn, 5 December 2024, 8 min. Notes made from the vide
 **Result and uses** ([5:41](https://www.youtube.com/watch?v=pu3-PeBG0YU&t=341s))
 - The tuned model answers Oppenheimer. RAG can still supply up-to-date facts, and models can be rebuilt as sources change.
 - Suggested uses: insurance claims guidance and contract review, with data kept in your control.
+
+## [Microsoft Launches 10 NEW AI Agents](https://www.youtube.com/watch?v=pcWKJ_yvf1M)
+Sam Witteveen, 24 November 2024, 13 min. Notes made from the video's transcript
+
+**Context** ([0:27](https://www.youtube.com/watch?v=pcWKJ_yvf1M&t=27s))
+- At Ignite, Microsoft moved from chat-window copilots toward agents started by events, with ten in Dynamics 365 across sales, service, finance and supply chain.
+
+**The agents** ([3:16](https://www.youtube.com/watch?v=pcWKJ_yvf1M&t=196s))
+- Sales qualification (research and rank leads, draft outreach) and sales order (order intake to follow-up).
+- Supplier communications (track deliveries and delays).
+- Financial reconciliation, account reconciliation, and time and expense.
+- Customer intent (route enquiries), customer knowledge management (keep articles current) and case management.
+- Scheduling operations (send the right person to field jobs).
+
+**His view** ([10:29](https://www.youtube.com/watch?v=pcWKJ_yvf1M&t=629s))
+- Common threads are classification, prioritising, personalisation and less manual routing.
+- Each agent overlaps with what whole startups are building; horizontal agent platforms and vertical specialists are both emerging.
