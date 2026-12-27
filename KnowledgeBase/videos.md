@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 52 videos.
+Progress: 53 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1099,3 +1099,20 @@ The Alan Turing Institute: Prof. Michael Wooldridge, host Hari Sood, 21 December
 - You remain responsible for what you produce with AI; deployers and developers carry responsibility too.
 - Training on AI output over generations leads to "model collapse", so human content stays valuable.
 - The Turing test is now mostly historical; multimodal AI is the next big step.
+
+## [Keynote: Presto at IBM - Leaning into Open Source for the Open Data Lakehouse](https://www.youtube.com/watch?v=W4bGGFttAZc)
+Presto Foundation: Vikram Murali (IBM), 12 December 2023, 34 min. Notes made from YouTube's auto-generated transcript
+
+**watsonx and open source** ([0:00](https://www.youtube.com/watch?v=W4bGGFttAZc&t=0s))
+- watsonx has three parts: .ai (model studio), .data (open lakehouse) and .governance.
+- IBM's earlier Hadoop-era product only consumed open source and was hard to maintain; this time it acquired Ahana and contributes back.
+
+**Architecture** ([7:29](https://www.youtube.com/watch?v=W4bGGFttAZc&t=449s))
+- Multiple engines (Presto, Prestissimo, Spark, IBM engines) over one copy of data with a shared Hive Metastore catalogue; Iceberg, Hudi and Delta Lake formats.
+- Users can pick a cheaper engine for development and a faster one for production.
+- Community governance, not one dominant vendor, was a reason for choosing Presto and Iceberg.
+
+**Performance** ([19:02](https://www.youtube.com/watch?v=W4bGGFttAZc&t=1142s))
+- About 100 pull requests to Prestissimo and Velox in five to six months.
+- His benchmark claims: Java Presto beat some competitors on many TPC-DS queries but is weak for warehouse loads; optimizer rewrites gave 7 to 12x on some queries, about 3x overall at 10 TB (IBM's own figures).
+- Goal is the same work on much less hardware; storage caching and Intel benchmarking are also in progress.
