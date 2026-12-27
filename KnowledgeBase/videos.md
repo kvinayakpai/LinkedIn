@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 13 videos.
+Progress: 15 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -385,3 +385,23 @@ Y Combinator AI Startup School, June 2025, 44 minutes. Notes made from a third-p
 - Product decisions are now the bottleneck. Feedback, fastest first: own judgement, friends, strangers, 100 testers, A/B tests.
 - Knowing AI building blocks and combining them is an edge.
 - Q&A: AGI is overhyped; fear narratives help fundraising; safety depends on use; moats matter less than users loving the product; worry about token cost later; do not build what leaves people worse off; protect open source.
+
+## [AI safety expert Roman Yampolskiy: only 5 jobs will remain (Diary of a CEO)](https://www.youtube.com/watch?v=UclrVWafRAI)
+September 2025, about 90 minutes. Notes made from a third-party transcript: https://singjupost.com/transcript-ai-safety-expert-dr-roman-yampolskiy-on-the-diary-of-a-ceo-podcast/ . These are the guest's claims, not verified facts
+- He has worked on AI safety for about 20 years and says capability is growing much faster than safety; he believes control is impossible, not just hard.
+- His predictions: AGI by 2027 with unemployment up to about 99%, capable humanoid robots by 2030, singularity by 2045.
+- Retraining is no plan B; remaining jobs would be niches where people prefer a human.
+- Superintelligence cannot be predicted or simply unplugged. He sees an engineered virus as the likeliest catastrophe.
+- He criticises AI company incentives and OpenAI's safety record, and wants delay, proof of safety before deployment and peaceful advocacy.
+- Also discussed: he thinks we very likely live in a simulation, sees longevity as the next big problem, invests in Bitcoin, and talks about religion and loyalty.
+
+## [Andrew Ng: State of AI Agents (LangChain Interrupt, with Harrison Chase)](https://www.youtube.com/watch?v=4pYzYmSdSH4)
+May 2025, 27 minutes. Notes made from an auto-generated third-party transcript (may contain errors): https://lawwu.github.io/transcripts/9RAAKiH5i9M.html
+- Instead of arguing what counts as an agent, describe systems by degree of autonomy.
+- Most business work is fairly linear: break it into steps, find the decision points, trace each step and build evals.
+- Small, rough evals are underrated; start early and improve them.
+- Longer context has made many older RAG tricks less important.
+- Voice is underrated; controllable speech-to-text, logic, text-to-speech pipelines work better for him than end-to-end models.
+- Everyone should learn to code; AI-assisted coding is real work, not just "vibes".
+- MCP is a useful but early standard; agent-to-agent work across teams is still immature.
+- For startups, speed matters most, then technical understanding.
