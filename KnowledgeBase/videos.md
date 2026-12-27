@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 69 videos.
+Progress: 70 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1395,3 +1395,29 @@ Databricks: Reynold Xin, 24 June 2020, 26 min. Notes made from the video's trans
 
 **Availability** ([25:46](https://www.youtube.com/watch?v=o54YMz8zvCY&t=1546s))
 - Optimiser and cache available; Photon on request.
+
+## [Introducing Apache Spark 3.0, Keynote Spark + AI Summit 2020](https://www.youtube.com/watch?v=p4PkA2huzVc)
+Databricks: Matei Zaharia and Brooke Wenig, 24 June 2020, 29 min. Notes made from the video's transcript
+
+**History** ([0:03](https://www.youtube.com/watch?v=p4PkA2huzVc&t=3s))
+- Spark turns 10 as open source; it began at Berkeley to make large-scale processing and machine learning easier; released 2010.
+
+**Widening access** ([5:14](https://www.youtube.com/watch?v=p4PkA2huzVc&t=314s))
+- Python, R and SQL interfaces, built-in libraries and DataFrames; Python is 68% of notebook commands and about 90% of API calls run on Spark SQL.
+- Spark 3.0 runs TPC-DS about 2x faster than the previous version.
+
+**Lessons** ([8:47](https://www.youtube.com/watch?v=p4PkA2huzVc&t=527s))
+- Put ease of use first and design APIs that fit normal software practice.
+
+**Spark 3.0** ([10:00](https://www.youtube.com/watch?v=p4PkA2huzVc&t=600s))
+- Over 3,000 patches, almost half in Spark SQL. Adaptive Query Execution re-plans at run time (reducers, joins, skew), up to 8x on some queries.
+- ANSI SQL dialect, easier pandas UDFs with type hints, faster Arrow exchange with Python and R.
+
+**Ecosystem** ([15:41](https://www.youtube.com/watch?v=p4PkA2huzVc&t=941s))
+- Koalas 1.0 (pandas API on Spark, close to 80% coverage, 850,000 downloads a month); scikit-learn, Glow and RAPIDS integrations.
+
+**Demo** ([18:16](https://www.youtube.com/watch?v=p4PkA2huzVc&t=1096s))
+- A recipe dataset: pandas fails on 30 GB, Koalas loads it; AQE cuts a join from over a minute to 16 seconds; a model is applied with mapInPandas.
+
+**Next** ([25:11](https://www.youtube.com/watch?v=p4PkA2huzVc&t=1511s))
+- Project Zen for Python usability and clearer errors, more adaptive execution, more ANSI SQL.
