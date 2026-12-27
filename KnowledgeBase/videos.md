@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 74 videos.
+Progress: 75 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1506,3 +1506,11 @@ Snowflake, 14 November 2018, 7 min. Notes made from the video's transcript
 
 **Management and price** ([5:28](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=328s))
 - Little tuning; you pay for storage used and for warehouse size and running time.
+
+## [tableau sep demo](https://www.youtube.com/watch?v=j3cZYxCWWwk)
+Super AI, 21 September 2018, 3 min. Notes made from YouTube's auto-generated transcript
+
+**Voice on a Tableau dashboard** ([0:00](https://www.youtube.com/watch?v=j3cZYxCWWwk&t=0s))
+- Demo: copy the share link of a Tableau Public hospital dashboard, load it into the company's voice assistant, and its engine reads the parameters.
+- A spoken question about the surgical department gets an answer on average treatment cost (about $21,500) and a declining trend in 2018.
+- The presenter asks for feedback and for email addresses from those wanting access.
