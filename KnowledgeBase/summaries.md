@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 202 of 554 pages.
+Progress: 218 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -609,3 +609,51 @@ A SAS Blogs listing of posts on training and scoring code, monotonic constraints
 
 ## [Machine learning courses ranked by reviews](https://www.freecodecamp.org/news/every-single-machine-learning-course-on-the-internet-ranked-by-your-reviews-3c4a7b8026c0)
 A 2017 ranking that puts Andrew Ng's Stanford course on Coursera first, with other options from Columbia and Udemy.
+
+## [Google Labs](https://labs.google/)
+Google's site for trying its experimental AI tools and seeing which have become products.
+
+## [Who uses AWS and who uses Azure](https://stackoverflow.blog/2017/07/21/trends-cloud-computing-uses-aws-uses-azure/)
+Stack Overflow's 2017 data shows both growing, with C# developers leaning to Azure and many others to AWS.
+
+## [Cloudera Blog](https://www.cloudera.com/blog.html)
+Cloudera's blog front page, with recent posts on enterprise and sovereign AI and company news.
+
+## [Models from lab to factory](https://www.kdnuggets.com/2017/04/models-from-lab-factory.html)
+The article argues that deploying a model needs its own disciplined process, with a model registry, testing and monitoring.
+
+## [Informatica resources](https://www.informatica.com/resources.html?asset-id=c128fcfb8ab59180e004c41c5629f4d1)
+A hub for Informatica's data management guides, events, training and documentation.
+
+## [World's biggest data breaches](https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
+Information is Beautiful's regularly updated graphic of major breaches and hacks, with its underlying data linked.
+
+## [Apache Metron and Apache Spot](https://www.hackinclude.com/introduction-cybersecurity-warheads/)
+An introduction to two open-source platforms that use big data tools to analyse security data.
+
+## [Cloudera for risk and compliance](https://www.cloudera.com/solutions/lower-business-risks.html)
+A product page on using Cloudera's platform for cybersecurity, risk modelling, financial crime and compliance.
+
+## [Apache Spark skills and training](https://www.linux.com/news/amid-shortages-apache-spark-skillsets-training-options-proliferate/)
+A 2017 article on the shortage of Spark skills and the growing range of courses.
+
+## [Three waves of AI](https://futurism.com/artificial-intelligence-tech-will-arrive-in-three-waves)
+A 2017 account of DARPA's view: hand-written rules, then statistical learning, then systems that adapt to context and explain themselves.
+
+## [SQL workloads and Oracle parsing](https://blog.orapub.com/20170126/how-an-intense-and-diverse-sql-workload-causes-oracle-parsing-problems.html)
+The post shows how many one-off SQL statements force repeated hard parsing, using up CPU and causing contention.
+
+## [Data science learning plan for 2017](https://www.analyticsvidhya.com/blog/2017/01/the-most-comprehensive-data-science-learning-plan-for-2017/)
+An Analytics Vidhya roadmap for beginners to intermediate learners that stresses practice over theory.
+
+## [Deep learning and hearing aids](https://spectrum.ieee.org/deep-learning-reinvents-the-hearing-aid)
+DeLiang Wang describes training a neural network to separate speech from noise, which markedly helped listeners with hearing loss in tests.
+
+## [R for Big Data mind map](https://templates.xmind.com/templates/r-for-big-data-lkf2)
+A free editable mind map by Abhijit Dasgupta of R tools for large-scale data.
+
+## [Eric Schmidt on machine learning](https://www.newsweek.com/2017/01/20/google-eric-schmidt-embrace-machine-learning-not-fear-it-540369.html)
+Schmidt argues that machine learning will bring large benefits, and that society should prepare workers for the changes.
+
+## [The rise of the notebooks](https://opendatascience.com/jupyter-zeppelin-beaker-the-rise-of-the-notebooks/)
+A 2015 comparison of SageMath, Jupyter, Zeppelin and Beaker for interactive data work.
