@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 8 videos.
+Progress: 9 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -268,3 +268,46 @@ Google DeepMind channel, uploaded 25 November 2025, 84 minutes.
 **Giving it away** ([1:14:33](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=4473s))
 - Instead of running a service, they predicted structures on a huge scale and released about 200 million openly.
 - The film ends with Hassabis saying AGI is on the horizon and every moment matters.
+
+## [Dario Amodei: "We are near the end of the exponential"](https://www.youtube.com/watch?v=n1E9IZfvGMA)
+Dwarkesh Podcast, 13 February 2026, 142 minutes. Notes made from the transcript published at https://www.dwarkesh.com/p/dario-amodei-2
+
+**What is being scaled** ([0:00](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=0s))
+- Amodei says progress has gone roughly as he expected, from school level to professional level, with code further ahead.
+- His 2017 "big blob of compute" view: compute, data quantity and breadth, training length, scalable objectives and stability matter more than clever methods.
+- Patel argues humans learn without bespoke training environments. Amodei admits a sample-efficiency gap but expects broad data to give generalisation.
+
+**Diffusion** ([12:36](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=756s))
+- He is about 90% confident of a "country of geniuses in a data center" within ten years, and expects end-to-end coding in one to two.
+- He gives Anthropic revenue of about $100M (2023), $1B (2024) and $9-10B (2025).
+- Patel calls slow diffusion an excuse; Amodei says legal, security, procurement and change hurdles are real.
+
+**Continual learning** ([29:42](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=1782s))
+- Computer use is a bottleneck, with OSWorld scores up from about 15% to 65-70%.
+- Patel cites a METR study where developers felt faster but merged less. Amodei puts the current coding speed-up at 15-20%, up from 5% six months earlier.
+- He thinks long context and continual learning are solvable, possibly in one to two years.
+
+**Compute** ([46:20](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=2780s))
+- Data centres take one to two years to build, so over-buying on optimistic revenue could bankrupt a company.
+- He puts industry compute at 10-15 GW, growing about 3x a year, at $10-15B per GW per year.
+
+**Profit** ([58:49](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=3529s))
+- In his simple model, half the compute trains and half serves, with margins above 50%. Profit depends on forecasting demand.
+- Each model may earn back its cost while the next one costs far more.
+- He expects three or four strong players and trillions in revenue before 2030.
+
+**Regulation** ([1:31:19](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=5479s))
+- He favours safeguards such as alignment work and bio-classifiers now, and governance that protects civil liberties later.
+- He calls a Tennessee bill on emotional-support AI dumb and opposed a ten-year ban on state AI laws without a federal plan. He wants a federal standard, transparency first, and faster drug approval.
+- He worries more that benefits will miss poor and rural areas.
+
+**China and the US** ([1:47:41](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=6461s))
+- He fears instability if both have such AI, and authoritarian use against their own people; he wants democracies to hold the stronger hand when rules are set.
+- Patel argues sharing technology has usually been positive-sum. Amodei floats selling cures but not chips, or tools that protect citizens from surveillance.
+- He thinks wealth distribution and political freedom will be harder than growth, and suggests data centres in Africa and AI biotech startups in poorer countries.
+
+**Claude's constitution and running Anthropic** ([1:47:41](https://www.youtube.com/watch?v=n1E9IZfvGMA&t=6461s))
+- Principles generalise better than rule lists. Claude mostly does what users ask, within principled limits.
+- Principles can be shaped by internal revision, comparison between companies and public input.
+- Historians may miss how little outsiders understood and how rushed some big decisions were.
+- He spends about 40% of his time on culture and addresses roughly 2,500 staff every two weeks.
