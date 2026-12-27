@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 84 videos.
+Progress: 85 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1640,3 +1640,19 @@ BBC report by David Grossman, re-uploaded 11 June 2015, 5.5 min. Notes made from
 
 **Doubts** ([4:42](https://www.youtube.com/watch?v=2ky3mDUoh74&t=282s))
 - Still experimental and possibly costly, since every node holds the same ledger instead of one master copy, and it is unproven.
+
+## [Burden of Dreams - Mindtree Kalinga](https://www.youtube.com/watch?v=cDtk2WCCAP4)
+Mindtree Ltd: Subroto Bagchi, 25 March 2015, 5 min. No transcript on YouTube; notes are from the description and chapter titles only
+
+**The power of shared dreams** ([0:00](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=0s))
+- What it takes to make a dream possible; welcome to Mindtree Kalinga and its Global Learning Center, designed to create "engineers for tomorrow".
+- Four aspects of a memorable organisation: physical, digital and intellectual infrastructure, with emotional infrastructure on top.
+- Engineers in a hyper-connected world will need a very different mindset and capabilities.
+
+**Kalinga campus developments** ([1:09](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=69s))
+
+**Innovative soil reuse** ([2:00](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=120s))
+
+**Partnering for meal impact** ([2:45](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=165s))
+
+**Building Mindtree's future** ([3:42](https://www.youtube.com/watch?v=cDtk2WCCAP4&t=222s))
