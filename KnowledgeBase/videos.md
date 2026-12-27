@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 77 videos.
+Progress: 78 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1559,3 +1559,14 @@ Simplilearn, 15 September 2012, 46 min. Notes made from YouTube's auto-generated
 
 **Academic initiative** ([44:57](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=2697s))
 - IBM and Google provide a shared open-source cluster (Linux, Hadoop, Xen) for students.
+
+## [Cloud Computing : An Inspiring True Story](https://www.youtube.com/watch?v=eCv7EA9UpxY)
+TechThali, 24 May 2014, 1.5 min. Notes made from YouTube's auto-generated transcript
+
+**The problem** ([0:00](https://www.youtube.com/watch?v=eCv7EA9UpxY&t=0s))
+- The New York Times wanted its public-domain archive, from 1851 onward, free on the web; articles existed as separate scanned image pieces.
+- Stitching them on demand would slow the site, so they were converted to PDFs once: 11 million articles, 4 TB.
+
+**The solution and cost** ([0:40](https://www.youtube.com/watch?v=eCv7EA9UpxY&t=40s))
+- Developer Derek Gottfrid used open-source tools on 100 EC2 virtual machines, with 1.5 TB of output stored in S3.
+- The job took about 24 hours and cost roughly $240.
