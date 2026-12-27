@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 35 videos.
+Progress: 36 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -795,3 +795,19 @@ MIT OpenCourseWare, Chalk Radio clip: Sarah Hansen with Ana Bell, 2 June 2025, 3
 - Basic programming lets you take generated code as a starting point, test it, and fix small faults yourself.
 - Repeated re-prompting adds the ambiguity of English to a probabilistic model, so errors can stack up.
 - Hansen's point: the ability to verify is the human part; handing AI every decision costs you self-reliance.
+
+## [Expert Talk on Disruptive Tech in Fintech: Agentic AI in Banking](https://www.youtube.com/watch?v=dZsJwh--U4A)
+Paresh Ashara, on chayarishika's channel (unlisted), 17 March 2025, 18 min. Notes made from YouTube's auto-generated transcript
+
+**Generative vs agentic AI** ([0:00](https://www.youtube.com/watch?v=dZsJwh--U4A&t=0s))
+- Generative AI creates content in response to prompts, with a person reading the output and prompting again. An agent is given an objective, gathers data, plans, acts through APIs and tools, and adapts from feedback.
+- Behind it are large or small language models, retrieval augmented generation, tuning on in-house data, and a master agent that splits work among specialist agents.
+
+**Worked example: commercial credit appraisal** ([6:43](https://www.youtube.com/watch?v=dZsJwh--U4A&t=403s))
+- Today analysts collect statements, ratings and relationship notes, compute ratios, assess risk and draft the memo by hand, with repeated committee revisions.
+- With agents: a routing agent splits the task; separate agents collect and ingest data, run financial analysis, assess risk, check policy compliance and draft the memo. A human still reviews and approves.
+
+**Other use cases** ([11:54](https://www.youtube.com/watch?v=dZsJwh--U4A&t=714s))
+- Real-time fraud interception, including payment scams; portfolio rebalancing; savings goal management; tailored lending, pricing, insurance and offers.
+- Forecasting, KYC and onboarding, and automating intake of documents in many formats.
+- His view: not yet mainstream, likely to become so within a year or two.
