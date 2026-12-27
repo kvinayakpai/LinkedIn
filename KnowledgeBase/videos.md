@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 6 videos.
+Progress: 7 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -193,3 +193,34 @@ Anthropic, 6 July 2026, 5 minutes.
 
 **Consciousness** ([4:34](https://www.youtube.com/watch?v=rKV5JcALQoQ&t=274s))
 - The experiments cannot show whether an AI experiences or feels anything, only that it has a small reasoning workspace above automatic processing.
+
+## [How AI is reshaping financial services (Paresh Ashara, Quinte Financial Technologies)](https://www.youtube.com/watch?v=g4qgsW3kTlc)
+AI Speed (Luxhammer channel), host Evan Cholfin, 14 May 2026, 29 minutes.
+
+**Background** ([1:29](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=89s))
+- Ashara has about 27 years in IT services for financial firms. He says they try new technology early but must balance it against regulation.
+- Many are only exploring AI. Production needs business owners to take charge and see real return.
+
+**What Quinte builds** ([4:18](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=258s))
+- It supports US banks and credit unions in contact centres, loan servicing, mortgage checks, KYC and disputes, much of it manual.
+- Its platform (heard as "QIDISK" or "QI desk") automates email, chat and voice, so staff can do higher-value work.
+
+**Data problem** ([7:53](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=473s))
+- Poor data quality in core and loan systems undermines models. Banks need to handle growth without adding staff in step.
+
+**Document use cases** ([10:50](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=650s))
+- Plain-English search over loan files helps compliance staff show why each application was approved or rejected. A mortgage can have 15 to 20 documents.
+- For commercial loans, AI can check completeness and draft a request for missing items in minutes instead of days.
+
+**Barriers** ([17:40](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=1060s))
+- Clean, standardised data with metadata and a single view of each customer.
+- Explaining and documenting model decisions for risk management.
+- Change management, as staff fear job loss. He frames AI as a co-pilot and says it is less capable than the hype.
+
+**Real versus hype** ([21:42](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=1302s))
+- Front office is cautious; give AI output to relationship managers rather than directly to customers.
+- Middle office already uses machine learning for credit decisions; generative AI can also write the credit memo.
+- Back office checks, servicing and fraud case work are ripe. His order of readiness: back, middle, front.
+
+**Next 12 months** ([26:05](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=1565s))
+- He hopes clients adopt the platform and expects AI built into core systems, with many decisions made in real time without people.
