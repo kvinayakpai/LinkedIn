@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 60 videos.
+Progress: 61 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1263,3 +1263,21 @@ Fivetran (unlisted): David Millman, partner engineer, 13 July 2023, 10 min. Note
 **Channel and load** ([4:14](https://www.youtube.com/watch?v=Pnf8BTnfhjs&t=254s))
 - A one-to-one replication channel; tables can be picked individually or by SAP business module, with readable names drawn from SAP metadata.
 - "Refresh" runs the historical load, creating missing target tables, after which real-time capture and integrate cycles start.
+
+## [Sponsored by: LTIMindtree, Fast-Track to Future with GenAI-Powered Lakehouse](https://www.youtube.com/watch?v=zoElBxJnA-o)
+Databricks Data + AI Summit: Abhishek Patel (LTIMindtree) and Xue Yang (Databricks), 26 July 2023, 19 min. Notes made from YouTube's auto-generated transcript
+
+**Why generative AI** ([2:15](https://www.youtube.com/watch?v=zoElBxJnA-o&t=135s))
+- Interest reaches non-technical people; forecasts are cited for drug discovery, marketing content and AI spend.
+
+**Migration pain points** ([4:42](https://www.youtube.com/watch?v=zoElBxJnA-o&t=282s))
+- Manual effort, lift-and-shift code not optimised for Databricks, weak test cases and missing documentation.
+
+**Databricks offering** ([6:49](https://www.youtube.com/watch?v=zoElBxJnA-o&t=409s))
+- One platform to build, fine-tune, deploy and monitor; external model APIs, the open Dolly model and dataset, MLflow, a coming vector database, and Unity Catalog governance.
+
+**Accelerator demo** ([10:01](https://www.youtube.com/watch?v=zoElBxJnA-o&t=601s))
+- Converts Teradata objects to PySpark with Azure OpenAI, then optimises, comments, documents and generates test cases with data.
+
+**Risks** ([15:32](https://www.youtube.com/watch?v=zoElBxJnA-o&t=932s))
+- Pace outrunning understanding, convincing phishing, code leaving for public models, copyright ownership and job concerns.
