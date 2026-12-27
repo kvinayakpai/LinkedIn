@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 218 of 554 pages.
+Progress: 236 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -657,3 +657,57 @@ Schmidt argues that machine learning will bring large benefits, and that society
 
 ## [The rise of the notebooks](https://opendatascience.com/jupyter-zeppelin-beaker-the-rise-of-the-notebooks/)
 A 2015 comparison of SageMath, Jupyter, Zeppelin and Beaker for interactive data work.
+
+## [Julia for numerical computing](https://learn.microsoft.com/en-us/archive/blogs/machinelearning/julia-a-fresh-approach-to-numerical-computing)
+A post by two people from Julia Computing arguing that Julia gives readable code at close to C speed, with GPU and machine learning support.
+
+## [Data science application forms](https://www.dataquest.io/blog/career-guide-data-science-application-forms/)
+Dataquest advises applying on company sites, tailoring answers, tidying GitHub and LinkedIn, and applying even before feeling ready.
+
+## [Beginners' data science learning plan 2017](https://www.analyticsvidhya.com/blog/2017/01/learning-plan-2017-beginners-data-science/)
+Kunal Jain's infographic setting out a study path that pairs theory with practice.
+
+## [19 maths and statistics courses](https://www.analyticsvidhya.com/blog/2017/01/19-mooc-mathematics-statistics-datascience-machine-learning/)
+A list of free or low-cost online courses for data science, grouped from beginner to advanced.
+
+## [Eight data trends for 2017](https://www.oreilly.com/radar/8-data-trends-on-our-radar-for-2017/)
+Ben Lorica expects more deep learning, demand for data engineering, managed cloud services, simpler tools and attention to fairness.
+
+## [Data analysis before maths](https://www.r-bloggers.com/2016/05/the-real-prerequisite-for-machine-learning-isnt-math-its-data-analysis/)
+The author argues that beginners in machine learning need data cleaning, exploring and plotting skills far more than advanced maths.
+
+## [The rise of the data engineer](https://www.freecodecamp.org/news/the-rise-of-the-data-engineer-91be18f1e603)
+Maxime Beauchemin describes data engineering growing from business intelligence into a code-based discipline close to software engineering.
+
+## [Finding the work you were meant to do](https://www.ted.com/ideas/7-lessons-about-finding-the-work-you-were-meant-to-do/)
+Seven lessons from StoryCorps founder Dave Isay: a calling takes effort and courage, often grows from hardship and can come at any age.
+
+## [Is your smartphone listening?](https://www.digitaltrends.com/phones/is-your-smartphone-listening-to-your-conversations/)
+A 2017 article saying the larger concern is how much data phones and apps collect, and advising a check of microphone permissions.
+
+## [Robert Waldinger: what makes a good life](https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness)
+A talk on lessons from a very long study of adult development, challenging the idea that fame and money bring happiness. Based on the talk's description only.
+
+## [Engineering systems that learn](https://www.oreilly.com/radar/software-engineering-of-systems-that-learn-in-uncertain-domains/)
+Peter Norvig notes that software is harder to build where answers are uncertain. Based on the introduction only.
+
+## [IT leaders' predictions for 2017](https://enterprisersproject.com/article/2016/12/2017-future-technology-predictions-it-leaders)
+Fifteen leaders expect growth in IoT, automation through AI, DevOps, containers and cloud spending, with AI overhyped in the near term.
+
+## [Amazon Athena launch](https://aws.amazon.com/blogs/aws/amazon-athena-interactive-sql-queries-for-data-in-amazon-s3/)
+AWS introduces serverless SQL queries over files in S3, charged by the amount of data scanned.
+
+## [AWS Snowmobile](https://aws.amazon.com/blogs/aws/aws-snowmobile-move-exabytes-of-data-to-the-cloud-in-weeks/)
+AWS announces a shipping container that carries up to 100 PB of data to its cloud.
+
+## [Data science tools without coding](https://www.analyticsvidhya.com/blog/2018/05/19-data-science-tools-for-people-dont-understand-coding/)
+A list of drag-and-drop and automated tools that let non-programmers prepare data and build models.
+
+## [QA blog](https://www.qa.com/resources/blog/)
+A training provider's page of articles and expert views on AI, security and data skills.
+
+## [O'Reilly home page](https://www.oreilly.com/)
+The home page of O'Reilly's learning platform of books, videos, live events and hands-on practice.
+
+## [Siemens Rapidminer](https://www.siemens.com/en-us/products/rapidminer/)
+Siemens' product page for a suite covering data preparation, machine learning, knowledge graphs and AI agents.
