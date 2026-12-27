@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 7 videos.
+Progress: 8 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -224,3 +224,47 @@ AI Speed (Luxhammer channel), host Evan Cholfin, 14 May 2026, 29 minutes.
 
 **Next 12 months** ([26:05](https://www.youtube.com/watch?v=g4qgsW3kTlc&t=1565s))
 - He hopes clients adopt the platform and expects AI built into core systems, with many decisions made in real time without people.
+
+## [The Thinking Game (documentary about Demis Hassabis and DeepMind)](https://www.youtube.com/watch?v=d95J8yzvjbQ)
+Google DeepMind channel, uploaded 25 November 2025, 84 minutes.
+
+**The mission** ([0:08](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=8s))
+- Hassabis wants to solve artificial general intelligence and use it on hard science problems. He and Shane Legg began when AI was unfashionable in academia.
+- Investors asked about products and revenue. Peter Thiel was the first big backer, and they stayed in London to suit long research.
+- Games became the training ground for general learning systems.
+
+**Atari and Google** ([10:20](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=620s))
+- Combining deep learning with Q-learning, the system went from failing at Pong to unbeatable, found the tunnel strategy in Breakout and learned around 50 games.
+- Google bought DeepMind for a reported £400 million. It stayed independent in London and gained computing power.
+
+**AlphaGo and AlphaZero** ([14:26](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=866s))
+- AlphaGo learned from amateur games, then self-play. It beat Lee Sedol, including "move 37", which it judged a human would play once in 10,000 times.
+- Its later match with Ke Jie is presented as China's "Sputnik moment".
+- AlphaZero started with no human data and became superhuman within a day.
+
+**Early life and StarCraft** ([22:30](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=1350s))
+- Hassabis was a chess prodigy. A needless resignation around age 12 made him question spending such brainpower on chess.
+- Agents learned to stand and cross obstacles from rewards alone.
+- AlphaStar beat professionals 10 to 0, then lost a live game to MaNa.
+
+**Ethics** ([33:34](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=2014s))
+- Speakers raise military use and surveillance. Hassabis calls autonomous weapons a very bad idea and rejects "move fast and break things". Comparisons are drawn with the Manhattan Project.
+
+**Bullfrog, Cambridge and proteins** ([38:39](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=2319s))
+- After winning a competition, he worked at Bullfrog as a teenager on Theme Park's simulated visitors, then turned down £1 million to go to Cambridge.
+- There friend Tim Stevens introduced him to protein folding: predicting a protein's shape from its amino acids.
+
+**First CASP attempt** ([48:52](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=2932s))
+- DeepMind, joined by John Jumper, first tried its usual methods and struggled with limited data.
+- At CASP13 AlphaFold ranked first (25 of 43 hardest proteins), but biologists found the accuracy not yet useful.
+
+**AGI reflections** ([54:00](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=3240s))
+- Hassabis guesses about a dozen breakthroughs remain. Legg worries AGI may come faster than we can prepare. Others discuss values, human-like systems, job displacement and governance.
+
+**CASP14** ([1:06:54](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=4014s))
+- A strike team added biology and physics knowledge and rebuilt the data pipeline, working through the Covid lockdown.
+- The organiser, John Moult, judged the results outstanding; the film treats a 50-year problem as solved.
+
+**Giving it away** ([1:14:33](https://www.youtube.com/watch?v=d95J8yzvjbQ&t=4473s))
+- Instead of running a service, they predicted structures on a huge scale and released about 200 million openly.
+- The film ends with Hassabis saying AGI is on the horizon and every moment matters.
