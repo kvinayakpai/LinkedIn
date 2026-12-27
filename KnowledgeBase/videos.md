@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 43 videos.
+Progress: 44 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -904,3 +904,26 @@ Presto Foundation: IBM session (the description names Kevin), 9 July 2024, 5 min
 
 **Vector store** ([4:40](https://www.youtube.com/watch?v=8Qa4kp1zjik&t=280s))
 - The embedded Milvus vector database stores embeddings for RAG, grounding chatbots and other AI applications in your own data.
+
+## [TSC Keynote (PrestoCon Day 2024)](https://www.youtube.com/watch?v=1KKqIAp5XHk)
+Presto Foundation: Tim Meehan, TSC chair and IBM engineer, 9 July 2024, 34 min. Notes made from YouTube's auto-generated transcript
+
+**What Presto is** ([2:22](https://www.youtube.com/watch?v=1KKqIAp5XHk&t=142s))
+- An open source SQL engine built to be fast and interactive, federating data wherever it lives, pluggable without forking, and scaling from tens to thousands of workers.
+- Uses: dashboards, BI and notebooks, interactive exploration, cost-saving batch work, Presto on Spark for long reliable jobs, and data-driven apps.
+
+**History** ([10:46](https://www.youtube.com/watch?v=1KKqIAp5XHk&t=646s))
+- Created at Facebook around 2012 to fill the gap between a fast but sometimes inaccurate engine and slow, batch-only Hive.
+- The creators forked it in 2019 (PrestoSQL, now Trino). Open governance under the Linux Foundation followed.
+- Since 2020 the focus has been lakehouse problems, above all the Velox-based C++ engine, intended to become the default.
+- Users named include Meta, Uber, ByteDance, Adobe and Bolt (100,000 daily queries).
+
+**Landscape and disaggregation** ([16:24](https://www.youtube.com/watch?v=1KKqIAp5XHk&t=984s))
+- Data tooling has exploded since 2012 and about half of the 2012 projects are gone; he reads this as an unsettled field with no clear winner.
+- The decade's story is the database splitting apart: storage from compute, batch from interactive, ingestion, table formats (Iceberg, Delta, Hudi) and now catalogs (Unity, Polaris).
+- His view: consolidate on the parts that matter (SQL interface, table formats, catalogs) and keep variety elsewhere.
+
+**Roadmap and community** ([28:37](https://www.youtube.com/watch?v=1KKqIAp5XHk&t=1717s))
+- C++ connectors: Hive read and write, Iceberg read (writes coming) and TPC-H; a Helm chart is planned.
+- Recent work: Iceberg REST catalog, filter pushdown, data caching, materialized CTEs, history-based optimizer.
+- Commits up three times in three years, committers up 80%, over 1,000 contributors and 285 new PR submitters in a year.
