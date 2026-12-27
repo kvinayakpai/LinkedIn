@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 76 videos.
+Progress: 77 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1533,3 +1533,29 @@ SiliconANGLE theCUBE: John Furrier with the two guests, 30 September 2018, 15 mi
 
 **Impact of the region** ([10:43](https://www.youtube.com/watch?v=sX2a5WSdGio&t=643s))
 - Lower costs from consolidating many ministries' data centres, better security, startups and fintech; a keynote figure put procurement time down 60%.
+
+## [Introduction To Exin Cloud Computing / Exin Cloud Computing Foundation / Simplilearn](https://www.youtube.com/watch?v=A8_9hwC4jO4)
+Simplilearn, 15 September 2012, 46 min. Notes made from YouTube's auto-generated transcript; product details reflect 2012
+
+**Course scope** ([0:06](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=6s))
+- Preparation for EXIN's Cloud Computing Foundation exam: concepts, implementation, management, security, legal matters and SLAs.
+
+**Deployment and service models** ([5:53](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=353s))
+- Private, public and community clouds; SaaS, PaaS and IaaS.
+- Traits: on-demand self-service, rapid elasticity, metered use, massive scale, virtualisation, resilience and geographic spread.
+
+**History and building blocks** ([13:40](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=820s))
+- Ideas from Licklider and McCarthy in the 1960s; Salesforce (1999), AWS (2002), EC2 (2006); bandwidth growth made it practical.
+- Cloud repackages cluster, grid and utility computing plus virtualisation; grid example: SETI volunteers.
+
+**Trends** ([24:36](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=1476s))
+- Grid and distributed computing declined while interest in cloud rose from about 2007, driven by cost cutting.
+
+**AWS features** ([31:28](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=1888s))
+- EBS storage and snapshots, regions and availability zones (99.95% EC2 SLA), elastic IPs, VPC, CloudWatch, auto scaling, load balancing, HPC clusters, VM import and Marketplace.
+
+**Case studies** ([41:59](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=2519s))
+- The New York Times converted its scanned archive to PDFs on 100 rented machines in about a day; NASDAQ stored market data in S3.
+
+**Academic initiative** ([44:57](https://www.youtube.com/watch?v=A8_9hwC4jO4&t=2697s))
+- IBM and Google provide a shared open-source cluster (Linux, Hadoop, Xen) for students.
