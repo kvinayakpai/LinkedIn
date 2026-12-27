@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 10 videos.
+Progress: 13 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -353,3 +353,35 @@ Dwarkesh Podcast, October 2025, about 146 minutes. Notes made from the transcrip
 **Teaching** ([2:14:58](https://www.youtube.com/watch?v=lXUZvyajciY&t=8098s))
 - Start with simple first-order ideas, as in his 100-line micrograd; pose the problem before the solution.
 - Learn on demand through projects, and explain to others to find gaps.
+
+## [Roger Federer's 2024 commencement address at Dartmouth](https://www.youtube.com/watch?v=pqWUuYTcG-o)
+Dartmouth College, June 2024. Notes made from the text published at https://home.dartmouth.edu/news/2024/06/2024-commencement-address-roger-federer
+- He left school at 16, "graduated" from tennis in 2022 and relates to graduates asking what comes next.
+- Lesson 1, effortless is a myth: looking relaxed took hard work and discipline, and talent includes patience and trust.
+- Lesson 2, it is only a point: even top players win only about 54% of points. He lost the 2008 Wimbledon final to Nadal and had to move on.
+- Lesson 3, life is bigger than the court: a full life helped him avoid burnout. His foundation for early education in Africa has helped nearly 3 million children.
+- He thanks family and teammates and urges graduates to be kind, try things and have fun. He ends with a forehand lesson.
+
+## [The Possibilities of AI (Sam Altman at Stanford)](https://www.youtube.com/watch?v=GLKoDkbS1Cg)
+Stanford eCorner, May 2024, 46 minutes. Notes made from Stanford's published transcript: https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/the-possibilities-of-ai-entire-talk-transcript.pdf
+- He calls this perhaps the best time to start a company since the internet and would pursue AI research.
+- Learn startups by running one, and avoid obvious ideas.
+- The open problem is turning PhD-level intelligence into useful products. Compute needs energy, data centres, chips and networking planned together.
+- Spending is justified if far more value is created; he defends releasing step by step.
+- He gives no AGI date, and worries more about subtle harms and slow social adaptation than sudden catastrophe.
+- His risk is being too pro-technology. He is most excited that the next model will be broadly smarter.
+- Expect frequent small releases, red teaming and audits, and wider access to compute.
+- Energy: a rough 80/20 bet on fusion versus solar with storage.
+- On the board crisis, he says the team was resilient and he returned for the people and mission; he would not design the nonprofit structure that way again.
+- A smarter-than-human AI is somewhat scary, but he sees it adding to society's shared capability.
+
+## [Andrew Ng: Building Faster with AI](https://www.youtube.com/watch?v=RNJCfif1dPY)
+Y Combinator AI Startup School, June 2025, 44 minutes. Notes made from a third-party transcript: https://singjupost.com/andrew-ng-building-faster-with-ai-transcript/
+- Speed of execution predicts startup success; his AI Fund starts about one company a month.
+- Applications are the biggest opportunity. Agentic loops of plan, draft, critique and revise give much better output.
+- Work on concrete ideas, one hypothesis at a time, and pivot fast. Experts' instincts are often quicker than data.
+- AI coding makes prototypes about 10x faster but production work only 30-50%. Secure code before shipping.
+- Code is cheap, so rebuilding is easier. More people should learn to code.
+- Product decisions are now the bottleneck. Feedback, fastest first: own judgement, friends, strangers, 100 testers, A/B tests.
+- Knowing AI building blocks and combining them is an edge.
+- Q&A: AGI is overhyped; fear narratives help fundraising; safety depends on use; moats matter less than users loving the product; worry about token cost later; do not build what leaves people worse off; protect open source.
