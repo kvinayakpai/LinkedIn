@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 34 videos.
+Progress: 35 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -788,3 +788,10 @@ Snowflake Developers: Keith Belanger with Karthik Raman (LTIMindtree), 8 July 20
 **LLM functions** ([27:14](https://www.youtube.com/watch?v=55YWp8CpjKw&t=1634s))
 - Classify, extract, translate and summarise from SQL, with several model families inside Snowflake's boundary.
 - Use the smallest model that does the job, and apply access controls.
+
+## [Do You Still Need to Learn Python in the Age of AI?](https://www.youtube.com/watch?v=hl2IeK4Ogl0)
+MIT OpenCourseWare, Chalk Radio clip: Sarah Hansen with Ana Bell, 2 June 2025, 3 min. Notes made from the video's transcript
+- Bell's answer is "trust but verify": AI tools can get even simple maths and programming wrong.
+- Basic programming lets you take generated code as a starting point, test it, and fix small faults yourself.
+- Repeated re-prompting adds the ambiguity of English to a probabilistic model, so errors can stack up.
+- Hansen's point: the ability to verify is the human part; handing AI every decision costs you self-reliance.
