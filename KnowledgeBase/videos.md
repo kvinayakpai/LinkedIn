@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 36 videos.
+Progress: 37 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -811,3 +811,7 @@ Paresh Ashara, on chayarishika's channel (unlisted), 17 March 2025, 18 min. Note
 - Real-time fraud interception, including payment scams; portfolio rebalancing; savings goal management; tailored lending, pricing, insurance and offers.
 - Forecasting, KYC and onboarding, and automating intake of documents in many formats.
 - His view: not yet mainstream, likely to become so within a year or two.
+
+## [Video unavailable](https://www.youtube.com/watch?v=ak7e81mEeoI)
+Checked 27 December 2026
+- YouTube shows this video as unavailable, so no notes could be made.
