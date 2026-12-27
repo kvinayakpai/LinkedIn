@@ -434,16 +434,6 @@ Anthropic, August 2025. Brief notes made from a copy of the transcript in a publ
 - Defences are layered (model training, classifiers, monitoring, account signals, sharing indicators); defenders need AI too.
 - Dual use is hard, since defensive requests can look like attacks.
 
-## [Ep 283: The Forgotten Greatness of PV Narasimha Rao (The Seen and the Unseen)](https://www.youtube.com/watch?v=kGxucyjgcUo)
-Amit Varma with Vinay Sitapati, June 2022, over 4 hours. PARTIAL: covers only about the first third of a third-party transcript: https://saket-choudhary.me/seenunseencap/283.html
-- Rao is presented as the compromise prime minister of 1991 who led the reforms and whose party now plays him down.
-- Godse shared RSS criticisms, but Sitapati sees no solid evidence the RSS was involved in the murder.
-- On Hindutva, Sitapati sees the treatment of Muslims as the main problem, and says debate on Hindu nationalism lacks diverse peer pushback.
-- Indian society mixes group segregation with tolerance.
-- Sitapati's path: Rishi Valley, National Law School, Harvard Law, Indian Express, Princeton PhD, Ashoka University.
-- Rao played the hand he was dealt; the 1984 riots, when he was home minister, were his worst hour.
-- Later themes: contingency in history, journalism versus history, fading reform economists.
-
 ## [The AI Dilemma: Should We Embrace It or Fear It? (Tejasvi Surya Podcast)](https://www.youtube.com/watch?v=94pddy_bijM)
 Tejasvi Surya with Dr Pratosh A.P. (IISc), 18 October 2026, 1 h 42 min, Kannada-English. Notes made from YouTube's auto-generated transcript, which garbles some words
 
@@ -1743,3 +1733,68 @@ Netflix India, 31 October 2025, 1:52. Notes made from the video's transcript and
 - Nehma will not mark an insect as a pest, because it eats only the rotten parts and helps the plant survive.
 - She compares AI to a child that learns wrong things if fed wrong information.
 - Her manager answers that the client decides what counts as a pest and her job is only to label.
+
+## [Ep 283: The Forgotten Greatness of PV Narasimha Rao (The Seen and the Unseen)](https://www.youtube.com/watch?v=kGxucyjgcUo)
+Amit Varma with Vinay Sitapati (political scientist, author of Half-Lion), 27 June 2022, 4 h 22 min. Notes made from the video's auto-generated transcript; political judgements below are the speakers'
+
+**Judging leaders, and how to argue about the BJP** ([0:00](https://www.youtube.com/watch?v=kGxucyjgcUo&t=0s))
+- Varma opens by asking how much of what happens under a leader is down to that leader.
+- Sitapati says no solid evidence shows the RSS was involved in Gandhi's murder, though Godse shared its criticisms of Gandhi.
+- He says the real charge against Hindutva today is majoritarianism and its treatment of Muslims, and that weak allegations hurt critics.
+- Liberalisation is now broad political common sense; Hindu nationalism, by contrast, gets little ideologically mixed peer debate.
+
+**Bombay childhood, tolerance and groups** ([20:10](https://www.youtube.com/watch?v=kGxucyjgcUo&t=1210s))
+- The walk from Bandra station through Muslim, Jain, Marathi and Catholic areas taught him coexistence.
+- Indians live largely in segregated groups yet tolerate each other; he wants group life kept private and individual conduct in public.
+- Varma worries that group identity can break into large-scale violence.
+
+**Sitapati's path and mentors** ([36:03](https://www.youtube.com/watch?v=kGxucyjgcUo&t=2163s))
+- Rishi Valley, National Law School, Harvard Law, the Indian Express, a Princeton PhD, then Ashoka University.
+- Harvard showed him he could do what he enjoyed and that corporate law was not for him.
+- From Shekhar Gupta and Raj Kamal Jha he took storytelling, keeping the writer out of the story and resisting left or right categories.
+
+**Cards dealt, and 1984** ([54:10](https://www.youtube.com/watch?v=kGxucyjgcUo&t=3250s))
+- Rao could not control his cards (child marriage, minority government, crisis, party rivals), only how he played them.
+- As home minister in 1984 he accepted an order that police report to the prime minister's office; Sitapati judges him harshly for protecting his career.
+
+**Writing history and biography** ([1:11:17](https://www.youtube.com/watch?v=kGxucyjgcUo&t=4277s))
+- Nothing in history was inevitable, though writers must remember readers know how it ended.
+- He calls himself a political scientist interested in causes, using archives and many interviews.
+- Disagree with strong scholars such as Romila Thapar respectfully and with equal rigour.
+- Contentious claims need several sources; transparency earns the reader's trust.
+- Make hard economics readable with stories ("honey" with the medicine).
+
+**Research and writing method** ([1:59:30](https://www.youtube.com/watch?v=kGxucyjgcUo&t=7170s))
+- Write before research feels complete; leave gaps and fill them later.
+- Start with a mock table of contents, file notes under chapter and section, and be willing to drop ideas.
+- His central question for the book: how to bring change without holding much power.
+- Teaching at Ashoka and Princeton sharpened his work.
+
+**The archives and the man** ([2:19:40](https://www.youtube.com/watch?v=kGxucyjgcUo&t=8380s))
+- Rao's son gave him about 45 cartons of private papers and diaries, backed by some 100 interviews.
+- Rao was a lonely introvert who was also curious and action-oriented: part Hamlet, part Don Quixote, hence "half lion".
+- He knew many languages and taught himself computer programming in his sixties.
+
+**Chief minister, parties and exile** ([2:47:35](https://www.youtube.com/watch?v=kGxucyjgcUo&t=10055s))
+- Pushing land reform as Andhra chief minister cost him the job; he learned to reform quietly while claiming continuity.
+- Sitapati dates the hollowing of Congress to Indira Gandhi and argues it was not inevitable; Varma is less sure.
+- Sitapati argues Modi and Amit Shah build the BJP as an institution.
+- Rao used spells out of power to read and learn, and avoided rash moves.
+
+**Ministries under Indira and Rajiv** ([3:10:40](https://www.youtube.com/watch?v=kGxucyjgcUo&t=11440s))
+- His economics stayed protectionist until 1991, though his foreign policy views softened earlier.
+- As minister he drafted well, mastered his subjects and acted, for example on Navodaya schools.
+- After Rajiv Gandhi's death he deflected an offer of the party presidency that he suspected was a trap.
+
+**1991 and the reforms** ([3:40:00](https://www.youtube.com/watch?v=kGxucyjgcUo&t=13200s))
+- Cabinet secretary Naresh Chandra's note set out the case for ending the licence-permit raj.
+- Rao kept the industry ministry and chose Manmohan Singh as finance minister for his honesty and experience.
+- Changes were framed as continuing Nehru and Rajiv; he survived confidence votes partly through inducements and splits.
+- Reforms in telecom, banking and aviation came after the crisis had passed, so IMF pressure does not explain them.
+- Agriculture, labour, health and education saw too little.
+
+**Babri Masjid, nuclear programme and legacy** ([4:06:40](https://www.youtube.com/watch?v=kGxucyjgcUo&t=14800s))
+- Sitapati calls not imposing central rule an error, but says Rao lacked political cover and has been unfairly maligned.
+- He says Rao advanced the nuclear and delivery programmes and left testing ready for his successor, Vajpayee.
+- Congress sidelined him after death; Sitapati wants his record of transforming India remembered.
+- Reading picks: Upinder Singh's Ancient India: Culture of Contradictions and Brideshead Revisited.
