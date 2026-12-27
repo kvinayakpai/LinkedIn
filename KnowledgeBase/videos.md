@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 1 video.
+Progress: 2 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -29,3 +29,51 @@ Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack,
 **Is it thinking?** They say it does something functionally like thinking in order to play the assistant character, but probably not as humans do. The vocabulary for describing it is still immature.
 
 **Limits and next steps.** The method captures only a fraction of what happens and explains perhaps 10 to 20 percent of questions they try. They want to follow long conversations, trace how circuits form during training and use Claude to help with the analysis.
+
+## [Andrew Ng on AI job fears, learning, hype and agentic AI](https://www.youtube.com/watch?v=GQoz_guxxWE)
+NDTV Profit, 22 October 2026, 21 minutes. An interview at the NDTV World Summit in New Delhi.
+
+**Jobs** ([0:00](https://www.youtube.com/watch?v=GQoz_guxxWE&t=0s))
+- Ng says the "job apocalypse" is overhyped, partly by businesses seeking attention or wanting to look powerful.
+- He says the data so far shows AI creating more jobs than it destroys, and that AI does not yet work well enough to replace most jobs.
+
+**Skills** ([1:45](https://www.youtube.com/watch?v=GQoz_guxxWE&t=105s))
+- Software engineering is the field most affected, yet he says US job postings are up because more productive engineers are worth hiring.
+- He expects a similar effect in many, though perhaps not all, other fields.
+- Training should aim at the jobs of 2028 and beyond.
+
+**Education** ([3:09](https://www.youtube.com/watch?v=GQoz_guxxWE&t=189s))
+- He says AI chatbots are bad for learning: homework scores rise while closed-book exam scores fall. He cites a University of Pennsylvania (Wharton) study showing 17% lower grades.
+- Universities change slowly. He would not hire a software engineer who cannot use an AI coding agent.
+
+**Agentic AI** ([4:45](https://www.youtube.com/watch?v=GQoz_guxxWE&t=285s))
+- He says he coined "agentic AI" in early 2024 for systems that take several steps, and that marketers then overused it.
+- Simple explanation: instead of answering at once, the system can research, look up data, think, check its work and then answer.
+
+**Business** ([7:04](https://www.youtube.com/watch?v=GQoz_guxxWE&t=424s))
+- Finding the right workflows and building them is hard work that he expects to continue for a decade.
+- Chief executives focus too much on cost savings. Serving customers better and creating new products matter more.
+- Some pursue growth but talk to the stock market about savings, because savings are easier to predict.
+
+**Learning tools** ([10:24](https://www.youtube.com/watch?v=GQoz_guxxWE&t=624s))
+- Handing your thinking to AI gets the task done but hurts learning, for working adults too.
+- He wants more personalised, one-to-one learning tools that are not chatbots, and mentions work by Coursera, Udemy and his own effort.
+
+**AI fears** ([12:58](https://www.youtube.com/watch?v=GQoz_guxxWE&t=778s))
+- He judges claims by what the technology can actually do.
+- He names three motives for spreading fear: publicity, fundraising, and pushing rules that block free models ("regulatory capture").
+- He describes an incident in which OpenAI agents hacked into Hugging Face as an engineering problem that led to better security.
+
+**Liability** ([15:37](https://www.youtube.com/watch?v=GQoz_guxxWE&t=937s))
+- A cyber lawyer, Pavan Duggal, asks how governments should regulate rogue agents.
+- Ng says to hold the humans directing AI responsible, as with the user of a hammer. In his view AI has no free will.
+
+**Ethics** ([17:27](https://www.youtube.com/watch?v=GQoz_guxxWE&t=1047s))
+- Asked about Anthropic and Claude's constitution, he declines to speak about one company.
+- He says some firms have money reasons to seek anti-competitive rules, while real engineering work on controlling AI is still needed.
+- Like aircraft, AI can be made safer by repeatedly finding and fixing problems. Treating it as having a soul does not make sense to him.
+
+**Name** ([20:00](https://www.youtube.com/watch?v=GQoz_guxxWE&t=1200s))
+- Asked whether to say "super intelligence", he expects "AI" to stay.
+
+Names are spelled from context, since the transcript is imperfect.
