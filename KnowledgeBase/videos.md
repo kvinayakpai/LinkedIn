@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 82 videos.
+Progress: 83 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1616,3 +1616,10 @@ MIT CSAIL, 19 April 2016, 1.5 min. The video has music but no narration, so note
 **The loop** ([0:00](https://www.youtube.com/watch?v=b6Hf1O_vpwQ&t=0s))
 - Logs become behavioural indicators; unsupervised learning clusters them and surfaces suspicious events.
 - An analyst tags which events are real attacks; supervised models learn from the tags and apply them to the next data.
+
+## [Data Science Lifecycle with Zeppelin and Spark](https://www.youtube.com/watch?v=J6Ei1RMG5Xo)
+Spark Summit Europe: Moon soo Lee (creator of Apache Zeppelin), 29 October 2015, 29 min. No transcript or captions on YouTube; notes are from public listings of the talk, not from the recording
+
+**What the talk covers, per its abstract elsewhere** ([0:00](https://www.youtube.com/watch?v=J6Ei1RMG5Xo&t=0s))
+- How Zeppelin's web notebook and Spark integration support each step of the data science lifecycle: data transformation, exploration, machine learning and reporting.
+- Source: https://www.meetup.com/dfw-data-science/events/231891250 (a meetup talk of the same title by the same speaker).
