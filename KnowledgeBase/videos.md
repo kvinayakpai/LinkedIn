@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 66 videos.
+Progress: 67 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1332,3 +1332,21 @@ Microsoft Bay Area: Dean Paron, 31 October 2019, 6 min. Notes made from YouTube'
 
 **Portable version** ([4:26](https://www.youtube.com/watch?v=ciSkeL7nZ8U&t=266s))
 - Ruggedised (810G), under 10 pounds with battery, fits in a backpack; aimed at disaster relief, research and search and rescue.
+
+## [Introducing the Next Generation Data Science Workspace, Keynote Spark + AI Summit 2020](https://www.youtube.com/watch?v=HsfMmBfQtvI)
+Databricks: Clemens Mewald with a demo by Lauren Richie, 25 June 2020, 18 min. Notes made from the video's transcript
+
+**Why** ([2:12](https://www.youtube.com/watch?v=HsfMmBfQtvI&t=132s))
+- A cited study says only about 15% of Fortune 1000 firms run AI widely in production; laptops, hosted notebooks and production systems each force a trade-off.
+
+**New workspace** ([4:20](https://www.youtube.com/watch?v=HsfMmBfQtvI&t=260s))
+- Open and collaborative, Git based, with one environment from experiment to production.
+
+**Features** ([5:37](https://www.youtube.com/watch?v=HsfMmBfQtvI&t=337s))
+- Git-backed Projects (preview), environment set up from the repository, Jupyter and RStudio support, co-editing and comments.
+
+**Demo** ([8:47](https://www.youtube.com/watch?v=HsfMmBfQtvI&t=527s))
+- Clones a Prophet forecasting example, scales it per store with Koalas, writes to Delta, then schedules it weekly.
+
+**Dashboard** ([16:15](https://www.youtube.com/watch?v=HsfMmBfQtvI&t=975s))
+- Notebook widgets let decision makers pick store and forecast without code.
