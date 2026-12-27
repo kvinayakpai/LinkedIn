@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 55 videos.
+Progress: 56 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1165,3 +1165,30 @@ CMU Database Group (Vaccination Database Talks): Deepak Majeti (Ahana), 19 April
 - No end-to-end benchmarks yet; early Velox-only TPC-H comparisons with DuckDB were comparable or better, and optimiser quality still matters.
 - Ahana focuses Presto on execution, Trino more on federation.
 - Shared engines save engineering effort; systems still differ in optimisers, operators and function sets.
+
+## [The future of databases with generative AI](https://www.youtube.com/watch?v=aU0AJjC50os)
+Google Cloud Tech (Next '23): Sailesh Krishnamurthy (Google Cloud), Gil Perez (Deutsche Bank), Mohit Saxena (InMobi), posted 19 December 2023, 44 min. Notes made from the video's transcript
+
+**Why databases matter for generative AI** ([0:47](https://www.youtube.com/watch?v=aU0AJjC50os&t=47s))
+- LLMs alone lack accurate, current, private data; operational databases ground them.
+- Vector indexing inside the database lets one query combine structured filters with semantic search, without a new data stack.
+- AlloyDB AI offers in-database embeddings and vector search he says is 10x faster than standard Postgres.
+
+**Deutsche Bank** ([7:38](https://www.youtube.com/watch?v=aU0AJjC50os&t=458s))
+- A 2020 partnership with Google; cloud moves needed approval from more than 46 regulators.
+- AI/ML chosen as the next big thing in 2021; business interest was lukewarm until ChatGPT.
+- A hackathon drew 1,700 people; use cases were mapped to job skills, with code generation for 8,000 developers prominent.
+- Their focus is the orchestration layer, and they treat prompts as intellectual property.
+
+**Orchestration patterns** ([18:36](https://www.youtube.com/watch?v=aU0AJjC50os&t=1116s))
+- Embeddings only: find similar open bugs with a nearest-neighbour SQL query.
+- LLM only: fill a prompt template from the database to draft a customer email (retrieval, augmentation, generation).
+- Both: retrieve only the most relevant chat history as long-term memory, keeping prompts small.
+- He predicts embeddings for structured data too.
+
+**InMobi Glance** ([29:06](https://www.youtube.com/watch?v=aU0AJjC50os&t=1746s))
+- Lock screen, home screen and TV content for about 450 million devices.
+- Moved some legacy systems to Spanner; wants the database to hold semantic context with the content to cut ranking computation.
+
+**Duet AI in databases** ([37:14](https://www.youtube.com/watch?v=aU0AJjC50os&t=2234s))
+- Chat help in the console, SQL generation and completion, and migration help, including suggesting similar stored-procedure fixes in bulk.
