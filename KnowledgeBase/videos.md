@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 44 videos.
+Progress: 45 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -927,3 +927,32 @@ Presto Foundation: Tim Meehan, TSC chair and IBM engineer, 9 July 2024, 34 min. 
 - C++ connectors: Hive read and write, Iceberg read (writes coming) and TPC-H; a Helm chart is planned.
 - Recent work: Iceberg REST catalog, filter pushdown, data caching, materialized CTEs, history-based optimizer.
 - Commits up three times in three years, committers up 80%, over 1,000 contributors and 285 new PR submitters in a year.
+
+## [2343: LTIMindtree - How Is Digital Transformation Shaping Our Future?](https://www.youtube.com/watch?v=Mk1knWANFHo)
+The Tech Talks Daily Podcast: Neil C. Hughes with Sudhir Chaturvedi, President, LTIMindtree, 25 June 2024, 44 min. Notes made from YouTube's auto-generated transcript
+
+**Background** ([1:32](https://www.youtube.com/watch?v=Mk1knWANFHo&t=92s))
+- LTIMindtree at the time: just over 82,000 people, about $4.3 billion revenue.
+
+**Concerns about GenAI** ([2:45](https://www.youtube.com/watch?v=Mk1knWANFHo&t=165s))
+- He calls it the biggest shift since the internet, with four issues: trust (hallucination, bias, explainability), security and confidentiality, regulation lagging the technology, and cost (token pricing varies widely).
+
+**Impact on operations** ([7:37](https://www.youtube.com/watch?v=Mk1knWANFHo&t=457s))
+- Insurance contact centres: AI transcribes calls, tracks actions and summarizes agreements, so agents can focus on the customer.
+- Trade finance processing has gone from days to minutes or seconds through digitization.
+
+**Investment and growth** ([13:52](https://www.youtube.com/watch?v=Mk1knWANFHo&t=832s))
+- A UK electronics retailer's sales in some categories rose 35% after adding buy-now-pay-later.
+- Over 42,000 staff trained in AI, with all to follow; the training is free to clients. He cites a study: 80% of jobs will see at least 19% of tasks affected.
+- An HVAC maker added about 15% to revenue with software that adjusts to building occupancy. Banks send personalized wealth-management invitations.
+
+**Media and boardroom** ([22:18](https://www.youtube.com/watch?v=Mk1knWANFHo&t=1338s))
+- Broadcast has moved to the cloud, creating a digital content supply chain with digitized rights management.
+- Boards now ask how AI changes technology and business strategy, moving past showcase proofs of concept; build a GenAI foundation (their model has 23 building blocks).
+
+**ESG and society** ([29:11](https://www.youtube.com/watch?v=Mk1knWANFHo&t=1751s))
+- Examples: 2 million metric tons of carbon cut for a utility, a flight-emissions tracker with Thomas Cook, about 20 refineries targeting 10% cuts, and a UNHCR information tool for staff serving 2 million refugees.
+
+**Outlook** ([35:42](https://www.youtube.com/watch?v=Mk1knWANFHo&t=2142s))
+- Excited by AI, quantum computing (which also threatens encryption) and robotics.
+- Books: Shoe Dog; Thinking, Fast and Slow; How Will You Measure Your Life.
