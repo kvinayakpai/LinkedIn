@@ -1,6 +1,6 @@
 # Machine learning and data science
 
-57 pages, newest share first. [Back to index](../README.md)
+59 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -110,6 +110,8 @@
 - [Every single Machine Learning course on the internet, ranked by your reviews](https://www.freecodecamp.org/news/every-single-machine-learning-course-on-the-internet-ranked-by-your-reviews-3c4a7b8026c0) – freecodecamp.org
   - Keywords: learning, machine, course, reviews, courses
   - My note: Nice artilce
+- [labs.google: home page](https://labs.google/) – labs.google
+  - My note: Found this interesting link which is at the intersection of Machine Learning &amp; Visualization
 - [AI²: an AI-driven predictive cybersecurity platform (MIT CSAIL)](https://www.youtube.com/watch?v=b6Hf1O_vpwQ) – youtube.com
   - Keywords: ai-driven, predictive, cybersecurity, platform, mit
   - My note: How AI can help Cyber Security and become a powerful aid to human analysts
@@ -131,6 +133,8 @@
 - [Alphabet's Eric Schmidt: Embrace Machine Learning](https://www.newsweek.com/2017/01/20/google-eric-schmidt-embrace-machine-learning-not-fear-it-540369.html) – newsweek.com
   - Keywords: learning, technology, machine, world, alphabet
   - My note: Though the title says Machine Learning - Its about change and not necessarily Machine Learning only - Technological advances to be more precise
+- [opendatascience.com: jupyter zeppelin beaker the rise of the notebooks](https://opendatascience.com/jupyter-zeppelin-beaker-the-rise-of-the-notebooks/) – opendatascience.com
+  - My note: Interesting analysis of different Data Science Notebooks
 - [Julia – A Fresh Approach to Numerical Computing](https://learn.microsoft.com/en-us/archive/blogs/machinelearning/julia-a-fresh-approach-to-numerical-computing) – learn.microsoft.com
   - Keywords: julia, computing, language, numerical, gpu
   - My note: Interesting article, got me to read more on - Data Science Notebook - Julia - Jupyter - Zeppelin

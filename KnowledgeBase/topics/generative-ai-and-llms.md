@@ -1,6 +1,6 @@
 # Generative AI and LLMs
 
-54 pages, newest share first. [Back to index](../README.md)
+52 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -71,7 +71,7 @@
   - Keywords: interpretability, understanding, models, think, anthropic
   - My note: If you are an AI enthusiast and have one hour that you want to spend to understand latest developments in AI, then spend the hour on this. I have spent more than that 😄 Nowadays, when I listen to a video, instead of…
 - [Generative AI for Everyone](https://www.coursera.org/learn/generative-ai-for-everyone) – coursera.org
-  - Keywords: minutes, generative, course, everyone, certificate
+  - Keywords: minutes, generative, course, everyone, andrew
   - My note: Andreas Horn says The biggest career mistake in 2025? Thinking Al doesn't apply to you. Mastering Al isn't optional anymore. It's the difference between leading and being replaced. Regardless of your professional role,…
 - [Tracing the thoughts of a large language model (Anthropic)](https://www.youtube.com/watch?v=Bj9BD2D3DzA) – youtube.com
   - Keywords: tracing, thoughts, large, language, model
@@ -97,11 +97,9 @@
 - [Andrew Ng interview: India’s big AI opening is at application level on top of LLMs: Andrew Ng - The Economic Times](https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-big-ai-opening-is-at-application-level-on-top-of-llms-andrew-ng/articleshow/112474965.cms?from=mdr) – economictimes.indiatimes.com
   - Keywords: andrew, india, big, opening, application
   - My note: We seem to be fortunate to come across a lot of exciting opportunities to build valuable AI projects. One of them wound up launching in India--Jivi Health. We were fortunate to find Ankur Jain, who's a fantastic CEO,…
-- [theregister.com: on prem 2024 07 25 generative ai is helping ibms mainframes to grow 1388009](https://www.theregister.com/on-prem/2024/07/25/generative-ai-is-helping-ibms-mainframes-to-grow/1388009) – theregister.com
+- [Generative AI is helping IBM’s mainframes to grow](https://www.theregister.com/on-prem/2024/07/25/generative-ai-is-helping-ibms-mainframes-to-grow/1388009) – theregister.com
+  - Keywords: ibm, ago, days, revenue, percent
   - My note: Catchy title You're not hallucinating: generative AI is helping IBM's mainframes grow
-- [What CEOs talked about in Q2 2024: AI, data centers, and up-and-coming LLMs](https://iot-analytics.com/what-ceos-talked-about-in-q2-2024/) – iot-analytics.com
-  - Keywords: data, islands, calls, republic, iot
-  - My note: 6 key questions that CEOs should ask themselves based on the insights in this article: 1) AI integration: How can we leverage AI to enhance our existing products and services, and what new opportunities can we explore…
 - [The Rise of AI Data Infrastructure / Felicis](https://www.felicis.com/blog/ai-data-infrastructure) – felicis.com
   - Keywords: data, training, model, memory, pipelines
   - My note: Very nicely articulated and nicely depicted
@@ -178,9 +176,3 @@
 - [New AI fake text generator may be too dangerous to release, say creators](https://www.theguardian.com/technology/2019/feb/14/elon-musk-backed-ai-writes-convincing-news-fiction) – theguardian.com
   - Keywords: system, text, gpt, openai, research
   - My note: Deepfake for text
-
-## 2017
-
-- [Google Labs: Google's home for AI experiments](https://labs.google/) – labs.google
-  - Keywords: google, experiments, music, labs, flow
-  - My note: Found this interesting link which is at the intersection of Machine Learning &amp; Visualization

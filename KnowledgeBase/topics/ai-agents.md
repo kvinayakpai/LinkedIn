@@ -66,8 +66,7 @@
   - My note: Future of work, already a reality in some organisations McKinsey Now Has 60,000 Employees: 25,000 of Them Are AI Agents - Business Insider
 - [arxiv.org: pdf 2512 10398](https://arxiv.org/pdf/2512.10398) – arxiv.org
   - My note: Here is an interesting paper on an interesting topic. I am a visual learner so have taken screenshots from the paper and put it in comments Here is a learner-friendly summary of the paper created by Gemini Headline: AI…
-- [Meta and Harvard Researchers Introduce the Confucius Code Agent (CCA): A Software Engineering Agent that can Operate at Large-Scale…](https://www.marktechpost.com/2026/01/09/meta-and-harvard-researchers-introduce-the-confucius-code-agent-cca-a-software-engineering-agent-that-can-operate-at-large-scale-codebases/) – marktechpost.com
-  - Keywords: agent, confucius, code, claude, model
+- [marktechpost.com: 2026 01 09 meta and harvard researchers introduce the confucius code agent cca a software engineering agent that can…](https://www.marktechpost.com/2026/01/09/meta-and-harvard-researchers-introduce-the-confucius-code-agent-cca-a-software-engineering-agent-that-can-operate-at-large-scale-codebases/) – marktechpost.com
   - My note: Very interesting article that introduced me to Confucius SDK and Confucius Code Agent and then encouraged me to read the underlying paper and then I reread this article and enjoyed every sentence especially the key…
 - [Instructed Retriever: Unlocking System-Level Reasoning in Search Agents](https://www.databricks.com/blog/instructed-retriever-unlocking-system-level-reasoning-search-agents) – databricks.com
   - Keywords: instructed, retriever, query, retrieval, search
@@ -154,5 +153,5 @@
 ## 2015
 
 - [KDnuggets](https://www.kdnuggets.com/) – kdnuggets.com
-  - Keywords: kdnuggets, data, december, engineering, python
+  - Keywords: python, kdnuggets, data, engineering, december
   - My note: Nice collection. I have had many of my team members attending The Analytics Edge course and vouching for it

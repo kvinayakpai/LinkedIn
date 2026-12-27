@@ -1,12 +1,11 @@
 # Other
 
-63 pages, newest share first. [Back to index](../README.md)
+64 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
 
-- [Stock Available but No Distribution: Server Issue Hits Ration Supply in Gujarat - DeshGujarat](https://deshgujarat.com/2026/05/05/stock-available-but-no-distribution-server-issue-hits-ration-supply-in-gujarat/) – deshgujarat.com
-  - Keywords: distribution, ration, gujarat, stock, modi
+- [One moment, please...Loader](https://deshgujarat.com/2026/05/05/stock-available-but-no-distribution-server-issue-hits-ration-supply-in-gujarat/) – deshgujarat.com
   - My note: What happens when a failing IT system causes disruption of food grain supply to hundreds of thousands of households?
 - [linkedin.com: posts ltm larsenandtoubrocompany ltm itstimetooutcreate activity 7470366422326665217 H 3n](https://www.linkedin.com/posts/ltm-larsenandtoubrocompany_ltm-itstimetooutcreate-activity-7470366422326665217-H-3n?rcm=ACoAAAA2hA4BgGc-e1bLqOQN834BU6v9Kx6QhiQ) – linkedin.com
   - My note: Outcome based pricing is how we Outcreate
@@ -27,7 +26,7 @@
 
 ## 2024
 
-- [personalexcellence.co: files infographic emotional journey of creating anything great png](https://personalexcellence.co/files/infographic-emotional-journey-of-creating-anything-great.png) – personalexcellence.co
+- [One moment, please...Loader](https://personalexcellence.co/files/infographic-emotional-journey-of-creating-anything-great.png) – personalexcellence.co
   - My note: Change is something which we all have to deal with. Liked this visual very much
 - [Lamini-Memory-Tuning/research-paper.pdf at main · lamini-ai/Lamini-Memory-Tuning](https://github.com/lamini-ai/Lamini-Memory-Tuning/blob/main/research-paper.pdf) – github.com
   - Keywords: lamini-memory-tuning, research-paper, pdf, main, lamini-ai
@@ -38,9 +37,6 @@
 - [Definition of Doherty threshold](https://www.pcmag.com/encyclopedia/term/doherty-threshold) – pcmag.com
   - Keywords: doherty, threshold, response, definition, encyclopedia
   - My note: Doherty threshold A response time that does not exceed 400 milliseconds (4/10ths of a second). Conceived by Walter Doherty and Ahrvind Thadani, the Doherty threshold is an objective for keeping the user thoroughly…
-- [PrestoCon Day 2024](https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3) – web.cvent.com
-  - Keywords: prestocon, day
-  - My note: Waiting for the unveiling of one of the most promising open source SQL engines
 - [x.com: balajivis status 1791525727558578397](https://x.com/balajivis/status/1791525727558578397) – x.com
 - [The most important AI trends in 2024 (IBM Technology)](https://www.youtube.com/watch?v=sGZ6AlAnULc) – youtube.com
   - Keywords: important, trends, ibm, technology
@@ -83,6 +79,8 @@
 
 ## 2021
 
+- [njlifehacks.com: give and take adam grant summary](https://www.njlifehacks.com/give-and-take-adam-grant-summary/) – njlifehacks.com
+  - My note: I read the book summary below and felt I had to share it with a larger audience. Many times there is an urge we have to share what has worked for us with others, so that they too gain from that experience. Fifteen…
 - [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI (DeepLearningAI)](https://www.youtube.com/watch?v=06-AZXmwHjo) – youtube.com
   - Keywords: chat, andrew, mlops, model-centric, data-centric
   - My note: Finally managed to get uninterrupted time to complete listening to this. Totally worth spending an hour #datacentricai #machinelearning #ai #deeplearning #mlops
@@ -91,6 +89,8 @@
   - My note: Are you an influencer? Should you become one? Novel thoughts :)
 - [youtube.com: watch](https://www.youtube.com/watch?v=eHTCR1BDhhA) – youtube.com
   - My note: The global datasphere will grow from 45 zettabytes in 2019 to 175 by 2025. Nearly 30% of the world’s data will need real-time processing - IDC #data
+- [techcommunity.microsoft.com: blog excelblog announcing lambda turn excel formulas into custom functions 1925546](https://techcommunity.microsoft.com/blog/excelblog/announcing-lambda-turn-excel-formulas-into-custom-functions/1925546) – techcommunity.microsoft.com
+  - My note: If you are someone who uses excel for number crunching then you would love this :) With LAMBDA, you have re-use and composability in Excel Thanks Kalyan Vennelakanti for directing me to this :) #microsoftexcel…
 
 ## 2020
 
@@ -144,6 +144,8 @@
   - My note: Interesting technology for future
 - [cdn-images-1.medium.com: v2 resize:fit:1600 1P4nj9fJjSeJ9 c0rwSZqlg png](https://cdn-images-1.medium.com/v2/resize:fit:1600/1*P4nj9fJjSeJ9-c0rwSZqlg.png) – cdn-images-1.medium.com
   - My note: Had a hearty laugh
+- [metamaven.com: home page](https://www.metamaven.com/) – metamaven.com
+  - My note: Worth a read for AI enthusiasts
 
 ## 2018
 
@@ -175,9 +177,6 @@
 
 ## 2015
 
-- [Check out rajabandot (@rajabandot_link) on Linkme](https://link.me/rajabandot_link) – link.me
-  - Keywords: rajabandot, linkme, check, link, login
-  - My note: Very nice article
 - [Burden of Dreams - Mindtree Kalinga (Mindtree Ltd.)](https://www.youtube.com/watch?v=cDtk2WCCAP4) – youtube.com
   - Keywords: mindtree, burden, dreams, kalinga, ltd
   - My note: Mindtree Kalinga - Mindtree's own fully residential training facility

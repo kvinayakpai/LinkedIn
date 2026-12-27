@@ -81,7 +81,7 @@
 ## 2022
 
 - [Defining Technical Debt](https://mrpaulandrew.com/2022/01/27/defining-technical-debt/) – mrpaulandrew.com
-  - Keywords: technical, debt, data, paul, azure
+  - Keywords: technical, debt, data, paul, blog
   - My note: Very nice way of defining Technical Debt #technicaldebt
 - [Building a Data Mesh Architecture in Azure – Part 8 – What is a Data Product?](https://mrpaulandrew.com/2022/05/05/building-a-data-mesh-architecture-in-azure-part-8-what-is-a-data-product/) – mrpaulandrew.com
   - Keywords: data, product, mesh, azure, blog

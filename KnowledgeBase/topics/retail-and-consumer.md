@@ -14,8 +14,7 @@
 - [Retailers See Fraud Schemes Evolve as Shoplifting Declines, NRF Study Finds / NRF](https://nrf.com/media-center/press-releases/retailers-see-fraud-schemes-evolve-as-shoplifting-declines-nrf-study-finds) – nrf.com
   - Keywords: retail, nrf, theft, retailers, fraud
   - My note: Few years ago, I was in San Francisco, in a shopping mall and was surprised to see many security guards moving around the floor. Then I heard an alarm go off and heard that someone managed to steal a pair of shoes. When…
-- [Predicting inventory record inaccuracy: essential findings](https://ecrloss.com/research-paper/predicting-inventory-record-inaccuracy/) – ecrloss.com
-  - Keywords: retailers, inventory, iri, stock, items
+- [ecrloss.com: research paper predicting inventory record inaccuracy](https://ecrloss.com/research-paper/predicting-inventory-record-inaccuracy/) – ecrloss.com
   - My note: Inventory record inaccuracy (IRI) – the gap between what is physically present in the store and what the system believes is in stock – quietly erodes sales, absorbs scarce labour, and distorts replenishment decisions.
 - [The availability effect report 2026 / Retail Economics &amp; DHL / Retail Economics](https://www.retaileconomics.co.uk/retail-insights/thought-leadership-reports/the-availability-effect-trust-margin-loyalty-grocery-2026) – retaileconomics.co.uk
   - Keywords: retail, availability, report, grocery, gaps

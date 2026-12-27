@@ -67,6 +67,8 @@
 - [Apache XTable™ (Incubating)](https://xtable.apache.org/) – xtable.apache.org
   - Keywords: apache, xtable, table, delta, format
   - My note: OpenTable is now XTable
+- [web.cvent.com: event e4603a8d 4318 458f ae74 2b8afb85907c](https://web.cvent.com/event/e4603a8d-4318-458f-ae74-2b8afb85907c/?cn=sPJ4C4wPR2C4KHYuw0WirA&sms=3) – web.cvent.com
+  - My note: Waiting for the unveiling of one of the most promising open source SQL engines
 - [Populate data lakehouses easier than ever with DataStage support for Iceberg and Delta Lake table formats](https://community.ibm.com/community/user/blogs/caroline-garay/2024/04/17/populate-data-lakehouses-easier-than-ever-with-dat) – community.ibm.com
   - Keywords: data, formats, datastage, table, iceberg
   - My note: IBM's Watsonx.data is an open lakehouse now becomes more powerful with the addition of DataStage connectivity, it becomes easier to move data from any source on to Watsonx.data
@@ -157,7 +159,7 @@
 ## 2020
 
 - [Snowflake to offer BI capabilities with Snowsight](https://www.techtarget.com/news/Snowflake-to-offer-BI-capabilities-with-Snowsight/844562/) – techtarget.com
-  - Keywords: data, snowflake, snowsight, cloud, capabilities
+  - Keywords: data, snowflake, snowsight, cloud, tool
   - My note: If you are using Snowflake, then Snowsight might interest you #snowflake #datavisualization #clouddw #data #bi
 - [okt.to: 048ARh](https://okt.to/048ARh) – okt.to
   - My note: In case you missed yesterday’s webinar, you can now watch it on demand! Tune in to Modernizing Data Ecosystems: Real-World Experiences. Our expert panel covers hot topics like data mesh, data marketplace, and the…
@@ -185,9 +187,6 @@
 
 ## 2019
 
-- [Future of MongoDB could be brighter than other NoSQL engines](https://www.techtarget.com/news/Future-of-MongoDB-could-be-brighter-than-other-NoSQL-engines/845153/) – techtarget.com
-  - Keywords: nosql, mongodb, database, data, products
-  - My note: Future of NoSQL engines? Future is unstructured data? - Interesting thoughts
 - [AWS data lake and data warehouse options for the cloud](https://www.techtarget.com/news/AWS-data-lake-and-data-warehouse-options-for-the-cloud/865036/) – techtarget.com
   - Keywords: data, aws, lake, redshift, lakes
   - My note: Must read for Data Enthusiasts, working on AWS ecosystem - For continuous data ingestion workloads, Glue is a great extract, transform and load (ETL) framework. When the data ingestion is event-based and infrequent, it…
@@ -243,9 +242,9 @@
 - [lightshow.lol: community](https://lightshow.lol/community/) – lightshow.lol
   - Keywords: bulbs, orignal, vortex, community, purple
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
-- [Amazon.in](https://www.amazon.in/dp/8126562811) – amazon.in
+- [amazon.in: dp 8126562811](https://www.amazon.in/dp/8126562811) – amazon.in
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
-- [Amazon.in](https://www.amazon.in/dp/1454908270) – amazon.in
+- [amazon.in: dp 1454908270](https://www.amazon.in/dp/1454908270) – amazon.in
   - My note: Two must read big data books, one is 3 years old costly and yet total value for money. Human face of big data I love the hard copy version however there is a flip book version at however it is not really readable…
 - [Big data's biggest problem: It's too hard to get the data in - ZDNET](https://www.zdnet.com/article/big-datas-biggest-problem-its-too-hard-to-get-the-data-in/) – zdnet.com
   - Keywords: data, big, problem, zdnet, biggest

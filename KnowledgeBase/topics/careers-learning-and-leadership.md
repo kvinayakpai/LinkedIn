@@ -1,6 +1,6 @@
 # Careers, learning and leadership
 
-48 pages, newest share first. [Back to index](../README.md)
+45 pages, newest share first. [Back to index](../README.md)
 
 
 ## 2026
@@ -62,9 +62,6 @@
 
 ## 2021
 
-- [Give and Take by Adam Grant (Book Summary)](https://www.njlifehacks.com/give-and-take-adam-grant-summary/) – njlifehacks.com
-  - Keywords: givers, matchers, giver, takers, others
-  - My note: I read the book summary below and felt I had to share it with a larger audience. Many times there is an urge we have to share what has worked for us with others, so that they too gain from that experience. Fifteen…
 - [okt.to: 4iYyg9](https://okt.to/4iYyg9) – okt.to
   - My note: Mindtree builds upon its strong growth momentum with yet another outstanding quarter. For details, please visit: Maintains EBITDA margin at 20.5% while making aggressive investments in further expanding domain, digital…
 - [okt.to: jDw9WC](https://okt.to/jDw9WC) – okt.to
@@ -80,9 +77,6 @@
 - [Bengaluru-based Newton School introduces all-women tech program](https://www.thenewsminute.com/article/bengaluru-based-newton-school-introduces-all-women-tech-program-141346) – thenewsminute.com
   - Keywords: newton, school, women, tech, program
   - My note: Bengaluru-based Newton School introduces all-women tech program The course will not only help women to rejoin the workforce after maternity leave but also enable them to switch their careers and join the tech industry.
-- [Announcing LAMBDA](https://techcommunity.microsoft.com/blog/excelblog/announcing-lambda-turn-excel-formulas-into-custom-functions/1925546) – techcommunity.microsoft.com
-  - Keywords: lambda, function, excel, illegalchars, functions
-  - My note: If you are someone who uses excel for number crunching then you would love this :) With LAMBDA, you have re-use and composability in Excel Thanks Kalyan Vennelakanti for directing me to this :) #microsoftexcel…
 
 ## 2020
 
@@ -137,9 +131,6 @@
 - [Artificial intelligence–What is so 'artificial' about it?](https://www.forbesindia.com/blog/technology/artificial-intelligence-what-is-so-artificial-about-it-294011.html) – forbesindia.com
   - Keywords: human, artificial, intelligence, machines, build
   - My note: Nice article explaining AI and its impact in simple language
-- [Jupyter, Zeppelin, Beaker: The Rise of the Notebooks](https://opendatascience.com/jupyter-zeppelin-beaker-the-rise-of-the-notebooks/) – opendatascience.com
-  - Keywords: notebook, zeppelin, data, notebooks, jupyter
-  - My note: Interesting analysis of different Data Science Notebooks
 - [How to Fill in Job Application Forms and When to Apply – Dataquest](https://www.dataquest.io/blog/career-guide-data-science-application-forms/) – dataquest.io
   - Keywords: data, job, application, science, apply
   - My note: Very nice and detailed explanation of the need for a data engineer and the types of a data engineer
