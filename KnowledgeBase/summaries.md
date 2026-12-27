@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 236 of 554 pages.
+Progress: 253 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -711,3 +711,54 @@ The home page of O'Reilly's learning platform of books, videos, live events and 
 
 ## [Siemens Rapidminer](https://www.siemens.com/en-us/products/rapidminer/)
 Siemens' product page for a suite covering data preparation, machine learning, knowledge graphs and AI agents.
+
+## [Vortex Community](https://lightshow.lol/community/)
+A site for sharing light-show patterns and modes.
+
+## [Startups looking beyond Bangalore](https://thediplomat.com/2016/07/companies-are-moving-away-from-bangalore-indias-largest-it-hub/)
+The Diplomat reports in 2016 that costs, traffic and weak infrastructure lead some founders to smaller cities, while Bangalore keeps its talent advantage.
+
+## [A neural network that writes like Engadget](https://www.engadget.com/2015-12-02-neural-network-journalism-philip-k-dick.html)
+The author trained a model on the site's archive. It copied the style but produced no real meaning.
+
+## [MIT OpenCourseWare](https://ocw.mit.edu/)
+MIT's free publication of course notes, exams and videos, with no registration needed.
+
+## [How to learn data science](https://www.dataquest.io/blog/how-to-learn-data-science/)
+Dataquest argues for hands-on practice and projects, and gives a one-year study plan built around its own courses.
+
+## [Machine learning frameworks](https://www.kdnuggets.com/2016/04/top-15-frameworks-machine-learning-experts.html)
+A 2016 list of deep learning libraries, general toolkits and hosted services.
+
+## [A history of data mining](https://www.kdnuggets.com/2016/06/rayli-history-data-mining.html)
+A timeline from Bayes' theorem to deep learning.
+
+## [Python vs R](https://www.dataquest.io/blog/python-vs-r/)
+A side-by-side code comparison concluding that neither is better and the choice depends on the work.
+
+## [Markov chains explained](https://setosa.io/ev/markov-chains/)
+A visual, interactive introduction to states, transition probabilities and simulation.
+
+## [Retailer data vs syndicated data](http://www.cpgdatainsights.com/get-started-with-nielsen-iri/data-source-retailer-syndicated/)
+Explains that a retailer's own data covers one chain, while paid syndicated data shows the wider market.
+
+## [Four trends in security data science](https://www.oreilly.com/content/4-trends-in-security-data-science/)
+The 2016 article points to better investigation, cloud security services, attacks on machine learning and more product-ready tools.
+
+## [Learn data science with R](https://www.analyticsvidhya.com/blog/2016/02/complete-tutorial-learn-data-science-scratch/)
+A beginner's tutorial from installing R through data exploration to regression, decision trees and random forests.
+
+## [Top 10 data mining algorithms](https://www.kdnuggets.com/2015/05/top-10-data-mining-algorithms-explained.html)
+Raymond Li explains widely used algorithms in plain terms. Based on the first of three pages, covering C4.5, k-means and support vector machines.
+
+## [Fractal Analytics raises $100 million](https://inc42.com/flash-feed/fractal-analytics-100-mn-khazanah/)
+Inc42 reports an investment from Malaysia's sovereign fund, Khazanah, to support acquisitions and AI work.
+
+## [Flutura and industrial IoT](https://www.techinasia.com/flutura-indian-iot-startup-beating-ge)
+An Indian startup's software analyses machine sensor data to predict failures. Based on the part before the paywall.
+
+## [Machine learning for IoT security](https://techcrunch.com/2016/04/22/how-iot-security-can-benefit-from-machine-learning/)
+TechCrunch describes using machine learning to learn normal device behaviour and flag anomalies, with human review still needed.
+
+## [Uniserv address validation](https://www.uniserv.com/en/software/address-validation/)
+A product page for software that checks and corrects postal addresses.
