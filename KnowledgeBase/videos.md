@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 2 videos.
+Progress: 3 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -77,3 +77,35 @@ NDTV Profit, 22 October 2026, 21 minutes. An interview at the NDTV World Summit 
 - Asked whether to say "super intelligence", he expects "AI" to stay.
 
 Names are spelled from context, since the transcript is imperfect.
+
+## [Why a Claude Code engineer uses HTML files as AI specs (Thariq Shihipar)](https://www.youtube.com/watch?v=Qrpm7E80wQ0)
+How I AI, hosted by Claire Vo, 18 May 2026, 36 minutes.
+
+**Main idea** ([0:00](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=0s))
+- Shihipar says agent plans in Markdown had grown so long that he stopped reading them. HTML plans are easier to scan, can draw real mockups and keep him involved.
+- Plans still matter because a long agent run costs real money (he says eight hours could be about $500). He calls the new job allocating compute.
+
+**Brainstorming demo** ([7:40](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=460s))
+- He asks Claude for demo ideas in an HTML file and gets eight, each with a small mockup. He would not read eight ideas in a terminal.
+- He has Claude interview him to surface unknowns, then asks for an HTML implementation plan with mockups, excerpts and code.
+
+**Prompting** ([12:51](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=771s))
+- Give enough direction to get what you want without over-constraining. Ending with "whatever is needed" leaves Claude room.
+
+**Specs and tests** ([15:21](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=921s))
+- One HTML file can hold product notes, technical spec and demo script, or split them into tabs for different reviewers.
+- He likes to agree type interfaces; the host adds success criteria and tests. He says verification can be a rubric or a recorded demo.
+
+**Throwaway editing screens** ([20:23](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=1223s))
+- Disliking a table of charting rules, he asked for a custom interface just to edit them, with a button to copy the result back.
+- HTML plans are easy to share by link, and he sends his manager weekly updates in HTML.
+- He says only about 1% of the tokens he generates become production code; the rest go on plans, dashboards and interfaces.
+
+**Using the plan and design systems** ([25:34](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=1534s))
+- Clear the context, implement from the plan, and let a verifying agent compare the result with the mockup.
+- He keeps a design system (colours, type, spacing, components) as one HTML file that moves between projects. The host does this per component, which also helps marketers.
+
+**Comments and wrap-up** ([30:37](https://www.youtube.com/watch?v=Qrpm7E80wQ0&t=1837s))
+- A plan can have its own comment or annotation tool whose output is pasted back to Claude.
+- Workflow: brainstorm in HTML, plan in HTML, build a mini editor for weak parts, keep the design system in HTML.
+- In closing he says he does not shout at Claude and prefers to be friendly.
