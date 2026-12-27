@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 27 videos.
+Progress: 28 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -634,3 +634,8 @@ Snowflake: Sridhar Ramaswamy with Andrew Ng and Swami Sivasubramanian (AWS), 10 
 **Careers** ([27:03](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=1623s))
 - Sivasubramanian: programming is not computer science; keep fundamentals, maths and statistics. Each rise in abstraction increased the number of builders.
 - Ng: curricula lag; learn to code with AI's help, not the old way.
+
+## [Humans In The Loop, official trailer](https://www.youtube.com/watch?v=t0bB5X98TrQ)
+Netflix India, 31 October 2025, 1 min 52 s. Notes from the video description, not a transcript
+- A film by Aranya Sahay: Nehma, an Adivasi woman from Jharkhand and a single mother, starts labelling data for AI.
+- The theme is raising a child and a machine at once, and how far both misunderstand her.
