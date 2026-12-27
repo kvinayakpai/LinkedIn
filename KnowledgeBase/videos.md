@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 81 videos.
+Progress: 82 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1606,3 +1606,13 @@ DSCI panel, 2 August 2017, 58 min. No transcript or captions on YouTube, so note
 - AI, machine learning and NLP are increasingly used to predict, prevent and detect attacks; working with analysts, they are reported to be faster and more accurate than traditional threat intelligence.
 - Drivers: the volume of security blogs and reports, and the cost of false positives (estimated at $1.3 million a year per organisation).
 - Aim: shorter detection and response times, including malware-family detection for threat hunting.
+
+## [AI²: an AI-driven predictive cybersecurity platform](https://www.youtube.com/watch?v=b6Hf1O_vpwQ)
+MIT CSAIL, 19 April 2016, 1.5 min. The video has music but no narration, so notes are from the description and the diagram shown
+
+**The system** ([0:00](https://www.youtube.com/watch?v=b6Hf1O_vpwQ&t=0s))
+- Built by CSAIL and the start-up PatternEx; reported to predict 85% of cyber-attacks with continuing input from human experts.
+
+**The loop** ([0:00](https://www.youtube.com/watch?v=b6Hf1O_vpwQ&t=0s))
+- Logs become behavioural indicators; unsupervised learning clusters them and surfaces suspicious events.
+- An analyst tags which events are real attacks; supervised models learn from the tags and apply them to the next data.
