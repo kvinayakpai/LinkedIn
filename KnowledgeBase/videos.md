@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 73 videos.
+Progress: 74 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1484,3 +1484,25 @@ Marc Schweigert, 11 March 2019, 19 min. Notes made from YouTube's auto-generated
 **Lifecycle** ([15:21](https://www.youtube.com/watch?v=cg6skJ2Eez0&t=921s))
 - Solution packages (zip files) move an app between environments, with source control and Azure DevOps.
 - Environments can be added while licensed storage lasts. His conclusion: the question is "why not".
+
+## [Getting Started - Architecture & Key Concepts](https://www.youtube.com/watch?v=dZlBCLLL7UA)
+Snowflake, 14 November 2018, 7 min. Notes made from the video's transcript
+
+**Introduction** ([0:00](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=0s))
+- Snowflake is a cloud data warehouse delivered as a service: the vendor handles configuration, protection, availability and optimisation.
+
+**Architecture** ([0:48](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=48s))
+- It combines shared-disk and shared-nothing ideas in three layers (storage, compute, services) that scale independently.
+
+**Storage** ([1:26](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=86s))
+- Structured and semi-structured data (VARIANT for JSON, Parquet) queried with SQL; stored columnar, compressed and AES-256 encrypted.
+
+**Compute** ([2:25](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=145s))
+- Independent virtual warehouses share the same data, can be resized without downtime and can separate loading from querying.
+
+**Services and queries** ([3:33](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=213s))
+- Handles authentication, security, optimisation and metadata (zero-copy clone, time travel, sharing).
+- A query is checked and planned there, then run by a warehouse.
+
+**Management and price** ([5:28](https://www.youtube.com/watch?v=dZlBCLLL7UA&t=328s))
+- Little tuning; you pay for storage used and for warehouse size and running time.
