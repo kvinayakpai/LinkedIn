@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 15 videos.
+Progress: 17 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -405,3 +405,23 @@ May 2025, 27 minutes. Notes made from an auto-generated third-party transcript (
 - Everyone should learn to code; AI-assisted coding is real work, not just "vibes".
 - MCP is a useful but early standard; agent-to-agent work across teams is still immature.
 - For startups, speed matters most, then technical understanding.
+
+## [Context Engineering for AI Agents with LangChain and Manus](https://www.youtube.com/watch?v=6_BcCthVvb8)
+Webinar with Lance Martin and Yichao "Peak" Ji, 2025. Notes made from a third-party transcription: https://yuntaozhang999.github.io/context-engineering-for-ai-agents-with-langchain-and-manus
+- Agents pile up context with every tool call and get worse as it grows. Five fixes: offload, reduce, retrieve, isolate, cache.
+- Manus separates reversible compaction (keep a path or URL, drop the content) from irreversible summarising, used only when compaction is not enough. Reduce early, around 128K-200K tokens.
+- Sub-agents: give a short brief for simple tasks, or the full history for complex ones at higher cost.
+- Keep a small fixed set of tools (about 10-20); put the rest behind shell utilities and scripts.
+- Q&A: no vector index per session (grep and glob instead), plain line-based files, fixed schemas for summaries, few sub-agents, evaluation mainly by user ratings, no reinforcement learning yet.
+- Main advice: avoid over-engineering and simplify as models improve.
+
+## [Andrej Karpathy: Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g)
+November 2023, about 60 minutes. Notes made from a third-party write-up of the talk's script: https://transcripts-wiki-7ve.pages.dev/transcripts/intro-to-large-language-models
+- A model is two files: weights (about 140 GB for Llama 2 70B) and a small program to run them.
+- Training is lossy compression of about 10 TB of internet text; knowledge is fuzzy recall.
+- A base model produces internet-like documents; fine-tuning on conversations makes an assistant, then human preference rankings refine it.
+- Scaling laws make gains predictable as data and size grow.
+- Tools (search, calculator, code) and images and audio extend what it can do.
+- Future directions: slower deliberate "System 2" reasoning, self-improvement (limited by the lack of a reward signal) and customisation.
+- The "LLM OS" analogy: context window as RAM, tools as peripherals.
+- Security: jailbreaks, prompt injection and data poisoning.
