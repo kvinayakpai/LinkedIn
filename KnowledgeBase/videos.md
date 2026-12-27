@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 40 videos.
+Progress: 41 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -856,3 +856,19 @@ DeepLearningAI with Letta, 7 November 2024, 3 min trailer. Notes made from YouTu
 - Model APIs keep no memory between calls; history has to be packed into a limited context window.
 - The MemGPT paper has an LLM agent manage that window like virtual memory, moving data between it and external storage.
 - Course by Letta founders Charles Packer and Sarah Wooders: build a self-editing memory agent from scratch, use the open-source Letta framework, design memory blocks and connect multiple agents.
+
+## [What are AI Agents?](https://www.youtube.com/watch?v=F8NKVhkZZWI)
+IBM Technology: Maya Murad, 15 July 2024, 12 min. Notes made from the video's transcript
+
+**Compound AI systems** ([0:00](https://www.youtube.com/watch?v=F8NKVhkZZWI&t=0s))
+- A model alone only knows its training data and is costly to adapt. Wrapping it with databases, tools and checks gives better answers, as in looking up your remaining vacation days.
+- RAG is a common example, but with fixed code paths it fails on questions outside its design.
+
+**Agents** ([5:00](https://www.youtube.com/watch?v=F8NKVhkZZWI&t=300s))
+- An agent puts the model in charge of the logic: it reasons and plans, acts through tools (search, calculator, APIs, other models) and uses memory of its own working and past conversations.
+- ReAct: plan, act, observe the result, and repeat until the answer holds up.
+- Example: working out how much sunscreen to take to Florida by combining vacation days, weather, health guidance and arithmetic.
+
+**When to use which** ([10:40](https://www.youtube.com/watch?v=F8NKVhkZZWI&t=640s))
+- Autonomy is a sliding scale. Narrow, well-defined problems are more efficient as fixed programs; broad, complex ones such as resolving GitHub issues suit agents.
+- Early days, with a human usually kept in the loop.
