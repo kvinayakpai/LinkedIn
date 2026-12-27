@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 71 videos.
+Progress: 72 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1433,3 +1433,34 @@ TensorFlow: event promo, 19 February 2020, under 1 min. Notes made from the vide
 
 **Join** ([0:20](https://www.youtube.com/watch?v=pl_f83pvTGU&t=20s))
 - Sign up on the summit website and use the #TFDevSummit hashtag.
+
+## [MOSIP Open Source Day](https://www.youtube.com/watch?v=cd2NkVEFajk)
+IIIT-Bangalore: Wendy Hall, S. Rajagopalan, the Philippine Statistics Authority and the MOSIP team, streamed 14 February 2020, 1 h 59 min. Notes made from YouTube's auto-generated transcript; names may be misheard
+
+**Opening** ([2:20](https://www.youtube.com/watch?v=cd2NkVEFajk&t=140s))
+- MOSIP, a modular open-source identity platform, is presented at its 1.0 release as a major Indian open-source contribution; Morocco and the Philippines are partners.
+
+**Keynote: Wendy Hall** ([8:13](https://www.youtube.com/watch?v=cd2NkVEFajk&t=493s))
+- Her "four internets": the open one, the market-led US model, Europe's data-protection model (GDPR) and China's authoritarian model.
+- How India handles data governance matters greatly for the next half of the world coming online.
+
+**Why MOSIP** ([23:09](https://www.youtube.com/watch?v=cd2NkVEFajk&t=1389s))
+- About a billion people have no identity; custom national ID systems bring vendor lock-in, high cost and poor interoperability.
+- It is a configurable, modular platform (biometrics optional), MPL 2.0, with encryption, locking of authentication, virtual IDs and consent.
+- A Philippines sandbox has over 10,000 registrations.
+
+**Philippines** ([40:00](https://www.youtube.com/watch?v=cd2NkVEFajk&t=2400s))
+- A 2018 law (RA 11055) creates PhilSys; pilot since September 2019 with over 11,000 registered; 5,000 registration kits bought; most citizens to be enrolled by 2022.
+- MOSIP was chosen for flexibility, open standards, privacy by design and freedom from lock-in.
+
+**Roadmap** ([1:05:13](https://www.youtube.com/watch?v=cd2NkVEFajk&t=3913s))
+- 1.0 covers the identity lifecycle and authentication, with reference clients. Next: defects, performance, deployment scripts and a biometric partner test kit.
+- 2.0 ideas: cross-border and federated authentication, tablet and offline use, consent framework, tamper-proof logs, storing less biometric data, a marketplace.
+- Help wanted in security, databases, apps, fraud analytics and ethical hacking.
+
+**Questions** ([1:21:15](https://www.youtube.com/watch?v=cd2NkVEFajk&t=4875s))
+- Governance: executive committee, international advisory group and a technology committee that approves code.
+- Priorities follow adopters' needs. Data theft risk is met by certification, consent and open review; about 20% of each country's needs are customised.
+
+**Close** ([1:31:50](https://www.youtube.com/watch?v=cd2NkVEFajk&t=5510s))
+- Contributors are recognised; join through mosip.io, GitHub, JIRA and email.
