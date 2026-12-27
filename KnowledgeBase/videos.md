@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 54 videos.
+Progress: 55 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1129,3 +1129,39 @@ codebasics, premiered 9 September 2023, 7 min. Notes made from YouTube's auto-ge
 - You could store embeddings in a relational database and compare by cosine similarity, but linear search is too slow at millions or billions of records.
 - Vector databases index them; one method, locality sensitive hashing, groups similar vectors into buckets so only one bucket is searched.
 - The two benefits: fast search and efficient storage.
+
+## [Velox: An Open-source Unified Execution Engine](https://www.youtube.com/watch?v=WBvTHAUMLYU)
+CMU Database Group (Vaccination Database Talks): Deepak Majeti (Ahana), 19 April 2022, 62 min. Notes made from YouTube's auto-generated transcript
+
+**Why Velox** ([1:14](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=74s))
+- Data grows faster than hardware improves, and batch, analytical, streaming and ML systems all rebuild the same joins, filters, grouping and sorting.
+- Velox is an open-source C++ library of execution building blocks, aiming at performance, extensibility and consolidation; it has no SQL parser, global optimiser or control plane.
+- Early users include a Presto worker, Spark projects, Meta's XStream and TorchArrow. Substrait is related but consolidates query plans rather than execution.
+
+**Vectors** ([9:46](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=586s))
+- Flat, constant, dictionary, bias (delta) and sequence (run-length) encodings, close to Apache Arrow.
+- Strings use a 16-byte view (size, prefix, pointer; up to 12 bytes inline), unlike Arrow's offsets, allowing out-of-order and zero-copy work.
+- Lazy vectors load a column only if filters need it; dictionaries wrap other dictionaries to avoid copying, mainly worthwhile for strings and complex types.
+
+**Functions and expressions** ([17:43](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=1063s))
+- Custom scalar functions can be row-by-row or vectorised, registered by name; many Presto and Spark SQL functions already exist.
+- Expressions are compiled (constant folding, AND flattening, common subexpression elimination) and run only on active rows, often directly on encoded data.
+
+**Operators, IO, tasks and memory** ([24:19](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=1459s))
+- Plan nodes map to one or more operators; a Hive connector, DWRF and Parquet reads, and S3, HDFS and local files are supported.
+- Drivers move data through operator pipelines and can go off-thread when blocked, so the application, not the OS, controls scheduling.
+- Small objects come from the heap, large ones from mmap size classes (from Umbra); hierarchical memory pools track use and operators handle spilling. Linux and macOS only.
+
+**Caching and extensibility** ([36:48](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=2208s))
+- Memory and SSD caches with prefetching, merging of nearby reads and access tracking; the cache is not shared across clusters and is treated as disposable.
+- Functions, connectors, operators, file formats, types and cache policies can all be extended.
+
+**Prestissimo** ([43:40](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=2620s))
+- A C++ drop-in replacement for Presto's Java worker: the Java coordinator sends plan fragments as JSON, which are converted to Velox plans and run in parallel pipelines.
+- Code generation was still experimental and no LLVM was used.
+- Ahana offers managed Presto with the compute plane in the customer's own cloud account.
+
+**Q&A** ([54:19](https://www.youtube.com/watch?v=WBvTHAUMLYU&t=3259s))
+- No end-to-end benchmarks yet; early Velox-only TPC-H comparisons with DuckDB were comparable or better, and optimiser quality still matters.
+- Ahana focuses Presto on execution, Trino more on federation.
+- Shared engines save engineering effort; systems still differ in optimisers, operators and function sets.
