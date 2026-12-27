@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 83 videos.
+Progress: 84 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1623,3 +1623,20 @@ Spark Summit Europe: Moon soo Lee (creator of Apache Zeppelin), 29 October 2015,
 **What the talk covers, per its abstract elsewhere** ([0:00](https://www.youtube.com/watch?v=J6Ei1RMG5Xo&t=0s))
 - How Zeppelin's web notebook and Spark integration support each step of the data science lifecycle: data transformation, exploration, machine learning and reporting.
 - Source: https://www.meetup.com/dfw-data-science/events/231891250 (a meetup talk of the same title by the same speaker).
+
+## [BBC on Bitcoin & The Blockchain](https://www.youtube.com/watch?v=2ky3mDUoh74)
+BBC report by David Grossman, re-uploaded 11 June 2015, 5.5 min. Notes made from YouTube's auto-generated transcript
+
+**Why it matters** ([0:00](https://www.youtube.com/watch?v=2ky3mDUoh74&t=0s))
+- With trust in banking low, blockchain is presented as a fraud-resistant way for parties who do not trust each other to transact; investors and banks are betting on it.
+
+**How it works** ([1:47](https://www.youtube.com/watch?v=2ky3mDUoh74&t=107s))
+- Bitcoin needs no central bank: an immutable ledger records ownership, each transfer adds a block, and the whole network holds a copy, so double spending is spotted.
+
+**Other uses** ([2:26](https://www.youtube.com/watch?v=2ky3mDUoh74&t=146s))
+- Proving organic produce through the supply chain, pharmaceuticals, luxury goods, music and film piracy, insurance fraud.
+- Diamonds: a permanent record of each stone's attributes and custody, to keep out blood diamonds.
+- Smart contracts that enforce themselves, such as automatic road-use payments.
+
+**Doubts** ([4:42](https://www.youtube.com/watch?v=2ky3mDUoh74&t=282s))
+- Still experimental and possibly costly, since every node holds the same ledger instead of one master copy, and it is unproven.
