@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 72 videos.
+Progress: 73 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1464,3 +1464,23 @@ IIIT-Bangalore: Wendy Hall, S. Rajagopalan, the Philippine Statistics Authority 
 
 **Close** ([1:31:50](https://www.youtube.com/watch?v=cd2NkVEFajk&t=5510s))
 - Contributors are recognised; join through mosip.io, GitHub, JIRA and email.
+
+## [Why CDS?](https://www.youtube.com/watch?v=cg6skJ2Eez0)
+Marc Schweigert, 11 March 2019, 19 min. Notes made from YouTube's auto-generated transcript
+
+**The question** ([0:00](https://www.youtube.com/watch?v=cg6skJ2Eez0&t=0s))
+- Answers "is the Common Data Service just a database as a service?" with no: think Microsoft Access on the web with Azure's scale and enterprise features, grown from the Dynamics 365 extensibility framework.
+
+**Cloud models** ([1:58](https://www.youtube.com/watch?v=cg6skJ2Eez0&t=118s))
+- The more you hand to the vendor, the less control you keep. Low-code platforms give SaaS-like management with PaaS-like building blocks.
+
+**Building it yourself** ([4:00](https://www.youtube.com/watch?v=cg6skJ2Eez0&t=240s))
+- CDS resembles an N-tier application; on IaaS or even PaaS you would still pay for and manage scaling, redundancy, recovery, patching, security, auditing and compliance.
+
+**What it includes** ([7:53](https://www.youtube.com/watch?v=cg6skJ2Eez0&t=473s))
+- Azure AD sign-in, no-code data modelling and row/field security, import through Power Query, offline sync (then coming), model-driven apps, business rules and Flow automation, .NET extensions, reporting, Power BI and a REST API.
+- Defining an entity brings tables, views, forms, charts, security and services with it.
+
+**Lifecycle** ([15:21](https://www.youtube.com/watch?v=cg6skJ2Eez0&t=921s))
+- Solution packages (zip files) move an app between environments, with source control and Azure DevOps.
+- Environments can be added while licensed storage lasts. His conclusion: the question is "why not".
