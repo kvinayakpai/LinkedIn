@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 51 videos.
+Progress: 52 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1068,3 +1068,34 @@ The Artificial Intelligence Show: Paul Roetzer and Mike Kaput, 5 March 2024, 72 
 - Mistral Large came to Azure through a Microsoft deal.
 - Anthropic announced Claude 3 (Haiku, Sonnet, Opus) just before recording.
 - He signed SV Angel's "build AI for a better future" open letter.
+
+## [The Turing Lectures: The future of generative AI](https://www.youtube.com/watch?v=2kSl0xkq2lM)
+The Alan Turing Institute: Prof. Michael Wooldridge, host Hari Sood, 21 December 2023, 98 min. Notes made from the video's transcript
+
+**How machine learning works** ([6:09](https://www.youtube.com/watch?v=2kSl0xkq2lM&t=369s))
+- Supervised learning needs input-output examples; labelling photos on social media provides training data.
+- Neural networks are many tiny pattern recognisers. They took off this century with scientific advances, big data and cheap compute, and GPUs supercharged them from 2012.
+
+**Transformers and large models** ([20:16](https://www.youtube.com/watch?v=2kSl0xkq2lM&t=1216s))
+- The 2017 "Attention Is All You Need" paper introduced the transformer. GPT-3 (June 2020) had 175 billion parameters and about 500 billion words of training text.
+- At heart it is very powerful autocomplete; only big tech firms can afford to train such models.
+- Emergent abilities appeared that nobody trained for, such as some common-sense reasoning. Rich Sutton's "bitter lesson": scale wins.
+
+**Risks** ([36:59](https://www.youtube.com/watch?v=2kSl0xkq2lM&t=2219s))
+- Fluent and plausible errors (it gave him the wrong university), so fact-check anything serious.
+- Bias and toxic content; guardrails are shallow patches.
+- Copyright, intellectual property and GDPR: you cannot snip a person out of a network.
+- Fails outside its training data (a Tesla read signs carried on a truck as real signs). There is no mind or reasoning behind it.
+
+**Towards general AI** ([52:21](https://www.youtube.com/watch?v=2kSl0xkq2lM&t=3141s))
+- Human-level AI including physical tasks is far off; language-model systems that call specialist tools are likely within a couple of years.
+- Robotics and manual dexterity remain much harder than language.
+
+**Consciousness** ([1:02:05](https://www.youtube.com/watch?v=2kSl0xkq2lM&t=3725s))
+- Current models are not sentient: nothing happens between your messages and they have no experience.
+
+**Q&A** ([1:06:49](https://www.youtube.com/watch?v=2kSl0xkq2lM&t=4009s))
+- Small-language data is a problem; AI itself can help cut energy use.
+- You remain responsible for what you produce with AI; deployers and developers carry responsibility too.
+- Training on AI output over generations leads to "model collapse", so human content stays valuable.
+- The Turing test is now mostly historical; multimodal AI is the next big step.
