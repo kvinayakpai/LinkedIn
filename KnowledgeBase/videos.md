@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 30 videos.
+Progress: 31 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -700,3 +700,32 @@ IBM Technology: Tim Hwang with Martin Keen, Aaron Baughman and Abraham Daniels, 
 **LLM brain rot** ([34:30](https://www.youtube.com/watch?v=xawn4C43TWo&t=2070s))
 - A paper finds that training on short or sensational social posts causes lasting declines in reasoning and long-context understanding, and worse personality traits.
 - Lesson: data quality matters more than quantity; change tone through context rather than by training on junk.
+
+## [LTIMindtree's Sheba Fernando on Agentic AI in Industry](https://www.youtube.com/watch?v=7jwYA3ZxOms)
+Microsoft Diffusion AI Podcast, James Caton interviewing Sheba Fernando (VP, AI Solutions and Presales), 3 September 2025, 41 min. Notes made from YouTube's auto-generated transcript; figures are the speaker's own
+
+**What customers ask for** ([1:43](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=103s))
+- End-to-end process automation (customer service, help desks, audit, KYC) rather than one-off AI; 8-12 month projects shrinking to about 3.
+
+**Examples** ([3:18](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=198s))
+- A multi-agent assistant for an aerospace and building automation customer's service reps, integrated with Salesforce and ERP, cut call handling time 60%, with human oversight of replies.
+- Agents matched asset records across two systems so field staff get one located alert.
+
+**Micro-agents** ([7:30](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=450s))
+- Supplier-risk flow: watcher, orchestrator, analyser, advisor and notifier agents, with human feedback improving recommendations.
+
+**LTIMindtree's approach** ([12:31](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=751s))
+- A low-code, multi-cloud agent platform and marketplace with 300+ micro-agents and semantic caching to control token cost.
+
+**Agentic AI centre of excellence** ([15:36](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=936s))
+- Adds agent frameworks, reasoning methods, tool connectors, memory and execution environments.
+- Teams shift to full-stack AI engineers, agent architects, designers and ethics and risk roles; customer co-creation studios.
+
+**Business model** ([23:17](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=1397s))
+- A central AI unit; improve existing services now and redesign business processes next; "services as software".
+- Pricing includes IP licences, agent time and risk-reward outcome sharing.
+- Focus: insurance, banking, manufacturing, retail.
+
+**Workforce and sales** ([31:22](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=1882s))
+- 40+ internal AI apps for about 85,000 staff; learning paths and an AI portal (Garuda) for everyone.
+- Sales pitches move from features to outcomes and agent bundles, with trust, safety and explainability.
