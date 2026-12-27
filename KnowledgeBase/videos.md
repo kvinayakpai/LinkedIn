@@ -444,13 +444,6 @@ Amit Varma with Vinay Sitapati, June 2022, over 4 hours. PARTIAL: covers only ab
 - Rao played the hand he was dealt; the 1984 riots, when he was home minister, were his worst hour.
 - Later themes: contingency in history, journalism versus history, fading reform economists.
 
-## [A Conversation with the Founder of ChatGPT (Sam Altman, World Governments Summit)](https://www.youtube.com/watch?v=cYklSPyE2dI)
-February 2024. No transcript found; notes made from a Gulf News report of the session: https://gulfnews.com/uae/wgs-2024-openai-ceo-sam-altman-proposes-global-oversight-agency-for-ai-points-to-uae-for-leadership-in-talks-1.101020092
-- AI will eventually need global oversight, something like the International Atomic Energy Agency, with audits before AGI is deployed.
-- He suggested the UAE could lead the talks.
-- The next model would be smarter, multimodal and faster, with intelligence the biggest gain.
-- Scientists report productivity gains; he argued ChatGPT has helped education rather than increased cheating.
-
 ## [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI](https://www.youtube.com/watch?v=06-AZXmwHjo)
 DeepLearning.AI, March 2021. Short note from Andrew Ng's companion letter, not the video's transcript: https://www.deeplearning.ai/the-batch/data-centric-ai-development-part-2-a-critical-shift-in-perspective/
 - AI development moves faster when the focus shifts from improving the model to systematically improving the data.
@@ -1697,3 +1690,30 @@ MIT Stone Center: Arvind Narayanan with Daron Acemoglu, 22 April 2025, 57 min. N
 - Algorithmic bias is mainly a problem of incentives, transparency and law, not code; a two-variable model (age, prior arrests) matches complex risk tools.
 - AI research herds; funding should back more diverse ideas.
 - Public fear is largely about capitalism and worker protection; communication should improve in both directions.
+
+## [A Conversation with the Founder of ChatGPT (Sam Altman, World Governments Summit)](https://www.youtube.com/watch?v=cYklSPyE2dI)
+World Governments Summit, 15 February 2024, 20 min. Notes made from YouTube's auto-generated transcript
+
+**Why build it** ([0:30](https://www.youtube.com/watch?v=cYklSPyE2dI&t=30s))
+- Cheap, abundant intelligence (with abundant energy) could give everyone a tutor and medical advice and speed up science. How far off that is, he says nobody knows.
+
+**Education and government** ([2:46](https://www.youtube.com/watch?v=cYklSPyE2dI&t=166s))
+- Schools rushed to ban ChatGPT, then embraced it quickly; governments should experiment with it and write the rule book together.
+
+**Where models are** ([5:50](https://www.youtube.com/watch?v=cYklSPyE2dI&t=350s))
+- Today's systems are like the first black-and-white mobile phones; far better in a few years and remarkable in a decade.
+- What matters about the next model is that it is smarter, so better at everything.
+
+**Regulation** ([8:32](https://www.youtube.com/watch?v=cYklSPyE2dI&t=512s))
+- As a one-day UAE AI minister he would set up a regulatory sandbox and regulate from what goes wrong and right.
+- Eventually a global body like the IAEA to audit the most powerful systems; the UAE could lead the talks.
+- Still a time for debate, but an action plan with worldwide buy-in is needed within a few years.
+
+**Open source** ([13:55](https://www.youtube.com/watch?v=cYklSPyE2dI&t=835s))
+- Expect OpenAI to open source more over time; what and when is undecided.
+
+**Risks and optimism** ([15:45](https://www.youtube.com/watch?v=cYklSPyE2dI&t=945s))
+- His main worry is subtle societal misalignment rather than killer robots; he expects things to go tremendously well if risks are managed.
+
+**Advice to the young** ([18:30](https://www.youtube.com/watch?v=cYklSPyE2dI&t=1110s))
+- It is the best time to come of age: use the tools, start companies, create.
