@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 50 videos.
+Progress: 51 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1044,3 +1044,27 @@ Prashanth Kamath, 2 March 2024, 7 min. Notes made from YouTube's auto-generated 
 
 **Four use cases** ([2:08](https://www.youtube.com/watch?v=9Mu7azb_0W8&t=128s))
 - Browsing many files and folders, using toolbar-heavy apps like Photoshop, viewing flashy web pages, and reading long Word documents.
+
+## [Ep. #86: Musk Sues OpenAI, Altman Says AI to Do 95% of Marketing Work, & AI's Impact on Creators](https://www.youtube.com/watch?v=eiL1mkmMR-o)
+The Artificial Intelligence Show: Paul Roetzer and Mike Kaput, 5 March 2024, 72 min. Notes made from YouTube's auto-generated transcript
+
+**Musk sues OpenAI** ([4:22](https://www.youtube.com/watch?v=eiL1mkmMR-o&t=262s))
+- Musk alleges breach of a founding agreement to develop AI for humanity, not profit, and calls OpenAI a de facto Microsoft subsidiary.
+- Roetzer thinks it is mostly show: citing New York Times reporting that Musk had wanted to take control and commercialize it with Tesla before leaving in 2018. He also cites a lawyer who called the suit legally weak.
+
+**AGI timeline and impact** ([25:18](https://www.youtube.com/watch?v=eiL1mkmMR-o&t=1518s))
+- Klarna says its AI assistant does the work of 700 agents, handled 2.3 million chats in a month and cut resolution time from 11 to 2 minutes (company figures).
+- A quote attributed to Sam Altman in an interview for AI Journey: AI will handle 95% of what marketers use agencies and creatives for; AGI in about five years.
+- Roetzer: massive disruption does not need AGI; at least 80% of knowledge work will be AI-assisted within one to two years.
+
+**Creators** ([40:54](https://www.youtube.com/watch?v=eiL1mkmMR-o&t=2454s))
+- Fears: platforms flooded with AI content, audiences acquiring a taste for it, and pressure to use it to compete.
+- Roetzer: AI can make content for an audience, but not replace the creator's own fulfillment; to him writing is thinking.
+
+**Rapid fire** ([49:51](https://www.youtube.com/watch?v=eiL1mkmMR-o&t=2991s))
+- Figure raised $675M at a $2.6B valuation and is working with OpenAI on humanoid robots.
+- Apple dropped its car project (Titan) and is moving people to generative AI.
+- Salesforce announced Einstein Copilot on its own customer data; he wants CRMs to answer plain questions directly.
+- Mistral Large came to Azure through a Microsoft deal.
+- Anthropic announced Claude 3 (Haiku, Sonnet, Opus) just before recording.
+- He signed SV Angel's "build AI for a better future" open letter.
