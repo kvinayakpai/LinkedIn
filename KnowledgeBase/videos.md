@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 25 videos.
+Progress: 26 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -570,3 +570,40 @@ Host with Kristen Love (GSK) and Vishal (Enact Mortgage Insurance), 2 December 2
 **Takeaways** ([45:33](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=2733s))
 - Context must reach AI, and AI must bring context to people.
 - Semantics and ontologies make business meaning explicit; people and AI are to work together, not compete.
+
+## [Arnab Vs AI LIVE](https://www.youtube.com/watch?v=oErOeN5QDVY)
+Republic World, Arnab Goswami debating Blue Machines' voice AI, then its founder; streamed 12 January 2026, 1 h 8 min. Notes made from YouTube's auto-generated transcript; factual claims are the speakers' own and unchecked
+
+**Set-up** ([0:49](https://www.youtube.com/watch?v=oErOeN5QDVY&t=49s))
+- Goswami argues AI is overhyped, lacks conviction and will amplify rather than replace human intelligence.
+
+**The AI on its limits** ([2:45](https://www.youtube.com/watch?v=oErOeN5QDVY&t=165s))
+- It calls itself an enterprise voice AI orchestrating several models.
+- It admits no lived experience or feelings and possible inherited bias, but argues pattern detection such as fraud prevention is a narrow form of intelligence.
+- It concedes it lacks the risk-taking originality of Galileo or Einstein and calls itself an amplifier.
+
+**Trust, framing and morality** ([10:34](https://www.youtube.com/watch?v=oErOeN5QDVY&t=634s))
+- No AI is fully neutral, it says: use it under human scrutiny, never alone.
+- Goswami shows its answer tilts with the wording of the question and handles similar cases unevenly; it says it is not a moral agent.
+
+**Geopolitics and personalities** ([23:37](https://www.youtube.com/watch?v=oErOeN5QDVY&t=1417s))
+- On an India-US trade deal it declines to predict a timeline; in leader-driven decisions, personality can outweigh data, so AI should advise, not rule.
+
+**Design and human confidence** ([29:47](https://www.youtube.com/watch?v=oErOeN5QDVY&t=1787s))
+- Goswami says its style subtly undermines human ingenuity by design. The AI agrees that attention incentives and flattering, overconfident language can push people into mental surrender.
+
+**India's growth and deep tech** ([34:07](https://www.youtube.com/watch?v=oErOeN5QDVY&t=2047s))
+- Its three challenges: jobs and skills, institutions and execution, and strategic balancing. For critical minerals it suggests diversified supply and local refining.
+- On Aravalli mining protections it declines to take a side, citing guard rails.
+- Goswami adds deep tech; the AI agrees India must set standards in AI, quantum, space and chips.
+
+**Singularity** ([46:24](https://www.youtube.com/watch?v=oErOeN5QDVY&t=2784s))
+- It says AI development is engineered, not Darwinian, so no date is inevitable; humans should keep final moral authority.
+
+**Close** ([52:43](https://www.youtube.com/watch?v=oErOeN5QDVY&t=3163s))
+- Asked for his non-negotiable principle, Goswami says gut instinct about right and wrong, with nation first.
+
+**Founder interview** ([56:00](https://www.youtube.com/watch?v=oErOeN5QDVY&t=3360s))
+- The founder (name garbled in captions) describes an orchestration layer: several models, failover for reliability, workflows, system integration and guard rails.
+- Enterprise AI differs through dialects, reliability and staying on topic; models are tuned to Indian speech and turn-taking.
+- It grew from an interview-practice tool at the jobs platform Apna, where off-the-shelf systems hallucinated at scale.
