@@ -1,6 +1,6 @@
 # Video notes
 
-Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
+Notes on what was said, written by AI in its own words mostly from each video's transcript and not yet checked by me. Where another source was used, or none was available, the entry says so. These are not transcripts.
 
 Progress: 86 videos.
 
