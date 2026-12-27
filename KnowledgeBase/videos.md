@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 20 videos.
+Progress: 23 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -450,3 +450,25 @@ Related material only: notes from the transcript of a March 2025 Princeton lectu
 - Forecasts of job loss often measure narrow benchmarks and miss tacit, context-heavy work.
 - Chatbots lack self-monitoring and lasting memory; invented legal citations show the risk.
 - The industry is shifting from general models to specific products; adapting will take decades.
+
+## [Ep 283: The Forgotten Greatness of PV Narasimha Rao (The Seen and the Unseen)](https://www.youtube.com/watch?v=kGxucyjgcUo)
+Amit Varma with Vinay Sitapati, June 2022, over 4 hours. PARTIAL: covers only about the first third of a third-party transcript: https://saket-choudhary.me/seenunseencap/283.html
+- Rao is presented as the compromise prime minister of 1991 who led the reforms and whose party now plays him down.
+- Godse shared RSS criticisms, but Sitapati sees no solid evidence the RSS was involved in the murder.
+- On Hindutva, Sitapati sees the treatment of Muslims as the main problem, and says debate on Hindu nationalism lacks diverse peer pushback.
+- Indian society mixes group segregation with tolerance.
+- Sitapati's path: Rishi Valley, National Law School, Harvard Law, Indian Express, Princeton PhD, Ashoka University.
+- Rao played the hand he was dealt; the 1984 riots, when he was home minister, were his worst hour.
+- Later themes: contingency in history, journalism versus history, fading reform economists.
+
+## [A Conversation with the Founder of ChatGPT (Sam Altman, World Governments Summit)](https://www.youtube.com/watch?v=cYklSPyE2dI)
+February 2024. No transcript found; notes made from a Gulf News report of the session: https://gulfnews.com/uae/wgs-2024-openai-ceo-sam-altman-proposes-global-oversight-agency-for-ai-points-to-uae-for-leadership-in-talks-1.101020092
+- AI will eventually need global oversight, something like the International Atomic Energy Agency, with audits before AGI is deployed.
+- He suggested the UAE could lead the talks.
+- The next model would be smarter, multimodal and faster, with intelligence the biggest gain.
+- Scientists report productivity gains; he argued ChatGPT has helped education rather than increased cheating.
+
+## [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI](https://www.youtube.com/watch?v=06-AZXmwHjo)
+DeepLearning.AI, March 2021. Short note from Andrew Ng's companion letter, not the video's transcript: https://www.deeplearning.ai/the-batch/data-centric-ai-development-part-2-a-critical-shift-in-perspective/
+- AI development moves faster when the focus shifts from improving the model to systematically improving the data.
+- MLOps should make building and deploying models more systematic.
