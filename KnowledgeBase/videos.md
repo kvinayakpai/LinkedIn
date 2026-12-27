@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 41 videos.
+Progress: 42 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -872,3 +872,20 @@ IBM Technology: Maya Murad, 15 July 2024, 12 min. Notes made from the video's tr
 **When to use which** ([10:40](https://www.youtube.com/watch?v=F8NKVhkZZWI&t=640s))
 - Autonomy is a sliding scale. Narrow, well-defined problems are more efficient as fixed programs; broad, complex ones such as resolving GitHub issues suit agents.
 - Early days, with a human usually kept in the loop.
+
+## [Diving into Presto 2.0 benchmark internals at IBM](https://www.youtube.com/watch?v=2e29cIe8y5A)
+Presto Foundation (PrestoCon Day): Ashok Kumar and Berthold Reinwald, IBM, 9 July 2024, 16 min. Notes made from YouTube's auto-generated transcript
+
+**Engine** ([1:34](https://www.youtube.com/watch?v=2e29cIe8y5A&t=94s))
+- Presto's coordinator stays; Java workers are replaced by C++ workers built on the Velox library (Presto C++, also called Prestissimo), with prefetching, caching, memory arbitration and spilling.
+- Runs used a version based on open-source 0.286 inside watsonx.data. Pods crashed out of memory until IBM added periodic cache cleanup to reclaim memory.
+
+**Benchmark and setup** ([4:57](https://www.youtube.com/watch?v=2e29cIe8y5A&t=297s))
+- TPC-DS at 100 TB: 24 tables (7 fact), about 288 billion rows in store sales, 103 queries, power run only.
+- An extra query optimizer does high-level rewrites (join order, decorrelation, removing redundant scans) from schema, statistics and constraints, then hands the query back to Presto.
+- Hardware: IBM Fusion HCI, 11 compute nodes with 64 cores each and NVMe storage, on OpenShift; 75 workers and 1 coordinator; async data cache on.
+
+**Results** ([13:00](https://www.youtube.com/watch?v=2e29cIe8y5A&t=780s))
+- Java Presto to C++ gave about 2.6x, the optimizer a further 3.2x, and the data cache 1.2x: roughly ten times overall.
+- Average peak memory fell 3.5x, and peak memory footprint also dropped 2.1x.
+- They report also testing beyond 100 workers with stable scaling.
