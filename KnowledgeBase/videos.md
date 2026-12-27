@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 53 videos.
+Progress: 54 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1116,3 +1116,16 @@ Presto Foundation: Vikram Murali (IBM), 12 December 2023, 34 min. Notes made fro
 - About 100 pull requests to Prestissimo and Velox in five to six months.
 - His benchmark claims: Java Presto beat some competitors on many TPC-DS queries but is weak for warehouse loads; optimizer rewrites gave 7 to 12x on some queries, about 3x overall at 10 TB (IBM's own figures).
 - Goal is the same work on much less hardware; storage caching and Intel benchmarking are also in progress.
+
+## [Vector Database Explained: What is a Vector Database?](https://www.youtube.com/watch?v=72XgD322wZ8)
+codebasics, premiered 9 September 2023, 7 min. Notes made from YouTube's auto-generated transcript
+
+**Embeddings** ([0:20](https://www.youtube.com/watch?v=72XgD322wZ8&t=20s))
+- Semantic search matches intent and context, not exact keywords (apple the fruit vs Apple the company).
+- An embedding represents a word, sentence or document as a vector of numbers; similar meanings give similar vectors, and vector arithmetic is possible.
+- Real embeddings come from statistical and, increasingly, transformer models rather than hand-made features.
+
+**Why a vector database** ([3:42](https://www.youtube.com/watch?v=72XgD322wZ8&t=222s))
+- You could store embeddings in a relational database and compare by cosine similarity, but linear search is too slow at millions or billions of records.
+- Vector databases index them; one method, locality sensitive hashing, groups similar vectors into buckets so only one bucket is searched.
+- The two benefits: fast search and efficient storage.
