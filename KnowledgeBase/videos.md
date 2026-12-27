@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 26 videos.
+Progress: 27 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -607,3 +607,30 @@ Republic World, Arnab Goswami debating Blue Machines' voice AI, then its founder
 - The founder (name garbled in captions) describes an orchestration layer: several models, failover for reliability, workflows, system integration and guard rails.
 - Enterprise AI differs through dialects, reliability and staying on topic; models are tuned to Indian speech and turn-taking.
 - It grew from an interview-practice tool at the jobs platform Apna, where off-the-shelf systems hallucinated at scale.
+
+## [The AI Blueprint for the Next Decade, BUILD 2025 Luminary Conversation](https://www.youtube.com/watch?v=-HWNc-Hd90U)
+Snowflake: Sridhar Ramaswamy with Andrew Ng and Swami Sivasubramanian (AWS), 10 November 2025, 32 min. Notes made from YouTube's auto-generated transcript
+
+**Moats** ([3:53](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=233s))
+- Ng: defensibility depends more on the industry than on AI; consumer brand can hold, API and software moats are weakening as coding gets easier.
+- Sivasubramanian: in enterprises the advantage is the business model and value delivered, plus good data architecture and prioritisation.
+
+**Subscription to consumption** ([7:47](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=467s))
+- Ng's developers spend hundreds, sometimes over a thousand dollars a month on coding agents and want more.
+- Ramaswamy: agent costs are real and potentially unbounded, unlike classic software. Ng says everyone should learn to code.
+
+**Open models and inference cost** ([12:28](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=748s))
+- A range of model sizes will coexist. Ng wants more open-weight models to avoid gatekeepers, notes many leading ones come from China, and expects much value at the application layer.
+- Costs fall for a fixed quality, but demand for better frontier models stays high; coding tools increasingly route to the right model.
+
+**Architecture** ([17:40](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=1060s))
+- Find product-market fit first and bend the cost curve later; design so models can be swapped.
+- Levers: model routing, prompt caching, fine-tuning and distillation.
+- Own your data layer so vendors can be changed; avoid silos.
+
+**Unstructured data** ([25:25](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=1525s))
+- Ng sees PDFs as the most valuable neglected data; agentic document extraction can pull complex tables.
+
+**Careers** ([27:03](https://www.youtube.com/watch?v=-HWNc-Hd90U&t=1623s))
+- Sivasubramanian: programming is not computer science; keep fundamentals, maths and statistics. Each rise in abstraction increased the number of builders.
+- Ng: curricula lag; learn to code with AI's help, not the old way.
