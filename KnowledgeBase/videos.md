@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 4 videos.
+Progress: 5 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -136,3 +136,38 @@ EO, 31 July 2026, 18 minutes.
 - Assume the next generation will be smarter than us. Then foundations cannot be skipped, as with multiplication despite calculators.
 - One of his students thrived by not worrying about AI's future and just staying curious.
 - AI is a tool that multiplies people. His advice: make things people use and aim to be smarter than yesterday.
+
+## [Learning while you sleep: beyond memory to dreaming (Lamis Mukta, Anthropic)](https://www.youtube.com/watch?v=tTcxVv8HHNw)
+AI Native Dev (AI Native DevCon), 22 June 2026, 32 minutes.
+
+**Why context matters** ([2:24](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=144s))
+- Mukta says a smarter model still does not know your organisation or preferences, so context engineering multiplies its intelligence.
+
+**How agent memory evolved** ([3:41](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=221s))
+- CLAUDE.md files worked very well but grow too long.
+- Memory tools let agents decide what to read and write during a session.
+- Skills load only a short header until needed, like picking a book off a shelf.
+- She sees the current best design as a plain file system of Markdown that agents search with ordinary tools.
+
+**Making it work in production** ([8:22](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=502s))
+- Problems: several agents writing at once, a wrong entry spreading to every agent, stale or maliciously planted memories.
+- Safeguards: version history with its source session; a hash check so an edit fails if the file changed meanwhile; permissions (organisation-wide memory often read-only); portability across products.
+- She reports better accuracy on repeat tasks, with lower cost and latency.
+
+**Limits of writing memory mid-task** ([15:23](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=923s))
+- The agent must split effort between the task and future runs.
+- It cannot see patterns across sessions or other agents.
+
+**Dreaming** ([18:12](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=1092s))
+- A separate batch process reviews the memory store plus session transcripts and proposes updates. Her comparison is a head teacher reviewing all the students' work.
+- It can spot missing knowledge, misconfigured tools or repeated style faults, including from tool calls.
+
+**Design and summary** ([22:00](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=1320s))
+- An orchestrator sends out subagents to analyse transcripts, then proposes changes with examples and how common each pattern is. A person accepts or rejects them.
+- In-session memory gives quick gains; dreaming adds breadth and its own budget.
+- Start simple and add guardrails as scale grows. It applies beyond coding.
+
+**Questions** ([27:26](https://www.youtube.com/watch?v=tTcxVv8HHNw&t=1646s))
+- She points to the memory and dreaming API in Claude Managed Agents for enterprise use.
+- For permissions, give a dreaming run only transcripts that match the memory store's access level.
+- Versioning and hashing do revisit database ideas, and belong in the harness as fixed behaviour.
