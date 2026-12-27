@@ -163,6 +163,7 @@ def without_tracking(url):
 
 # Addresses left out because they no longer show what was shared.
 EXCLUDE_HOSTS = {"det.life"}
+EXCLUDE_URLS = {"https://link.me/rajabandot_link"}
 
 
 def rows(path):
@@ -185,7 +186,7 @@ def main():
         working += 1
         final = r["final_url_or_error"] if r["status"] == "redirect" else (r["lnkd_destination"] or r["url"])
         final = without_tracking(final)
-        if urllib.parse.urlsplit(final).netloc.removeprefix("www.") in EXCLUDE_HOSTS:
+        if urllib.parse.urlsplit(final).netloc.removeprefix("www.") in EXCLUDE_HOSTS or final in EXCLUDE_URLS:
             working -= 1
             continue
         it = items.setdefault(final, {"url": final, "shares": []})
