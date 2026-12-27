@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 48 videos.
+Progress: 49 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1011,3 +1011,23 @@ IBM Technology: Martin Keen, IBM, 6 March 2024, 10 min. Notes made from the vide
 - Virtual agents carry out tasks, going beyond chatbots.
 - The EU reached provisional agreement on the AI Act; copyright in training data is contested.
 - Shadow AI is unapproved use at work, risking leaks, compliance and legal trouble. He cites an EY study saying 90% of respondents used AI at work.
+
+## [What's next for AI agentic workflows ft. Andrew Ng of AI Fund](https://www.youtube.com/watch?v=sal78ACtGTc)
+Sequoia Capital, AI Ascent: Andrew Ng, 26 March 2024, 14 min. Notes made from YouTube's auto-generated transcript
+
+**Agentic vs non-agentic** ([0:45](https://www.youtube.com/watch?v=sal78ACtGTc&t=45s))
+- A single prompt is like writing an essay with no backspace; an agentic workflow outlines, researches, drafts, critiques and revises in a loop.
+
+**Coding case study** ([2:02](https://www.youtube.com/watch?v=sal78ACtGTc&t=122s))
+- On HumanEval, zero-shot GPT-3.5 scored 48% and GPT-4 67%; GPT-3.5 in an agentic workflow beat zero-shot GPT-4.
+
+**Four design patterns** ([3:26](https://www.youtube.com/watch?v=sal78ACtGTc&t=206s))
+- Reflection: ask the model (or a separate critic agent) to review its own code, then revise. Robust and easy to add.
+- Tool use: web search, code execution and other functions; much early work came from computer vision.
+- Planning: the model chains steps and models itself; still finicky, but can route around failures.
+- Multi-agent collaboration: role-prompted agents (e.g. ChatDev) or debate between models; emerging and less reliable.
+
+**What it means** ([10:53](https://www.youtube.com/watch?v=sal78ACtGTc&t=653s))
+- Tasks AI can do should expand a lot that year.
+- Users need to delegate and wait minutes or hours; fast token generation matters, and more fast tokens from a weaker model may beat fewer from a better one.
+- He sees agentic workflows as a small step on the long road to AGI.
