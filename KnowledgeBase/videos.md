@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 49 videos.
+Progress: 50 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1031,3 +1031,16 @@ Sequoia Capital, AI Ascent: Andrew Ng, 26 March 2024, 14 min. Notes made from Yo
 - Tasks AI can do should expand a lot that year.
 - Users need to delegate and wait minutes or hours; fast token generation matters, and more fast tokens from a weaker model may beat fewer from a better one.
 - He sees agentic workflows as a small step on the long road to AGI.
+
+## [FocussedModePlus Main Video 01](https://www.youtube.com/watch?v=9Mu7azb_0W8)
+Prashanth Kamath, 2 March 2024, 7 min. Notes made from YouTube's auto-generated transcript
+
+**The problem** ([0:05](https://www.youtube.com/watch?v=9Mu7azb_0W8&t=5s))
+- Desktop clutter causes stress, especially for people with autism who may struggle with sensory processing, executive functioning and emotional regulation.
+
+**The tool** ([0:46](https://www.youtube.com/watch?v=9Mu7azb_0W8&t=46s))
+- Instead of removing clutter, FocussedModePlus darkens the desktop and leaves a small clear area that follows the mouse.
+- Lightweight, no configuration needed, adjustable at runtime, with key bindings; code is on GitHub (prashlkam/FocusedModePlus).
+
+**Four use cases** ([2:08](https://www.youtube.com/watch?v=9Mu7azb_0W8&t=128s))
+- Browsing many files and folders, using toolbar-heavy apps like Photoshop, viewing flashy web pages, and reading long Word documents.
