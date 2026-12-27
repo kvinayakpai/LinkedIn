@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 264 of 554 pages.
+Progress: 264 of 553 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
