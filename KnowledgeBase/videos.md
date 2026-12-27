@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 39 videos.
+Progress: 40 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -850,3 +850,9 @@ Sam Witteveen, 24 November 2024, 13 min. Notes made from the video's transcript
 **His view** ([10:29](https://www.youtube.com/watch?v=pcWKJ_yvf1M&t=629s))
 - Common threads are classification, prioritising, personalisation and less manual routing.
 - Each agent overlaps with what whole startups are building; horizontal agent platforms and vertical specialists are both emerging.
+
+## [LLMs as Operating Systems: Agent Memory (course introduction)](https://www.youtube.com/watch?v=RQ5HzSAx27I)
+DeepLearningAI with Letta, 7 November 2024, 3 min trailer. Notes made from YouTube's auto-generated transcript and the description
+- Model APIs keep no memory between calls; history has to be packed into a limited context window.
+- The MemGPT paper has an LLM agent manage that window like virtual memory, moving data between it and external storage.
+- Course by Letta founders Charles Packer and Sarah Wooders: build a self-editing memory agent from scratch, use the open-source Letta framework, design memory blocks and connect multiple agents.
