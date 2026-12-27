@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 46 videos.
+Progress: 47 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -974,3 +974,19 @@ IBM Technology: Alex Hudak, IBM, 20 March 2019, 7 min. Notes made from the video
 **GPUs on cloud** ([4:35](https://www.youtube.com/watch?v=LfdK-v0SbGI&t=275s))
 - New GPUs arrive almost yearly, so keeping on-prem hardware current is costly and idle hardware depreciates.
 - Bare metal suits steady heavy use with full configuration control; virtual servers suit burst workloads, with hourly pay-per-use pricing.
+
+## [ELI5: Velox](https://www.youtube.com/watch?v=T9NMWN7vuSc)
+Meta Open Source: Philip Bell, 1 March 2023, 3 min. Notes made from the video's transcript
+
+**What it is** ([0:02](https://www.youtube.com/watch?v=T9NMWN7vuSc&t=2s))
+- Velox is an open-source, vectorized C++ database acceleration library, built to converge, speed up and unify execution engines.
+- A data engine has five parts: language front end, intermediate representation, optimizer, execution engine and runtime. Velox serves the execution engine (evaluation, aggregation, sorting, joins).
+- One shared code base reduces maintenance that dozens of teams used to duplicate.
+
+**Design** ([1:27](https://www.youtube.com/watch?v=T9NMWN7vuSc&t=87s))
+- Six core components: vectors, expression evaluation, operators, connector API, file API, serializer API.
+- The engine's coordinator builds the query plan; Velox runs it on the worker and returns the result.
+
+**Results and status** ([2:03](https://www.youtube.com/watch?v=T9NMWN7vuSc&t=123s))
+- Experiments show 2 to 10 times faster completion than Presto's Java workers.
+- Also being integrated with Spark, ML pre-processing, stream processing and warehouse ingestion. In beta at the time, with over 150 contributors.
