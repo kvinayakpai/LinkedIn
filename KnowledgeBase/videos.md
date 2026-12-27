@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 58 videos.
+Progress: 59 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1227,3 +1227,27 @@ IBM Technology, 11 July 2023, 5 min. Notes made from the video's transcript
 - Engines: IBM's Presto and Spark; warehouses such as Db2 and Netezza can be registered.
 - Deploys as containers or a managed cloud service; IBM claims up to 50% lower warehouse cost through workload optimisation.
 - Fits a data fabric and integrates with IBM governance and third-party tools.
+
+## ['2nd Fastest Enrollment of Gen AI Course From India', Says Andrew Ng](https://www.youtube.com/watch?v=Bvj-I7ouCQM)
+moneycontrol Global AI Conclave: Andrew Ng, live from the US, 16 December 2023, 38 min. Notes made from YouTube's auto-generated transcript
+
+**India and generative AI** ([1:07](https://www.youtube.com/watch?v=Bvj-I7ouCQM&t=67s))
+- His "Generative AI for Everyone" course drew 90,000 enrolments in a month, 20,000 from India, second only to the US.
+- He cites LinkedIn data putting India top for AI skill penetration.
+
+**Regulation** ([3:10](https://www.youtube.com/watch?v=Bvj-I7ouCQM&t=190s))
+- Extinction fears are overblown; regulate applications (medical devices, lending, cars), not models or model size.
+- Stifling open source would hurt every country without its own frontier lab.
+- Coherent rules across countries would help start-ups scale.
+
+**Where the opportunity is** ([8:42](https://www.youtube.com/watch?v=Bvj-I7ouCQM&t=522s))
+- The US leads; the application layer is less crowded and must be worth more than the infrastructure beneath it.
+- AI automates tasks rather than whole jobs; people need training to use it.
+- OpenAI's board drama he puts down to its unusual structure.
+
+**Audience questions** ([17:14](https://www.youtube.com/watch?v=Bvj-I7ouCQM&t=1034s))
+- Do not chase every new model; a few that are small enough to deploy usually suffice.
+- National or local-language models may address cultural bias and token cost.
+- The main roadblock is the slow work of finding and building use cases; prompting makes prototypes take days.
+- Next: vision and multimodal models and autonomous agents.
+- Quantisation makes it practical to run models on a laptop, useful for sensitive data.
