@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 64 videos.
+Progress: 65 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1313,3 +1313,7 @@ Databricks Data + AI Summit: Abhishek Patel (LTI), 19 July 2022, 40 min. Notes m
 
 **Cautions** ([31:03](https://www.youtube.com/watch?v=qVbRx6717qY&t=1863s))
 - Not for everyone and not a replacement for a warehouse or lake; needs technical domain teams and a mindset change, and can become a data mess.
+
+## [Video unavailable (private)](https://www.youtube.com/watch?v=eHTCR1BDhhA)
+Checked 27 December 2026
+- YouTube shows this video as private, so no notes could be made.
