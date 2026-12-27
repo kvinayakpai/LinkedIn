@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 184 of 554 pages.
+Progress: 202 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -555,3 +555,57 @@ CNBC reports the two Hadoop companies agreeing an all-stock merger in 2018.
 
 ## [A Titanic notebook on Kaggle](https://www.kaggle.com/code/hariselvarajan/titanic-datascience-myfirst-using-one-hot-encoding)
 A notebook applying one-hot encoding to the Titanic practice dataset. Based on the title and page details only.
+
+## [Three problems startups could help solve](https://india.entrepreneur.com/entrepreneurs/3-issues-which-your-entrepreneurship-could-help-solve/317560)
+Entrepreneur India suggests robots to replace manual sewer cleaning, data analytics for wider healthcare and road sensors to manage traffic.
+
+## [Explainable AI](https://www.techtarget.com/news/explainable-AI-XAI/872379/)
+TechTarget explains AI that can describe its reasoning, covering methods such as SHAP and LIME, its value for trust and bias detection, and limits such as oversimplification.
+
+## [25 open datasets for deep learning](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/)
+Pranav Dar lists public image, language and audio datasets, with a few practice problems.
+
+## [Women in data science](https://www.analyticsvidhya.com/blog/2019/03/inspiring-women-blazing-a-trail-in-the-data-science-world/)
+A 2019 Women's Day piece profiling women leaders in data science and contributors from the Analytics Vidhya community.
+
+## [EventBuilder home page](https://www.eventbuilder.rocks/)
+A company offering registration software and hands-on support for virtual, hybrid and in-person events, especially on Microsoft Teams.
+
+## [Azure AI apps and agents](https://azure.microsoft.com/en-us/solutions/ai/)
+Microsoft's page presenting Azure as a platform for building AI applications and agents, with models, data services and governance.
+
+## [Cognitive Class](https://cognitiveclass.ai/)
+A free learning site with courses and projects in AI, data science, cloud and software.
+
+## [Cloud computing and Saudi digital transformation](https://saudigazette.com.sa/article/527742/BUSINESS/Cloud-computing-to-pave-the-way-for-Saudis-digital-transformation)
+A 2018 report on Microsoft's view that cloud adoption would support Saudi Arabia's Vision 2030, including skills programmes for young people.
+
+## [DXC knowledge base](https://dxc.com/insights/knowledge-base)
+The hub for DXC Technology's articles, blogs, customer stories and media.
+
+## [Visualisation with Apache Arrow](https://www.kdnuggets.com/2018/01/supercharging-visualization-apache-arrow.html#.WlBkL3fWFnI.linkedin)
+The article argues that Arrow's shared columnar format makes large interactive visualisation in the browser practical by cutting data conversion costs.
+
+## [Re-skilling in the age of automation](https://www.informationweek.com/it-leadership/changing-how-we-re-skill-in-the-age-of-automation)
+Mindtree's Rostow Ravanan argues that IT staff need continuous learning, and describes how the company helps people move into new roles.
+
+## [Continuous applications in Spark 2.0](https://www.databricks.com/blog/2016/07/28/continuous-applications-evolving-streaming-in-apache-spark-2-0.html)
+Matei Zaharia argues streaming engines should support whole real-time applications, and introduces Structured Streaming, then still in alpha.
+
+## [Bagging versus boosting](https://www.kdnuggets.com/2017/11/difference-bagging-boosting.html#.WgeU6edgRng.linkedin)
+Bagging trains models independently and mainly reduces variance. Boosting trains them in turn on earlier mistakes, can reduce bias and can overfit more.
+
+## [Cost-based optimiser in Spark 2.2](https://www.databricks.com/blog/2017/08/31/cost-based-optimizer-in-apache-spark-2-2.html)
+Databricks explains how table and column statistics help Spark choose better join plans. It was off by default.
+
+## [Mojro home page](https://www.mojro.com/)
+A company selling software to plan routes and loads and to track deliveries.
+
+## [Andrew Ng's deep learning courses](https://www.freecodecamp.org/news/six-years-later-courseras-andrew-ng-returns-with-new-deep-learning-courses-3c41b1e00647)
+A 2017 report on the launch of a five-course deep learning specialisation on Coursera using Python.
+
+## [SAS posts on machine learning practice](https://blogs.sas.com/content/tag/machine-learning-best-practices/)
+A SAS Blogs listing of posts on training and scoring code, monotonic constraints and feature building.
+
+## [Machine learning courses ranked by reviews](https://www.freecodecamp.org/news/every-single-machine-learning-course-on-the-internet-ranked-by-your-reviews-3c4a7b8026c0)
+A 2017 ranking that puts Andrew Ng's Stanford course on Coursera first, with other options from Columbia and Udemy.
