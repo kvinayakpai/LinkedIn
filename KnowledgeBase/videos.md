@@ -606,11 +606,6 @@ Snowflake: Sridhar Ramaswamy with Andrew Ng and Swami Sivasubramanian (AWS), 10 
 - Sivasubramanian: programming is not computer science; keep fundamentals, maths and statistics. Each rise in abstraction increased the number of builders.
 - Ng: curricula lag; learn to code with AI's help, not the old way.
 
-## [Humans In The Loop, official trailer](https://www.youtube.com/watch?v=t0bB5X98TrQ)
-Netflix India, 31 October 2025, 1 min 52 s. Notes from the video description, not a transcript
-- A film by Aranya Sahay: Nehma, an Adivasi woman from Jharkhand and a single mother, starts labelling data for AI.
-- The theme is raising a child and a machine at once, and how far both misunderstand her.
-
 ## [Top 5 SEO Strategies for Omni Success with AI (DilSe Omni EP1)](https://www.youtube.com/watch?v=fGlJPvcZ_0w)
 Saurabh Agrawal with SEO consultant Amit Tiwari, 24 October 2025, 1 h 13 min. Notes made from YouTube's auto-generated transcript; figures are the speakers' own
 
@@ -1737,3 +1732,14 @@ DeepLearning.AI, Andrew Ng, streamed 24 March 2021, 60 min. Notes made from YouT
 **Questions** ([48:42](https://www.youtube.com/watch?v=06-AZXmwHjo&t=2922s))
 - Model work still matters; try simpler data fixes before synthetic data.
 - MLOps tools will often need to be industry-specific, and small teams can win with domain data.
+
+## [Humans In The Loop: Official Trailer](https://www.youtube.com/watch?v=t0bB5X98TrQ)
+Netflix India, 31 October 2025, 1:52. Notes made from the video's transcript and description
+
+**Premise** ([0:00](https://www.youtube.com/watch?v=t0bB5X98TrQ&t=0s))
+- A film by Aranya Sahay: an indigenous woman from Jharkhand, a single mother, starts labelling data for AI while raising her children.
+
+**The dispute over a label** ([0:00](https://www.youtube.com/watch?v=t0bB5X98TrQ&t=0s))
+- Nehma will not mark an insect as a pest, because it eats only the rotten parts and helps the plant survive.
+- She compares AI to a child that learns wrong things if fed wrong information.
+- Her manager answers that the client decides what counts as a pest and her job is only to label.
