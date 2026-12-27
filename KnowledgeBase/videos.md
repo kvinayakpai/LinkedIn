@@ -556,7 +556,7 @@ Host with Kristen Love (GSK) and Vishal (Enact Mortgage Insurance), 2 December 2
 
 **Data quality** ([29:02](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=1742s))
 - Much historic data was recorded correctly but not to today's standards.
-- GSK-style pipeline described: AI and deterministic tools propose fixes, stewards review only ambiguous cases. AI can also improve the history later used to train AI.
+- Kristen's pipeline: AI and deterministic tools propose fixes, stewards review only ambiguous cases. AI can also improve the history later used to train AI.
 
 **Market limits and opportunity** ([33:34](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=2014s))
 - Context includes brand permission and law (for example anti-gouging rules).
