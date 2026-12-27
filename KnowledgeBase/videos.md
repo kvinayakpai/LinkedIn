@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 33 videos.
+Progress: 34 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -766,3 +766,25 @@ Microsoft Developer: John Maeda with Davide Mauri, 29 July 2025, 14 min. Notes m
 **From RAG to agent** ([8:02](https://www.youtube.com/watch?v=JD0Zo6LvUKo&t=482s))
 - A stored procedure can call any REST endpoint, including a language model, and can be built into an agent pattern.
 - Data API builder exposes it as REST or GraphQL; a simple front end completes the app.
+
+## [Behind the Cape: Exploring Snowflake Cortex AI with Karthik Raman](https://www.youtube.com/watch?v=55YWp8CpjKw)
+Snowflake Developers: Keith Belanger with Karthik Raman (LTIMindtree), 8 July 2025, 34 min. Notes made from YouTube's auto-generated transcript
+
+**Snowflake Copilot** ([1:19](https://www.youtube.com/watch?v=55YWp8CpjKw&t=79s))
+- An SQL assistant that writes, refines and explains queries and data sets; needs privileges and access policies, and does not support every feature.
+
+**Document AI** ([7:24](https://www.youtube.com/watch?v=55YWp8CpjKw&t=444s))
+- Extracts data from PDFs and images (invoices, contracts, KYC) into tables, with continuous pipelines. Quality depends on the scan; mask sensitive data.
+
+**AI and ML Studio** ([12:18](https://www.youtube.com/watch?v=55YWp8CpjKw&t=738s))
+- A low-code interface for classification, forecasting, a model playground, search and fine-tuning. Watch cost and input data quality.
+
+**AI Observability** ([17:28](https://www.youtube.com/watch?v=55YWp8CpjKw&t=1048s))
+- Evaluate and trace generative apps, compare models, prompts and versions, and detect wrong answers; watch token spend.
+
+**Data agents** ([21:13](https://www.youtube.com/watch?v=55YWp8CpjKw&t=1273s))
+- Agents split a request into steps and choose tools (Cortex Analyst for structured data, Cortex Search for unstructured), check results and refine. Customers are running trials.
+
+**LLM functions** ([27:14](https://www.youtube.com/watch?v=55YWp8CpjKw&t=1634s))
+- Classify, extract, translate and summarise from SQL, with several model families inside Snowflake's boundary.
+- Use the smallest model that does the job, and apply access controls.
