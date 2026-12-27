@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 57 videos.
+Progress: 58 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1214,3 +1214,16 @@ Presto Foundation: Aditi Pandit (IBM, Ahana team), 12 December 2023, 30 min. Not
 - TPC-H and TPC-DS run up to 10 TB; CTAS, S3, HDFS, GCS, a native Parquet reader and writer, and a data cache are supported.
 - Next: early errors for unsupported features, extensibility for functions, Iceberg, Presto-on-Spark and stability.
 - A native worker group meets every two weeks.
+
+## [Data Lakehouse Architecture & Use-Cases](https://www.youtube.com/watch?v=hB6olelYhr0)
+IBM Technology, 11 July 2023, 5 min. Notes made from the video's transcript
+
+**The problem** ([0:00](https://www.youtube.com/watch?v=hB6olelYhr0&t=0s))
+- Data volume, cost and AI use have grown; siloed warehouses get expensive for engineering and ML, and lakes can turn into swamps.
+- Stated needs: cheaper architecture, unified access across hybrid cloud, faster insight with governance.
+
+**watsonx.data** ([2:02](https://www.youtube.com/watch?v=hB6olelYhr0&t=122s))
+- A shared Iceberg metadata layer over open file formats lets several engines use one copy of data.
+- Engines: IBM's Presto and Spark; warehouses such as Db2 and Netezza can be registered.
+- Deploys as containers or a managed cloud service; IBM claims up to 50% lower warehouse cost through workload optimisation.
+- Fits a data fabric and integrates with IBM governance and third-party tools.
