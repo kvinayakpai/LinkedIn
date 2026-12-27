@@ -2,7 +2,7 @@
 
 One paragraph per page, written by AI from each page and not yet checked by me. Newest share first. [Back to index](README.md)
 
-Progress: 253 of 554 pages.
+Progress: 264 of 554 pages.
 
 ## [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 Freehand is an agent harness built on the idea that capable models should make most decisions themselves. It gives the model a short prompt about its runtime, one shell tool with timeouts it chooses, and a history file it can prune. The authors report that it beat model makers' own harnesses in all 11 top-tier settings they tested, at about 45% lower cost, while weaker models still did better with the standard harnesses.
@@ -762,3 +762,36 @@ TechCrunch describes using machine learning to learn normal device behaviour and
 
 ## [Uniserv address validation](https://www.uniserv.com/en/software/address-validation/)
 A product page for software that checks and corrects postal addresses.
+
+## [IIFL news page](https://www.indiainfoline.com/news)
+An Indian financial news and brokerage site's page of market headlines, IPOs and dividend dates.
+
+## [Data science before data infrastructure](https://www.thoughtworks.com/insights/blog/put-data-science-data-infrastructure)
+David Johnston of Thoughtworks argues that companies should solve real problems first and build infrastructure as those problems require.
+
+## [Learn data science by doing](https://www.kdnuggets.com/2015/09/learn-data-science-by-doing.html)
+A 2015 guide to combining online courses with practice on real datasets.
+
+## [KDnuggets home page](https://www.kdnuggets.com/)
+A site of articles and resources on data science, machine learning and AI.
+
+## [The language a data scientist must master](https://www.kdnuggets.com/2015/09/one-language-data-scientist-must-master.html)
+A recruiter argues it is the language of business: explaining findings plainly and choosing the problems that matter.
+
+## [Sensors to help honeybees](https://www.computerweekly.com/news/4500249355/The-Internet-of-Things-could-save-the-honeybee-from-extinction)
+Computer Weekly describes a connected hive frame designed to fight Varroa mites, which was still in trials in 2015.
+
+## [Maia](https://www.maia.ai/)
+Matillion's product page for AI agents that build and run data pipelines, with people approving key decisions.
+
+## [The internet of some things](https://tdwi.org/articles/2015/05/07/the-internet-of-some-things.aspx)
+A TDWI article welcoming sensor analytics while warning about the privacy and ethics of tracking employees.
+
+## [Insightful Interaction](https://insightfulinteraction.com/index.html)
+Talia Bronshtein's portfolio of data journalism and visualisation projects.
+
+## [SQL on Hadoop](https://docs.stacresearch.com/blog/2015/01/20/sql-hadoop-still-chasing-dream)
+A 2015 STAC post comparing Hive with Stinger, Impala and Spark SQL, and finding no clear winner.
+
+## [Internet Archive](https://archive.org/)
+A digital library and the home of the Wayback Machine. Based on the page's details only.
