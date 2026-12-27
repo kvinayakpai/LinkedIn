@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 24 videos.
+Progress: 25 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -528,3 +528,45 @@ Tejasvi Surya with Dr Pratosh A.P. (IISc), 18 October 2026, 1 h 42 min, Kannada-
 - India must tolerate failure to do deep tech; risk appetite has grown with income.
 - Surya says a defining part of Prime Minister Modi's legacy is creating impatience for development.
 - Both close on nation building: give people courage and belief.
+
+## [Data Leadership Forum: Context Intelligence (LTM)](https://www.youtube.com/watch?v=5HBEchQzQ5A)
+Host with Kristen Love (GSK) and Vishal (Enact Mortgage Insurance), 2 December 2026, 49 min. Guests stated these are personal views. Notes made from YouTube's auto-generated transcript, which garbles some names
+
+**The problem** ([0:28](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=28s))
+- Bought AI knows language and logic but nothing about a company; business context makes it relevant and accurate.
+- The host estimates about $60 trillion of corporate IT spend in a decade has formally defined rules and processes, mostly before AI.
+
+**Differentiation and unwritten knowledge** ([4:11](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=251s))
+- Vishal: differentiation follows strategy, which moves with leadership and is rarely encoded. Data work has captured metadata, semantic models and ontologies, but not how and why decisions are made.
+- Kristen: drug candidate decisions end up in meeting notes and slides; AI can mine these, and findings should be formalised in a repository.
+- Vishal: leaders override models and seldom record why; regulated firms also hesitate to write reasoning down.
+
+**Ontologies in practice** ([14:44](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=884s))
+- Kristen helped build the IDMP ontology (Pistoia Alliance): a machine-readable form of the ISO standard for identifying medicinal products.
+- Feeding it to AI with a few business rules gives good first-pass extraction; exact definitions matter more than summaries.
+
+**Where no standard exists** ([18:25](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=1105s))
+- Start with a few people agreeing a minimum set of terms; expect about 20% of exceptions never to agree.
+- Host: standards often already exist as habit, and AI may help discover them.
+
+**Context for decision makers** ([22:01](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=1321s))
+- Knowledge assistants spread what people otherwise learn slowly through tenure, including understanding legacy code.
+- On experts feeling threatened: AI can take routine questions off them. Leadership must say openly how AI will augment both new and expert staff.
+- Kristen: without the standard, AI invented wrong answers; with it, it helped with judgement calls on complex data.
+
+**Data quality** ([29:02](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=1742s))
+- Much historic data was recorded correctly but not to today's standards.
+- GSK-style pipeline described: AI and deterministic tools propose fixes, stewards review only ambiguous cases. AI can also improve the history later used to train AI.
+
+**Market limits and opportunity** ([33:34](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=2014s))
+- Context includes brand permission and law (for example anti-gouging rules).
+- Vishal: whether AI should hunt new markets depends on strategy; it follows the direction set at the top, though one-person firms with agents may experiment more.
+- Host: AI should also indicate when information is already good enough to decide.
+- Kristen: in R&D the prize is predicting manufacturability and safety from past experiments before spending money.
+
+**Favourite applications** ([40:46](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=2446s))
+- Kristen: an enterprise knowledge hub that finds documents and procedures. Vishal: self-driving cars. Host: AI video, music and writing.
+
+**Takeaways** ([45:33](https://www.youtube.com/watch?v=5HBEchQzQ5A&t=2733s))
+- Context must reach AI, and AI must bring context to people.
+- Semantics and ontologies make business meaning explicit; people and AI are to work together, not compete.
