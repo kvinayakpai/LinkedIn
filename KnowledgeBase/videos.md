@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 61 videos.
+Progress: 62 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1281,3 +1281,7 @@ Databricks Data + AI Summit: Abhishek Patel (LTIMindtree) and Xue Yang (Databric
 
 **Risks** ([15:32](https://www.youtube.com/watch?v=zoElBxJnA-o&t=932s))
 - Pace outrunning understanding, convincing phishing, code leaving for public models, copyright ownership and job concerns.
+
+## [Video unavailable (private)](https://www.youtube.com/watch?v=Ardo9Il3GG8)
+Checked 27 December 2026
+- YouTube shows this video as private, so no notes could be made.
