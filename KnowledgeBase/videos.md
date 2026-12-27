@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 32 videos.
+Progress: 33 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -752,3 +752,17 @@ Mahatria Ra, a 2015 address to doctors, posted 1 July 2023, 22 min. Notes made f
 
 **Instrument of a higher force** ([16:58](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=1018s))
 - A story of a senior cardiologist who, after losing a friend, began praying to be used to save lives.
+
+## [Embeddings, AI and SQL Server 2025 (Cozy AI Kitchen)](https://www.youtube.com/watch?v=JD0Zo6LvUKo)
+Microsoft Developer: John Maeda with Davide Mauri, 29 July 2025, 14 min. Notes made from the YouTube transcript and description
+
+**Embeddings in the database** ([1:28](https://www.youtube.com/watch?v=JD0Zo6LvUKo&t=88s))
+- SQL Server 2025 and Azure SQL have a vector type and let you register your own embedding model (hosted or fully on-premises) and call it from T-SQL.
+- Long text can be chunked by characters with overlap, so meaning is not cut mid-sentence.
+
+**Vector search** ([5:24](https://www.youtube.com/watch?v=JD0Zo6LvUKo&t=324s))
+- Similarity uses cosine distance. Best practice shown: separate embeddings per large text column, then take the closest match across them.
+
+**From RAG to agent** ([8:02](https://www.youtube.com/watch?v=JD0Zo6LvUKo&t=482s))
+- A stored procedure can call any REST endpoint, including a language model, and can be built into an agent pattern.
+- Data API builder exposes it as REST or GraphQL; a simple front end completes the app.
