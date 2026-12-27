@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 59 videos.
+Progress: 60 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1251,3 +1251,15 @@ moneycontrol Global AI Conclave: Andrew Ng, live from the US, 16 December 2023, 
 - The main roadblock is the slow work of finding and building use cases; prompting makes prototypes take days.
 - Next: vision and multimodal models and autonomous agents.
 - Quantisation makes it practical to run models on a laptop, useful for sensitive data.
+
+## [Fivetran Demo: Move Data between SAP and Snowflake Using Fivetran LDP](https://www.youtube.com/watch?v=Pnf8BTnfhjs)
+Fivetran (unlisted): David Millman, partner engineer, 13 July 2023, 10 min. Notes made from YouTube's auto-generated transcript
+
+**Setup** ([0:23](https://www.youtube.com/watch?v=Pnf8BTnfhjs&t=23s))
+- Source is SAP (ECC or S4) on HANA; an LDP agent runs beside HANA, and Snowflake needs no agent.
+- A database connection does the historical load; the agent reads the HANA log for ongoing change capture.
+- The destination schema must already exist in Snowflake.
+
+**Channel and load** ([4:14](https://www.youtube.com/watch?v=Pnf8BTnfhjs&t=254s))
+- A one-to-one replication channel; tables can be picked individually or by SAP business module, with readable names drawn from SAP metadata.
+- "Refresh" runs the historical load, creating missing target tables, after which real-time capture and integrate cycles start.
