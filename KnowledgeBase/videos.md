@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 63 videos.
+Progress: 64 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1289,3 +1289,27 @@ Checked 27 December 2026
 ## [Video unavailable (private)](https://www.youtube.com/watch?v=KvWrVz8ASVQ)
 Checked 27 December 2026
 - YouTube shows this video as private, so no notes could be made.
+
+## [Data Mesh in Action: Building Data Mesh Architecture Pattern with LTI Canvas Alcazar](https://www.youtube.com/watch?v=qVbRx6717qY)
+Databricks Data + AI Summit: Abhishek Patel (LTI), 19 July 2022, 40 min. Notes made from YouTube's auto-generated transcript
+
+**Four pillars** ([2:07](https://www.youtube.com/watch?v=qVbRx6717qY&t=127s))
+- Domains, data as a product, self-service infrastructure and federated computational governance, which is built in and not optional.
+
+**Benefits** ([5:09](https://www.youtube.com/watch?v=qVbRx6717qY&t=309s))
+- Monetisation, faster delivery, better quality, one owner for each KPI definition and uniform governance.
+
+**Organisation** ([6:23](https://www.youtube.com/watch?v=qVbRx6717qY&t=383s))
+- Domains build their own products; central IT provides the platform and governance instead of doing the development.
+
+**Lakehouse fit** ([7:26](https://www.youtube.com/watch?v=qVbRx6717qY&t=446s))
+- One platform with multi-cloud, ACID tables, schema enforcement, SQL endpoints and streaming.
+
+**Roles** ([11:34](https://www.youtube.com/watch?v=qVbRx6717qY&t=694s))
+- Provisioner creates the domain (a workspace); owner manages access and approvals; developer builds; consumer browses and subscribes.
+
+**Demo** ([13:09](https://www.youtube.com/watch?v=qVbRx6717qY&t=789s))
+- Build a product with dbt, mask a sensitive column, get owner approval, mark it trusted after audit, publish to an internal marketplace, then approve a subscription.
+
+**Cautions** ([31:03](https://www.youtube.com/watch?v=qVbRx6717qY&t=1863s))
+- Not for everyone and not a replacement for a warehouse or lake; needs technical domain teams and a mindset change, and can become a data mess.
