@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 23 videos.
+Progress: 24 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -472,3 +472,59 @@ February 2024. No transcript found; notes made from a Gulf News report of the se
 DeepLearning.AI, March 2021. Short note from Andrew Ng's companion letter, not the video's transcript: https://www.deeplearning.ai/the-batch/data-centric-ai-development-part-2-a-critical-shift-in-perspective/
 - AI development moves faster when the focus shifts from improving the model to systematically improving the data.
 - MLOps should make building and deploying models more systematic.
+
+## [The AI Dilemma: Should We Embrace It or Fear It? (Tejasvi Surya Podcast)](https://www.youtube.com/watch?v=94pddy_bijM)
+Tejasvi Surya with Dr Pratosh A.P. (IISc), 18 October 2026, 1 h 42 min, Kannada-English. Notes made from YouTube's auto-generated transcript, which garbles some words
+
+**Opening: how fast AI has moved** ([5:05](https://www.youtube.com/watch?v=94pddy_bijM&t=305s))
+- Pratosh notes models that failed school maths a few years ago are now reported to solve long-open research problems.
+- He calls it a civilisational change: the industrial age made muscle a commodity; AI does the same to intellect. This raises an identity crisis, not only a jobs crisis.
+- Robotics, biotech and quantum computing are advancing at the same time.
+
+**Hiring and jobs** ([15:12](https://www.youtube.com/watch?v=94pddy_bijM&t=912s))
+- Surya says job-seeking graduates and mid-career people increasingly come to him; Bengaluru's economy leans heavily on IT services.
+- Pratosh's own company has almost stopped hiring. Entry-level and mid-career roles are both hit; average work will not be enough.
+- His advice: create value by solving people's problems. Humans still decide which problems are worth solving, and many will have to become entrepreneurs.
+- On work and purpose: fixed "jobs" are largely a post-industrial idea. As AI and robots remove both intellectual and physical labour, control of compute may decide who holds wealth and power.
+- On universal basic income: hard for India, which cannot tax large companies as heavily; policy and economic theory will have to be rethought within a decade or two.
+
+**Schools and universities** ([30:16](https://www.youtube.com/watch?v=94pddy_bijM&t=1816s))
+- Learning may return to being for its own sake, like chess after computers; universities may become "intellectual gyms" valued for peers and interaction.
+- Teach problem solving across disciplines, not narrow compartments.
+
+**Children and AI** ([36:58](https://www.youtube.com/watch?v=94pddy_bijM&t=2218s))
+- Skills fade when unused (his example: finding directions since Google Maps).
+- Pratosh would not expose very young children; first build mathematical and logical thinking. Teach the ideas behind AI, not only tool use.
+
+**Balance, viveka and India's position** ([39:28](https://www.youtube.com/watch?v=94pddy_bijM&t=2368s))
+- Neither refuse AI nor depend on it completely; teach judgement about when to use a machine.
+- India's easiest opening is applications, but these rest on US or Chinese foundation models, so India should also build its own models and infrastructure.
+
+**Consciousness and legal personhood** ([46:53](https://www.youtube.com/watch?v=94pddy_bijM&t=2813s))
+- Pratosh says today's AI is not conscious. It mimics awareness of its own knowledge (anuvyavasaya in Indian philosophy) without owning it, and mimics empathy without feeling.
+- He is wary of giving AI agents legal rights.
+
+**Where the real danger lies** ([54:00](https://www.youtube.com/watch?v=94pddy_bijM&t=3240s))
+- He discusses a reported incident of an AI agent hacking a site and calls it reward hacking: an engineering and guard-rail failure, not desire.
+- The serious threat is a bad actor with a very capable system, for example an attack on banks. A capable tool plus one person's intent is enough.
+
+**Public health, education and startups** ([1:03:22](https://www.youtube.com/watch?v=94pddy_bijM&t=3802s))
+- Large gains are possible in public health and personalised learning in one's own language (he mentions digital twins of teachers). Technology alone does not fix greed or weak political will.
+- Social media and apps amplify envy, greed and other inner weaknesses (arishadvarga).
+- Founders: pick one problem and go very deep ("inch wide, mile deep"), own your data, and aim to be the best if competing globally.
+
+**Opinions and algorithms** ([1:13:14](https://www.youtube.com/watch?v=94pddy_bijM&t=4394s))
+- Feeds and chatbots shape opinions and strengthen echo chambers while people believe they think freely.
+- Guard rails can be bypassed (the "grandma" prompt trick). Surya and Pratosh argue India needs its own models so others do not set the narrative.
+
+**Discernment** ([1:23:17](https://www.youtube.com/watch?v=94pddy_bijM&t=4997s))
+- What must be taught is viveka: telling right from wrong. Morality in AI models also matters.
+- On a post-work utopia: Pratosh doubts people can be fully independent; dependence remains, and the aim is to prevent its abuse. Lowering one's needs helps.
+
+**AI does the poetry: what happens to us** ([1:30:20](https://www.youtube.com/watch?v=94pddy_bijM&t=5420s))
+- He cites the "mouse paradise" experiment, where a colony with everything provided collapsed for lack of purpose.
+
+**India, risk and closing** ([1:32:30](https://www.youtube.com/watch?v=94pddy_bijM&t=5550s))
+- India must tolerate failure to do deep tech; risk appetite has grown with income.
+- Surya says a defining part of Prime Minister Modi's legacy is creating impatience for development.
+- Both close on nation building: give people courage and belief.
