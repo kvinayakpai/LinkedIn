@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 75 videos.
+Progress: 76 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1514,3 +1514,22 @@ Super AI, 21 September 2018, 3 min. Notes made from YouTube's auto-generated tra
 - Demo: copy the share link of a Tableau Public hospital dashboard, load it into the company's voice assistant, and its engine reads the parameters.
 - A spoken question about the surgical department gets an answer on average treatment cost (about $21,500) and a declining trend in 2018.
 - The presenter asks for feedback and for email addresses from those wanting access.
+
+## [Snehal Zaveri, Computer World S.P.C & Manoj Karanth, Mindtree / AWS Summit Bahrain](https://www.youtube.com/watch?v=sX2a5WSdGio)
+SiliconANGLE theCUBE: John Furrier with the two guests, 30 September 2018, 15 min. Notes made from the video's transcript
+
+**Setting and partners** ([0:00](https://www.youtube.com/watch?v=sX2a5WSdGio&t=0s))
+- AWS was due to open a Middle East region in Bahrain in early 2019.
+- Mindtree (about 10 years in cloud; says it did the data work behind India's citizen identity system) partners with Computer World, a Bahrain firm over three decades old.
+
+**Data protection** ([2:52](https://www.youtube.com/watch?v=sX2a5WSdGio&t=172s))
+- A local region and a data protection law are first steps; erasure requests are hard when data is scattered, and machine learning can help classify it.
+
+**Cloud journey** ([6:07](https://www.youtube.com/watch?v=sX2a5WSdGio&t=367s))
+- Four phases: migrate, optimise, innovate, build cloud-native. Bahrain can leapfrog legacy systems.
+
+**AI and serverless** ([8:46](https://www.youtube.com/watch?v=sX2a5WSdGio&t=526s))
+- Serverless and APIs suit banks and fintechs working together and failing fast; containers, microservices and Kubernetes follow.
+
+**Impact of the region** ([10:43](https://www.youtube.com/watch?v=sX2a5WSdGio&t=643s))
+- Lower costs from consolidating many ministries' data centres, better security, startups and fintech; a keynote figure put procurement time down 60%.
