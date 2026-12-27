@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 68 videos.
+Progress: 69 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1371,3 +1371,27 @@ Databricks: Ali Ghodsi, 24 June 2020, 15 min. Notes made from the video's transc
 
 **Reach** ([13:45](https://www.youtube.com/watch?v=g11y-kJHr3I&t=825s))
 - Readable and writable from Hive, Spark, Presto, Redshift, Athena and Snowflake.
+
+## [Delta Engine: High Performance Query Engine for Delta Lake, Keynote Spark + AI Summit 2020](https://www.youtube.com/watch?v=o54YMz8zvCY)
+Databricks: Reynold Xin, 24 June 2020, 26 min. Notes made from the video's transcript
+
+**Delta Engine** ([0:56](https://www.youtube.com/watch?v=o54YMz8zvCY&t=56s))
+- Compatible with Spark 3.0 APIs: better optimiser (up to 18x on star schemas), native C++ engine and a caching layer (up to 5x scans).
+
+**Why CPU** ([2:36](https://www.youtube.com/watch?v=o54YMz8zvCY&t=156s))
+- Storage and network throughput keep rising while clock speed stays near 3 GHz, so CPU is the bottleneck.
+
+**Workloads** ([5:02](https://www.youtube.com/watch?v=o54YMz8zvCY&t=302s))
+- Less time for data modelling and many string columns; the aim is speed even on poorly modelled data.
+
+**Photon** ([6:33](https://www.youtube.com/watch?v=o54YMz8zvCY&t=393s))
+- Vectorised engine using data-level parallelism (SIMD) and instruction-level parallelism.
+
+**Hash loops** ([13:46](https://www.youtube.com/watch?v=o54YMz8zvCY&t=826s))
+- Splitting one large loop into small ones lets the CPU fetch memory in parallel; a 3.3x gain is shown with Photon on.
+
+**Strings** ([19:35](https://www.youtube.com/watch?v=o54YMz8zvCY&t=1175s))
+- Fast ASCII detection, then a fixed-length or UTF-8 path; large speed-ups for string functions and over 4x for regular expressions.
+
+**Availability** ([25:46](https://www.youtube.com/watch?v=o54YMz8zvCY&t=1546s))
+- Optimiser and cache available; Photon on request.
