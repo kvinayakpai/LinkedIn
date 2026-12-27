@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 47 videos.
+Progress: 48 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -990,3 +990,24 @@ Meta Open Source: Philip Bell, 1 March 2023, 3 min. Notes made from the video's 
 **Results and status** ([2:03](https://www.youtube.com/watch?v=T9NMWN7vuSc&t=123s))
 - Experiments show 2 to 10 times faster completion than Presto's Java workers.
 - Also being integrated with Spark, ML pre-processing, stream processing and warehouse ingestion. In beta at the time, with over 150 contributors.
+
+## [The most important AI trends in 2024](https://www.youtube.com/watch?v=sGZ6AlAnULc)
+IBM Technology: Martin Keen, IBM, 6 March 2024, 10 min. Notes made from the video's transcript
+
+**1-2: Reality check and multimodal AI** ([0:24](https://www.youtube.com/watch?v=sGZ6AlAnULc&t=24s))
+- Expectations become more realistic; GenAI gets embedded in existing tools (Office Copilot, Photoshop generative fill) rather than replacing them.
+- Multimodal models (GPT-4V, Gemini) take text, images and increasingly video.
+
+**3-4: Smaller models and GPU and cloud costs** ([2:24](https://www.youtube.com/watch?v=sGZ6AlAnULc&t=144s))
+- One University of Washington estimate: training a GPT-3-size model uses the yearly electricity of over 1000 households.
+- Models of 3 to 17 billion parameters are succeeding; he cites Mistral's Mixtral mixture-of-experts claims against Llama 2 70B and GPT-3.5.
+- GPU demand pushes up cloud costs.
+
+**5-6: Optimization and custom local models** ([4:56](https://www.youtube.com/watch?v=sGZ6AlAnULc&t=296s))
+- Quantization lowers numerical precision; LoRA freezes weights and trains small added layers.
+- Open-source models trained on proprietary data, run locally and paired with RAG, keep sensitive data in-house.
+
+**7-9: Agents, regulation and shadow AI** ([6:47](https://www.youtube.com/watch?v=sGZ6AlAnULc&t=407s))
+- Virtual agents carry out tasks, going beyond chatbots.
+- The EU reached provisional agreement on the AI Act; copyright in training data is contested.
+- Shadow AI is unapproved use at work, risking leaks, compliance and legal trouble. He cites an EY study saying 90% of respondents used AI at work.
