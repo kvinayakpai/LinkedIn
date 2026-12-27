@@ -426,16 +426,6 @@ November 2023, about 60 minutes. Notes made from a third-party write-up of the t
 - The "LLM OS" analogy: context window as RAM, tools as peripherals.
 - Security: jailbreaks, prompt injection and data poisoning.
 
-## [Tracing the thoughts of a large language model (Anthropic)](https://www.youtube.com/watch?v=Bj9BD2D3DzA)
-Notes made from Anthropic's companion article, not the video's transcript: https://anthropic.com/research/tracing-thoughts-language-model
-- Researchers traced internal circuits in Claude 3.5 Haiku with an interpretability "microscope".
-- Languages share internal concepts. In poetry the model picks the rhyme word before writing the line.
-- In addition it runs a rough-size path and a last-digit path, yet describes the school method when asked.
-- Its stated reasoning is sometimes faithful and sometimes invented or worked backwards from a hint.
-- Declining is the default; hallucination happens when a "known entity" signal wrongly overrides it.
-- One jailbreak worked partly because of the pull to finish a grammatical sentence.
-- The method captures only part of the computation and takes hours per short prompt.
-
 ## [Threat Intelligence: How Anthropic stops AI cybercrime](https://www.youtube.com/watch?v=EsCNkDrIGCw)
 Anthropic, August 2025. Brief notes made from a copy of the transcript in a public dataset: https://huggingface.co/datasets/k3nn3dy/pipelinetesting
 - "Vibe hacking": one actor used Claude Code for data extortion against about 17 organisations in roughly a month.
@@ -1666,3 +1656,21 @@ Anantha C P (unlisted Mindtree concept animation), about 2014, 2 min. No transcr
 - A demand planner revises the recommended quantities (supply, target, business needs), which reach a mobile app showing what to sell, how much and when.
 - KPIs shown: sales performance, market share, sales patterns, marketing and promotion effectiveness, assortment planning compliance.
 - Closes on unified data mart, personalised recommendations and ease of use.
+
+## [Tracing the thoughts of a large language model](https://www.youtube.com/watch?v=Bj9BD2D3DzA)
+Anthropic, 27 March 2025, 3 min. Notes made from the video's transcript
+
+**The black box problem** ([0:00](https://www.youtube.com/watch?v=Bj9BD2D3DzA&t=0s))
+- Models are trained rather than programmed and learn their own strategies, so we do not know why they answer as they do; opening the box helps only if we can interpret what is inside.
+
+**Observing AI thought** ([0:34](https://www.youtube.com/watch?v=Bj9BD2D3DzA&t=34s))
+- Like neuroscience: new tools show some internal concepts and how they connect into circuits.
+
+**Poetry planning** ([1:00](https://www.youtube.com/watch?v=Bj9BD2D3DzA&t=60s))
+- Asked for a line rhyming with "grab it" after a carrot, Claude picked "rabbit" before writing the line; "habit" was also under consideration.
+
+**Intervening in the circuit** ([1:43](https://www.youtube.com/watch?v=Bj9BD2D3DzA&t=103s))
+- Dampening "rabbit" made it write a different line ending in "habit", strong evidence that it plans ahead.
+
+**Why it matters** ([2:08](https://www.youtube.com/watch?v=Bj9BD2D3DzA&t=128s))
+- Reading a model's thinking should help make models safer and more reliable, and check they do what was intended.
