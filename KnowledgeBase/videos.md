@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 67 videos.
+Progress: 68 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1350,3 +1350,24 @@ Databricks: Clemens Mewald with a demo by Lauren Richie, 25 June 2020, 18 min. N
 
 **Dashboard** ([16:15](https://www.youtube.com/watch?v=HsfMmBfQtvI&t=975s))
 - Notebook widgets let decision makers pick store and forecast without code.
+
+## [Realizing the Vision of the Data Lakehouse, Ali Ghodsi keynote, Spark + AI Summit 2020](https://www.youtube.com/watch?v=g11y-kJHr3I)
+Databricks: Ali Ghodsi, 24 June 2020, 15 min. Notes made from the video's transcript
+
+**Why lakehouse** ([0:30](https://www.youtube.com/watch?v=g11y-kJHr3I&t=30s))
+- Warehouses suit BI but not video, audio or text, real time or open formats; data lakes hold everything but often become unreliable swamps.
+
+**Delta Lake** ([2:07](https://www.youtube.com/watch?v=g11y-kJHr3I&t=127s))
+- A structured transactional layer over low-cost lake storage, in open Parquet.
+
+**Nine data lake problems** ([3:03](https://www.youtube.com/watch?v=g11y-kJHr3I&t=183s))
+- Appends while reading, edits for GDPR and CCPA, failed jobs, real time, versions, metadata size, small files, performance and data quality.
+
+**Fixes** ([7:49](https://www.youtube.com/watch?v=g11y-kJHr3I&t=469s))
+- ACID transactions solve the first five; Spark handles metadata; indexing and Z-ordering speed queries.
+
+**Quality** ([12:15](https://www.youtube.com/watch?v=g11y-kJHr3I&t=735s))
+- Schema enforcement with quarantine, Delta Expectations, and bronze, silver and gold tables.
+
+**Reach** ([13:45](https://www.youtube.com/watch?v=g11y-kJHr3I&t=825s))
+- Readable and writable from Hive, Spark, Presto, Redshift, Athena and Snowflake.
