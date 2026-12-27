@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 37 videos.
+Progress: 38 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -815,3 +815,21 @@ Paresh Ashara, on chayarishika's channel (unlisted), 17 March 2025, 18 min. Note
 ## [Video unavailable](https://www.youtube.com/watch?v=ak7e81mEeoI)
 Checked 27 December 2026
 - YouTube shows this video as unavailable, so no notes could be made.
+
+## [Fine Tuning Large Language Models with InstructLab](https://www.youtube.com/watch?v=pu3-PeBG0YU)
+IBM Technology: Cedric Clyburn, 5 December 2024, 8 min. Notes made from the video's transcript
+
+**Why tune** ([0:00](https://www.youtube.com/watch?v=pu3-PeBG0YU&t=0s))
+- Putting domain knowledge into the model can mean shorter prompts, faster and cheaper inference and better answers. No data science background needed.
+
+**Curate data** ([1:44](https://www.youtube.com/watch?v=pu3-PeBG0YU&t=104s))
+- The ilab command line tool uses a taxonomy folder of skills and knowledge, written as plain YAML question and answer files, plus source documents in markdown.
+
+**Test, generate, train** ([3:01](https://www.youtube.com/watch?v=pu3-PeBG0YU&t=181s))
+- The local base model (Merlinite 7B, based on Mistral) wrongly answers which film led the 2024 Oscar nominations.
+- A locally served teacher model generates many synthetic examples from the seed ones, with filtering of poor data.
+- Parameter-efficient tuning (LoRA) updates only some weights, so it runs on a laptop, though it can take hours.
+
+**Result and uses** ([5:41](https://www.youtube.com/watch?v=pu3-PeBG0YU&t=341s))
+- The tuned model answers Oppenheimer. RAG can still supply up-to-date facts, and models can be rebuilt as sources change.
+- Suggested uses: insurance claims guidance and contract review, with data kept in your control.
