@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 31 videos.
+Progress: 32 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -729,3 +729,26 @@ Microsoft Diffusion AI Podcast, James Caton interviewing Sheba Fernando (VP, AI 
 **Workforce and sales** ([31:22](https://www.youtube.com/watch?v=7jwYA3ZxOms&t=1882s))
 - 40+ internal AI apps for about 85,000 staff; learning paths and an AI portal (Garuda) for everyone.
 - Sales pitches move from features to outcomes and agent bundles, with trust, safety and explainability.
+
+## [Elevate your Career: 7 Timeless Principles for Professional Success](https://www.youtube.com/watch?v=Kqk5L0N3Ctk)
+Mahatria Ra, a 2015 address to doctors, posted 1 July 2023, 22 min. Notes made from the YouTube transcript
+
+**Expect more from yourself** ([0:14](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=14s))
+- The only expectation you control is the one you hold of yourself; go the extra mile and appreciate others freely.
+- Story: a child rebuilds a torn world map using the man's face on the back: get the person right and the world comes right.
+
+**Highest work ethic** ([5:54](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=354s))
+- It comes from within, not from policy. Story: two railway workers start together; the one working for the railroad's purpose rather than the hourly wage becomes chairman.
+
+**Relentless, intelligent effort** ([9:42](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=582s))
+- Be better each day; success can turn you into an administrator who stops enjoying and learning the game.
+
+**Success and setbacks** ([12:56](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=776s))
+- Treat success as motivation, not food for ego.
+- Treat setbacks as maturity gained; science has experiments, not failures.
+
+**The larger good** ([15:08](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=908s))
+- Keep personal ambitions but tie them to the good of others; lift yourself so you can lift others.
+
+**Instrument of a higher force** ([16:58](https://www.youtube.com/watch?v=Kqk5L0N3Ctk&t=1018s))
+- A story of a senior cardiologist who, after losing a friend, began praying to be used to save lives.
