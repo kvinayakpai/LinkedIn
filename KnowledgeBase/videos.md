@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 45 videos.
+Progress: 46 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -956,3 +956,21 @@ The Tech Talks Daily Podcast: Neil C. Hughes with Sudhir Chaturvedi, President, 
 **Outlook** ([35:42](https://www.youtube.com/watch?v=Mk1knWANFHo&t=2142s))
 - Excited by AI, quantum computing (which also threatens encryption) and robotics.
 - Books: Shoe Dog; Thinking, Fast and Slow; How Will You Measure Your Life.
+
+## [GPUs: Explained](https://www.youtube.com/watch?v=LfdK-v0SbGI)
+IBM Technology: Alex Hudak, IBM, 20 March 2019, 7 min. Notes made from the video's transcript
+
+**CPU vs GPU** ([0:28](https://www.youtube.com/watch?v=LfdK-v0SbGI&t=28s))
+- A CPU has a few cores and works serially; a GPU has hundreds of cores and works in parallel.
+- Compute-heavy parts of an application are offloaded from the CPU to the GPU. She names NVIDIA and AMD as the two main makers.
+
+**Use cases** ([1:58](https://www.youtube.com/watch?v=LfdK-v0SbGI&t=118s))
+- Virtual desktop infrastructure (e.g. viewing 3D CAD from a remote site), animation and rendering, gaming.
+- AI in financial services, life sciences and healthcare: some GPUs are built for inference, others for training neural networks.
+
+**High performance computing** ([3:53](https://www.youtube.com/watch?v=LfdK-v0SbGI&t=233s))
+- HPC spreads heavy workloads across many compute nodes; GPUs are not strictly required but are important.
+
+**GPUs on cloud** ([4:35](https://www.youtube.com/watch?v=LfdK-v0SbGI&t=275s))
+- New GPUs arrive almost yearly, so keeping on-prem hardware current is costly and idle hardware depreciates.
+- Bare metal suits steady heavy use with full configuration control; virtual servers suit burst workloads, with hourly pay-per-use pricing.
