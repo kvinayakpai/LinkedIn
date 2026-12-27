@@ -2,7 +2,7 @@
 
 Notes on what was said, written by AI in its own words from each video's transcript and not yet checked by me. These are not transcripts.
 
-Progress: 56 videos.
+Progress: 57 videos.
 
 ## [Interpretability: Understanding how AI models think](https://www.youtube.com/watch?v=fGKNUvivvnc)
 Anthropic, 15 August 2025, 59 minutes. Three interpretability researchers, Jack, Emmanuel and Josh.
@@ -1192,3 +1192,25 @@ Google Cloud Tech (Next '23): Sailesh Krishnamurthy (Google Cloud), Gil Perez (D
 
 **Duet AI in databases** ([37:14](https://www.youtube.com/watch?v=aU0AJjC50os&t=2234s))
 - Chat help in the console, SQL generation and completion, and migration help, including suggesting similar stored-procedure fixes in bulk.
+
+## [Introduction to Prestissimo](https://www.youtube.com/watch?v=h3xQsfH_KdA)
+Presto Foundation: Aditi Pandit (IBM, Ahana team), 12 December 2023, 30 min. Notes made from YouTube's auto-generated transcript
+
+**What and why** ([1:44](https://www.youtube.com/watch?v=h3xQsfH_KdA&t=104s))
+- Prestissimo rewrites Presto's Java worker in C++; the coordinator and control API are unchanged.
+- Motivation: JVM overheads and GC pauses, and newer native techniques (vectorisation, SIMD, adaptive execution), as in Databricks Photon.
+- It is built on Velox, Meta's library that consolidates execution across engines, with its own cache and memory management.
+
+**Query walk-through** ([12:45](https://www.youtube.com/watch?v=h3xQsfH_KdA&t=765s))
+- A modified TPC-H Q1 becomes four stages: scan and filter with partial aggregation, final aggregation, sort, output.
+- The worker converts each Presto plan fragment into a Velox plan; drivers run it as parallel operator pipelines.
+
+**Velox ideas** ([20:32](https://www.youtube.com/watch?v=h3xQsfH_KdA&t=1232s))
+- Columnar vectors with constant, flat and dictionary encodings; memory pools tracked per operator and task.
+- Runtime adaptivity: null-free and ASCII fast paths, filter reordering, hash strategy by distinct count.
+- Memory arbitration and spilling let larger queries run.
+
+**Status** ([24:38](https://www.youtube.com/watch?v=h3xQsfH_KdA&t=1478s))
+- TPC-H and TPC-DS run up to 10 TB; CTAS, S3, HDFS, GCS, a native Parquet reader and writer, and a data cache are supported.
+- Next: early errors for unsupported features, extensibility for functions, Iceberg, Presto-on-Spark and stability.
+- A native worker group meets every two weeks.
