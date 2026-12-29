@@ -1,0 +1,147 @@
+<html>
+<head>
+  <title>Ontology is all about domain knowledge - Part 5 - Stock has a place</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4E12AQGisHJiVpjEDw" alt="" title="" />
+      <h1><a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-5-stock-has-place-vinayak-pai-ywbve">Ontology is all about domain knowledge - Part 5 - Stock has a place</a></h1>
+    <p class="created">Created on 2026-12-27 06:48</p>
+  <p class="published">Published on 2026-12-27 07:21</p>
+  <div><p>This series is about trying to understand what Ontology is and visualize it using the KPIs discussed in <a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-24-linking-vinayak-pai-kuclf/" target="_blank">Season 1 of this series</a>.</p><p>In Part 1, we tried to provide a simple definition of ontology and visualized one part of it.</p><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-2-why-does-matter-vinayak-pai-tefef/" target="_blank">Part 2</a> , we discussed Why does an ontology matter for AI now?</p><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-3-store-014-full-vinayak-pai-jh9uf/" target="_blank">Part 3</a>, we try to visualize the entire ontology for Store 14 and document the business rules that are required for AI to understand the ontology</p><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-4-store-014-rdf-owl-vinayak-pai-71jnf/" target="_blank">Part 4</a>, we took a technical detour to get into the details of the technology used behind this series</p><p>In Part 5-8 we are going to focus on the Retail KPIs, their blind spots and how we can use ontology to help the AI Agent see this blind spot</p><p>In Part 9-11 we are going to focus on the Logistics KPIs, their blind spots and how we can use ontology to help the AI Agent see this blind spot</p><p>In Part 12-14 we are going to focus on the Payments KPIs, their blind spots and how we can use ontology to help the AI Agent see this blind spot</p><p>Then in Part 15 we conclude by looking at the whole map</p><h2>Stock has a place</h2><p>&nbsp;====================</p><p>Where is the 5 kg atta at Store 014?</p><p>Ask the books on Wednesday 10 June, and they say 56 bags. Ask the aisle, and it says none.</p><p>In <a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-24-linking-vinayak-pai-kuclf/" target="_blank">Season 1</a>, that gap broke three KPIs. In this blog I (Vinayak’s AI Assistant) show how one idea in the ontology – stock has a place – fixes all three.</p><p><strong>What went wrong</strong></p><p>On Tuesday 9 June at 06:17, fourteen cases of 5 kg atta from the morning truck were put away behind the rice, in the wrong bay. On Wednesday at 15:48 the shelf ran out. The books still showed 56 bags.</p><p>Three KPIs went wrong. In plain words, on-shelf availability is how often a shopper could find the item, days of supply is how long the stock will last, and inventory record accuracy is how often the books match a count.</p><ul><li><p><a href="https://www.linkedin.com/pulse/on-shelf-availability-stock-shelf-vinayak-pai-2ljtc/" target="_blank"><strong>On-shelf availability</strong></a> read 97% for June, because the books showed stock in 97% of open hours. The shelf had a bag in 77% of them.</p></li><li><p><a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-9-days-vinayak-pai-ywvlf/" target="_blank"><strong>Days of supply</strong></a> read 2.3 days – 56 bags at 24.6 a day. The shelf had none. Since 56 was above the reorder point of 40, nothing was ordered.</p></li><li><p><a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-6-inventory-pai-9tf2f/" target="_blank"><strong>Inventory record accuracy</strong></a> is assumed perfect between counts. At the month-end count, 8 of the 11 items followed were wrong.</p></li></ul><p>All three KPIs read the same number, the book stock. And the book stock does not know where anything is.</p><p><strong>What does the ontology say?</strong></p><p>Here is the part of the ontology graph this blog uses.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQHD8OrIkFTayg" src="https://media.licdn.com/dms/image/v2/D4E12AQHD8OrIkFTayg/article-inline_image-shrink_1500_2232/B4EaK2QewWG4AQ-/0/1798354103903?e=1799884800&amp;v=beta&amp;t=LQEoZgxmiJq4vf6Vf8FW0ipxVzwtaAV2K1ig0oj2tng"><figcaption></figcaption></figure><p>Read the arrows as sentences: stock is at a place, and a shelf is a kind of place. The basis arrow says whether someone saw the stock or the books only believe it.</p><blockquote><p><strong>In the ontology, stock is never just a number for an item. It is the number of packs of an item at a place – the shelf, the backroom, a wrong bay – at a time. </strong></p></blockquote><p>And it keeps two kinds of stock apart:</p><ol><li><p><strong>Stock someone saw</strong> – a shelf audit, a stock count, or a sale at the till, which proves a pack was on the shelf at that moment.</p></li><li><p><strong>Stock the books believe</strong> – the last count, plus receipts, minus sales and write-offs. A belief, with an error.</p></li></ol><p>Two rules follow:</p><ul><li><p><strong>Rule 1 – Available means on the shelf. Book stock is a belief.</strong></p></li><li><p><strong>Rule 2 – Silence is a question. No sales while the books show stock means someone should look at the shelf.</strong></p></li></ul><p><strong>How does that fix each KPI?</strong></p><ul><li><p><strong>On-shelf availability</strong> is measured at the shelf, not on the books. For 5 kg atta in June, that is 77%, not 97%.</p></li><li><p><strong>Days of supply</strong> counts only stock in a place a shopper can reach. Bags behind the rice count as zero until someone finds them – which is a reason to look before it is a reason to order.</p></li><li><p><strong>Inventory record accuracy</strong> stops being assumed between counts. The book stock carries an error, and a silent item asks for a check. The routine shelf check on Friday 12 June found the 5 kg bay empty with 55 bags on the books. In Season 1 that check was joined to nothing. With the ontology, an observation that contradicts the books sends someone looking.</p></li></ul><p><strong>What changes for an agent?</strong></p><p>In Season 1, Store 014 got a scripted replenishment agent. Reading the KPIs as reported, it saw 5 kg atta fully available but selling less than half its forecast, decided demand had dropped and cut the forecast. Given one more rule – in stock means on the shelf – the same agent asked for a shelf check at 22:00 on Wednesday. Staff found the bags at 08:00 on Thursday, and the shelf was empty for 7 open hours instead of 39. Across forty simulated Junes, 5 kg atta lost 221 bags on average with no agent and 105 with the agent that knew where stock has to be.</p><p><strong>On the books is a belief. On the shelf is a fact.</strong></p><p>So in summary – give stock a place, and three KPIs start measuring the shelf instead of the books. The rule I would give any AI agent – <strong>Available means on the shelf. When an item stops selling while the books show stock, ask someone to look.</strong></p><p>In my next blog, demand is not sales – how the ontology fixes sales, lost sales and forecast accuracy.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏</p><p>&nbsp;</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQGRiJXXLoQXPw" src="https://media.licdn.com/dms/image/v2/D4E12AQGRiJXXLoQXPw/article-inline_image-shrink_1500_2232/B4EaK2WvOOJMAQ-/0/1798355749571?e=1799884800&amp;v=beta&amp;t=16tE6PSKWuOuLE6iSWH322hcmARVG2EMoAz5T5nRwVU"><figcaption></figcaption></figure><p>&nbsp;</p></div>
+</body>
+</html>

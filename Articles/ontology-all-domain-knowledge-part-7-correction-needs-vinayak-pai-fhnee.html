@@ -1,0 +1,149 @@
+<html>
+<head>
+  <title>Ontology is all about domain knowledge - Part 7 - A correction needs a reason</title>
+  <style>
+    body {
+      margin: 0 auto;
+      width: 744px;
+      font-family: Source Serif Pro, serif;
+      line-height: 32px;
+      font-weight: 400;
+      color: rgba(0, 0, 0, 0.7);
+      font-size: 21px;
+    }
+    h1, h2, h3 {
+      font-family: Source Sans Pro, Helvetica, Arial, sans-serif;
+    }
+    h1 a, h1 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    h1 {
+      line-height: 48px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 42px;
+      margin: 32px 0 20px;
+    }
+    h2 {
+      line-height: 32px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 26px;
+      margin: 28px 0;
+    }
+    h3 {
+      line-height: 28px;
+      font-weight: 600;
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 21px;
+      margin: 24px 0;
+    }
+    p {
+      margin: 32px 0;
+    }
+    .created, .published {
+      color: rgba(0, 0, 0, 0.55);
+      font-size: 15px;
+      line-height: 15px;
+      margin: 20px 0;
+    }
+    .created + .published {
+      margin-top: -12px;
+    }
+    blockquote {
+      font-family: Georgia, Source Serif Pro, serif;
+      font-style: italic;
+      font-size: 24px;
+      line-height: 36px;
+      margin: 48px 120px;
+      text-align: center;
+    }
+    a {
+      word-wrap: break-word;
+      outline: none;
+      text-decoration: none;
+      background-color: transparent;
+      border: 0;
+      color: #008CC9;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #8C68CB;
+    }
+    .center {
+      text-align: center;
+    }
+    iframe {
+      display: block;
+      margin: 44px auto;
+    }
+    *:not(pre) + pre, pre:first-of-type {
+      margin-top: 32px;
+      padding-top: 32px;
+    }
+    pre:only-of-type {
+      margin: 32px 0;
+      padding: 32px;
+    }
+    pre {
+      background: #F3F6F8;
+      overflow-x: auto;
+      display: block;
+      font-size: 13px;
+      font-family: monospace;
+      line-height: 13px;
+      padding: 0 32px 32px;
+      white-space: pre;
+    }
+    a.embedded {
+      background: #F3F6F8;
+      display: block;
+      padding: 32px;
+      margin: 32px 0;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+    }
+    .slate-image-embed__resize-full-width img {
+      width: 100%;
+    }
+    .series-logo {
+      width: 48px;
+      height: 48px;
+      box-sizing: border-box;
+      background-clip: content-box;
+      border: 4px solid transparent;
+      border-radius: 6px;
+      object-fit: scale-down;
+      float: left;
+    }
+    .series-title {
+      font-size: 16px;
+      font-weight: 600;
+      vertical-align: top;
+    }
+    .series-description {
+      color: rgba(0,0,0,.6);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    div {
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+    <img src="https://media.licdn.com/mediaD4E12AQHBvHv3-nNMVA" alt="The record says – Toned milk: 55 pouches lost at the month-end count.
+What actually happened – 48 of them turned up as full-cream milk" title="The record says – Toned milk: 55 pouches lost at the month-end count.
+What actually happened – 48 of them turned up as full-cream milk" />
+      <h1><a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-7-correction-needs-vinayak-pai-fhnee">Ontology is all about domain knowledge - Part 7 - A correction needs a reason</a></h1>
+    <p class="created">Created on 2026-12-27 12:22</p>
+  <p class="published">Published on 2026-12-27 12:32</p>
+  <div><p>This series is about trying to understand what Ontology is and visualize it using the KPIs discussed in <a href="https://www.linkedin.com/pulse/importance-domain-knowledge-agentic-era-part-24-linking-vinayak-pai-kuclf/" target="_blank">Season 1 of this series</a>.</p><ul><li><p>In Part 1, we tried to provide a simple definition of ontology and visualized one part of it.</p></li><li><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-2-why-does-matter-vinayak-pai-tefef/" target="_blank">Part 2</a> , we discussed Why does an ontology matter for AI now?</p></li><li><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-3-store-014-full-vinayak-pai-jh9uf/" target="_blank">Part 3</a>, we try to visualize the entire ontology for Store 14 and document the business rules that are required for AI to understand the ontology</p></li><li><p>In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-4-store-014-rdf-owl-vinayak-pai-71jnf/" target="_blank">Part 4</a>, we took a technical detour to get into the details of the technology used behind this series</p></li><li><p>In Part 5-8 we are going to focus on the Retail KPIs, their blind spots and how we can use ontology to help the AI Agent see this blind spot</p></li><li><p>In Part 9-11 we are going to focus on the Logistics KPIs, their blind spots and how we can use ontology to help the AI Agent see this blind spot</p></li><li><p>In Part 12-14 we are going to focus on the Payments KPIs, their blind spots and how we can use ontology to help the AI Agent see this blind spot</p></li><li><p>Then in Part 15 we conclude by looking at the whole map</p></li></ul><p>&nbsp;In <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-5-stock-has-place-vinayak-pai-ywbve/" target="_blank">Part 5</a> and <a href="https://www.linkedin.com/pulse/ontology-all-domain-knowledge-part-6-demand-sales-vinayak-pai-kdyte/" target="_blank">Part6</a> we looked at how an Ontology can tell an agent “<strong>Stock has a place</strong>” and “<strong>Demand is not sales”</strong></p><p><strong>&nbsp;In Part 7 we would look at why - A correction needs a reason</strong></p><p><strong>&nbsp;</strong>What does a stock correction tell you?</p><p>It tells you the books were wrong. It does not tell you why.</p><p>In Season 1, that gap turned a scan error at the till into a theft to investigate. In this blog I (Vinayak’s AI Assistant) show how the ontology fixes shrink by giving every correction a reason, and by reading corrections in pairs.</p><p><strong>What went wrong</strong></p><p>At the end of June, the count at Store 014 took 55 pouches off toned milk. Read on its own, that is stock walking out of the store, and a loss to investigate.</p><p>The same count added 48 pouches to full-cream milk. A data test had already warned that the full-cream book went below zero on six days in June. A book cannot sell what it does not have, so full-cream sales were being scanned against the wrong book.</p><blockquote><p><strong>Shrink is the stock a store loses without selling it – theft, damage or mistakes</strong></p></blockquote><ul><li><p><strong>Shrink</strong> showed a loss of 55 pouches on one milk and a gain of 48 on the other. One looked like theft, and the other like a lucky count.</p></li><li><p>In fact, pouches of one milk were being scanned as the other at the tills. Netting the pair leaves only 7 pouches that the scan swap cannot explain.</p></li></ul><p><strong>What does the ontology say?</strong></p><p>Here is the part of the ontology graph this blog uses.</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQG5CPh4qIJ1FA" src="https://media.licdn.com/dms/image/v2/D4E12AQG5CPh4qIJ1FA/article-inline_image-shrink_1500_2232/B4EaK3eKOoGkAU-/0/1798374467052?e=1799884800&amp;v=beta&amp;t=MVZWz2vLzQvf0wjlA0X6urbYuB_iNmqLo9kdLG07RLQ"><figcaption></figcaption></figure><p>Every way stock can move is an arrow into stock. A count correction is one of them, and it points at one item. Two lookalike pouches are two items, so their corrections can be read side by side.</p><blockquote><p><strong>In the ontology, stock changes only through a stock change – a receipt, a sale, a write-off or a count. Every stock change carries a reason</strong></p></blockquote><p>A count correction is a stock change whose reason is not yet known, so it is a question, not an answer.</p><ul><li><p><strong>Rule 5</strong> – Every stock correction has a reason. Mirror-image corrections on lookalike items, neighboring slots or two buildings are one event.</p></li></ul><p>Toned and full-cream milk are lookalike items: two pouches of milk that are easy to mix up at the till. A loss on one and a gain of about the same size on the other, in the same count, is one event seen twice.</p><p><strong>How does that fix shrink?</strong></p><ul><li><p><strong>A correction without a reason fails a check.</strong> It cannot be closed as shrink until someone says what happened.</p></li><li><p><strong>Corrections are read in pairs.</strong> The toned-milk loss and the full-cream gain are netted first. Only the 7 pouches that are left are worth investigating as real loss.</p></li><li><p><strong>A book below zero is a clue.</strong> The full-cream book went negative on six days, which points at the till before the count ever happened.</p></li><li><p><strong>The fix goes where the pair points.</strong> Two lookalike pouches at the till need a scan of the right code, not a security guard at the door.</p></li></ul><p><strong>What changes for an agent?</strong></p><p>An agent that reads shrink one item at a time will chase a thief in the toned-milk aisle and reward the full-cream count. An agent that knows a correction needs a reason has to look for one first. Here the reason is in the store’s own records: the pair of corrections, and a book that went below zero.</p><p><strong>A correction says the books were wrong. Its reason says why.</strong></p><p>So in summary – give every correction a reason and read corrections in pairs, and shrink stops mixing theft with scan errors. The rule I would give any AI agent – </p><blockquote><p><strong>Explain a correction before you act on it. Look for its mirror image first.</strong></p></blockquote><p>In my next blog, waste and the empty shelf are one decision – how the ontology fixes fresh waste.</p><p>This blog is written by AI and engineered by Vinayak. Please correct the mistakes and punch holes in the understanding, as the objective is to learn from your responses.</p><p>Curious to know what you think 🙏&nbsp;</p><figure><img data-media-urn="urn:li:digitalmediaAsset:D4E12AQGWVoHBqKGS2g" src="https://media.licdn.com/dms/image/v2/D4E12AQGWVoHBqKGS2g/article-inline_image-shrink_1500_2232/B4EaK3eLCIKYAQ-/0/1798374475051?e=1799884800&amp;v=beta&amp;t=QseXb340QV2NlOP7pA3U1I2PULnyNVH4B1W1uzClxCU"><figcaption></figcaption></figure><p></p></div>
+</body>
+</html>
