@@ -6,6 +6,8 @@ Topics are assigned automatically by keyword, so some entries may be misfiled. A
 
 [Page summaries](summaries.md), written page by page (in progress).
 
+[More 2025 and 2026 links](summaries-2025-2026-more.md), read on 30 December 2026.
+
 | Topic | Pages | Common keywords |
 |---|---|---|
 | [Data engineering and platforms](topics/data-engineering-and-platforms.md) | 80 | data, databricks, spark, ibm, delta, snowflake |
