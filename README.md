@@ -1,9 +1,9 @@
 # LinkedIn
 
-My LinkedIn content, exported from my LinkedIn data exports. Articles are current to the export of 2026-12-29. Posts and links are current to the export of 2026-12-25.
+My LinkedIn content, exported from my LinkedIn data exports. Articles are current to the export of 2026-12-29. Posts and links are current to the export of 2026-12-30.
 
 - `Articles/` – 132 published LinkedIn articles (HTML, each links to its original).
-- `Posts/shares.csv` – all 2,639 shared posts from the export, with my commentary and any shared link.
+- `Posts/shares.csv` – all 2,655 shared posts from the export, with my commentary and any shared link.
 - `Posts/index.json` – the same posts as JSON, with a `has_public_link` flag (582 posts share a link).
 - `Links/`: every public link harvested from the posts and shares, with counts (see `Links/README.md`).
 - `KnowledgeBase/`: the working links grouped by topic, built by `tools/build_kb.py`.

@@ -1,6 +1,6 @@
 # LinkedIn shared links
 
-Every public link harvested from my LinkedIn posts and shares (export of 2026-12-25, 2,639 shares).
+Every public link harvested from my LinkedIn posts and shares (export of 2026-12-30, 2,655 shares).
 
 Links come from two places in each post:
 - `shared_url`: the link attached to a share.
@@ -11,7 +11,7 @@ Files:
 - `Links/data/unique_links.csv` and `.json`: one row per distinct URL (1,197), with how many times it was shared and first and last seen dates. Sorted by times shared.
 
 Notes:
-- 676 links are `lnkd.in` short links, which LinkedIn uses for redirects. They are kept as written, not resolved.
+- 637 links are `lnkd.in` short links, which LinkedIn uses for redirects. They are kept as written, not resolved.
 - Some links are shortened or tracking links (`okt.to`, `bit.ly`, `share.google`). They are not resolved or checked.
 - Links are as exported. Being listed here does not mean I endorse the page.
 
